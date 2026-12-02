@@ -114,6 +114,6 @@ c = dict(n='49', slug='49-relativity.html', block='VIII', level_ru='УГЛУБЛ
   ('Релятивистские поправки GPS (около −7 и +46 мкс в сутки; итог ≈ +38 мкс) —', 'Relativistic corrections in GPS (about −7 and +46 µs per day; net ≈ +38 µs) —', LINK('https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System', 'Wikipedia: Error analysis for the GPS') + ', ' + LINK('https://www.livingreviews.org/lrr-2003-1', 'N. Ashby, Relativity in the Global Positioning System, Living Reviews in Relativity'))],
  note=stdnote('Модель GPS учитывает только скорость и высоту спутника по круговой орбите; вращение Земли и эллиптичность орбиты не учтены. Высота 20 200 км — типичное значение для спутников GPS.', 'The GPS model accounts only for the satellite’s speed and height on a circular orbit; the Earth’s rotation and the ellipticity of the orbit are ignored. A height of 20,200 km is typical for GPS satellites.'),
  prev=('48-electromagnetic-waves.html', 'Глава 48 · Электромагнитные волны', 'Chapter 48 · Electromagnetic waves'),
- next=('', 'Блок VIII пройден — программа физики 7–11 классов выполнена', 'Block VIII complete — the physics programme for grades 7–11 is done'),
+ next=('50-thermodynamics.html', 'Глава 50 · Термодинамика', 'Chapter 50 · Thermodynamics'),
  js=js)
 build(c)
