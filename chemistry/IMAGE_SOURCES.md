@@ -357,3 +357,6 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | `chemistry/images/photos/orpiment-khaidarkan.jpg` | Orpiment (arsenic sulfide As₂S₃) | Lech Darski | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Aurypigment_-_Chajdarakan,_Kirgistan.jpg |
 | `chemistry/images/photos/stibnite-kyrgyzstan.jpg` | Stibnite with barite (antimony sulfide Sb₂S₃) | James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Stibnite-barite_(Kyrgyzstan)_(18926121315).jpg |
 | `chemistry/images/photos/tyuyamunite.jpg` | Tyuyamunite — a uranium and vanadium mineral | Robert M. Lavinsky | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tyuyamunite-270239.jpg |
+
+| `chemistry/images/photos/kumtor-mine.jpg` | Gold mining: the Kumtor mine | Michael Karavanov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kumtor_Gold_Mine_-_panoramio_-_Michael_Karavanov.jpg |
+| `chemistry/images/photos/fluorite-stibnite-kadamjay.jpg` | Fluorite and stibnite, Kadamjay mine | Robert M. Lavinsky | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fluorite-Stibnite-149515.jpg |
