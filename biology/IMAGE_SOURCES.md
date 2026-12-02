@@ -168,27 +168,21 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/gazella-subgutturosa.jpg` | Gazella subgutturosa | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Gazella_subgutturosa.jpg | photographed in the Gobi Desert, Mongolia |
 | `biology/images/species/cervus-canadensis.jpg` | Cervus canadensis songaricus | Abujoy | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kirghizstan_16.jpg | Нарынский заповедник, 20.08.2018; кадр обрезан (02.12.2026) |
 | `biology/images/species/otocolobus-manul.jpg` | Otocolobus manul | Barry Stewart | CC BY 4.0 | https://www.inaturalist.org/observations/364058737 | Photographed in the wild, Mongolia (Khalzan) (iNaturalist) |
-| `biology/images/species/sus-scrofa.jpg` | Sus scrofa | df7ii | Public domain | https://commons.wikimedia.org/wiki/File:Frischlinge_mit_Bachen.jpg | location not stated |
 | `biology/images/species/capreolus-pygargus.jpg` | Capreolus pygargus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/156864826 | Issyk-Ata District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/ochotona-macrotis.jpg` | Ochotona macrotis | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/166409192 | Ak-Suu District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/aquila-chrysaetos.jpg` | Aquila chrysaetos | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149917154 | Alamedin District, Chüy Region, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/gypaetus-barbatus.jpg` | Gypaetus barbatus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/156771754 | Issyk-Ata District, Kyrgyzstan (iNaturalist) |
-| `biology/images/species/gyps-himalayensis.jpg` | Gyps himalayensis | Rohit Naniwadekar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bird_Himalayan_Griffon_IMG_0438_03.jpg | photographed in India |
 | `biology/images/species/tetraogallus-himalayensis.jpg` | Tetraogallus himalayensis | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Himalayan_Snowcock.jpg | location not stated |
 | `biology/images/species/ciconia-nigra.jpg` | Ciconia nigra | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/171237757 | near Osh, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/phoenicopterus-roseus.jpg` | Phoenicopterus roseus | Kate Bazhenova83 | CC0 | https://commons.wikimedia.org/wiki/File:Flamingo_close-up.jpg | location not stated |
-| `biology/images/species/anthropoides-virgo.jpg` | Anthropoides virgo | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Anthropoides_virgo_-Mongolia_-flying-8.jpg | photographed in Mongolia |
-| `biology/images/species/grus-grus.jpg` | Grus grus | Zeynel Cebeci | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Grus_grus_-_Common_Crane_04.jpg | photographed in Turkey |
 | `biology/images/species/cygnus-cygnus.jpg` | Cygnus cygnus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/162113227 | Issyk-Kul Region, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/anser-indicus.jpg` | Anser indicus | NejibAhmed | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bar_headed_Goose.jpg | photographed in Assam, India |
 | `biology/images/species/falco-cherrug.jpg` | Falco cherrug | Bohuš Číčel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Falco_cherrug_1_(Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del).jpg | photographed in the Czech Republic |
 | `biology/images/species/tadorna-ferruginea.jpg` | Tadorna ferruginea | Jean Jacques Godon | CC BY 4.0 | https://www.inaturalist.org/observations/293581670 | Ak-Suu, Issyk-Kul Region, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/oxyura-leucocephala.jpg` | Oxyura leucocephala | Ferran Pestaña | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Oxyura_leucocephala,_Clot-de-Galvany,_Alicante_7.jpg | photographed in Spain |
-| `biology/images/species/plegadis-falcinellus.jpg` | Plegadis falcinellus | Максат79 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D0%B9%D0%BA%D0%B0_%D0%B2_%D0%BF%D0%BE%D0%BB%D1%91%D1%82%D0%B5.jpg | photographed in Mangystau, Kazakhstan |
 | `biology/images/species/haliaeetus-albicilla.jpg` | Haliaeetus albicilla | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149978149 | Alamedin District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/podiceps-cristatus.jpg` | Podiceps cristatus | Дмитрий Выдраганов (dunpil) | CC BY 4.0 | https://www.inaturalist.org/observations/121552719 | Бишкек, 09.06.2022; кадр обрезан (02.12.2026) |
 | `biology/images/species/varanus-griseus.jpg` | Varanus griseus | Alexander A. Fomichev | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Varanus_griseus_caspius_Kattakum.jpg | photographed in Uzbekistan |
-| `biology/images/species/bufotes-viridis.jpg` | Bufotes viridis | Viktoriya.samarskaya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0%D1%8F_%D0%B6%D0%B0%D0%B1%D0%B0_(_Bufo_viridis_).jpg | location not stated |
 | `biology/images/species/salmo-trutta.jpg` | Salmo trutta | Jeff Slade / U.S. Fish and Wildlife Service | Public domain | https://commons.wikimedia.org/wiki/File:Brown_trout_(4505011593).jpg | photographed in the USA |
 | `biology/images/species/schizothorax-intermedius.jpg` | Schizothorax intermedius | Amirekul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Schizothorax_intermedius.jpg | location not stated |
 | `biology/images/species/juglans-regia.jpg` | Juglans regia | surrealpenguin | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Walnut_forest_in_Arslanbab.jpg | walnut forest in Arslanbob, Kyrgyzstan |
@@ -196,8 +190,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/juniperus-seravschanica.jpg` | Juniperus seravschanica | Krzysztof Ziarnek, Kenraiz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Juniperus_seravschanica_kz02.jpg | photographed in Oman |
 | `biology/images/species/hippophae-rhamnoides.jpg` | Hippophae rhamnoides | Nikolay Yushnikov | Public domain | https://commons.wikimedia.org/wiki/File:IK_2006_SCN_-_177.JPG | Issyk-Kul shore, Kyrgyzstan |
 | `biology/images/species/malus-sieversii.jpg` | Malus sieversii | Алексей Яковлев (botalex) | CC BY 4.0 | https://www.inaturalist.org/observations/384874565 | Джалал-Абад, 12.07.2026 |
-| `biology/images/species/tulipa-kolpakowskiana.jpg` | Tulipa kolpakowskiana | Cristina Sanvito | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tulipa_kolpakowskiana.jpg | location not stated |
-| `biology/images/species/fritillaria-eduardii.jpg` | Fritillaria eduardii | VASHGIRD | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Fritillaria_eduardii_2,_Elok,_Faizobod_District.jpg | photographed in Tajikistan |
 | `biology/images/species/clematis-songorica.jpg` | Clematis songorica | Svetlana Polevova | CC0 | https://www.inaturalist.org/observations/130674932 | Tong District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/allium-semenovii.jpg` | Allium semenovii | Federico Biguzzi | CC0 | https://www.inaturalist.org/observations/333208503 | Terim-Tor valley, Jyrgalan, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/ephedra-equisetina.jpg` | Ephedra equisetina | naturalist16000 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Ephedra_equisetina_in_Kyrgyzstan.jpg | Cholpon-Ata, Kyrgyzstan |
@@ -212,7 +204,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/primula-algida.jpg` | Primula algida | Alexey Yakovlev (yakovlev.alexey) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Primula_algida_(Primulaceae)_(32488163454).jpg | Alay, Kyrgyzstan, 2800 m |
 | `biology/images/species/juniperus-semiglobosa.jpg` | Juniperus semiglobosa | Dr. Alexey Yakovlev | CC BY 4.0 | https://www.inaturalist.org/observations/286524279 | Alay District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/coregonus-lavaretus.jpg` | Coregonus lavaretus | Andrea Battisti | CC BY 4.0 | https://www.inaturalist.org/observations/248431406 | Photographed in Trento, Italy; whitefish was introduced to Issyk-Kul (iNaturalist) |
-| `biology/images/species/abies-sibirica.jpg` | Abies sibirica | Oleg Kosterin | CC BY 4.0 | https://www.inaturalist.org/observations/402155087 | Altai Nature Reserve, Russia; the Tien Shan Semenov's fir is a close form (iNaturalist) |
 
 
 ## Фотогалереи общих глав (02.12.2026)
@@ -270,7 +261,6 @@ The former “rights authority / licence decision pending” wording is supersed
 
 (02.12.2026) Кандидат на замену марала: Commons «Kirghizstan 16.jpg» / «17.jpg», автор Abujoy, CC BY 4.0, самец Cervus canadensis songaricus, Нарынский заповедник, 20.08.2018 (https://commons.wikimedia.org/wiki/File:Kirghizstan_16.jpg). Файлы `atlas_maral_16/17.img` скачаны панелью, ждут сохранения в «Загрузки».
 
-| `biology/images/species/marmota-menzbieri.svg` | Marmota menzbieri | проект Atlas of Knowledge | CC BY 4.0 | — | схема (02.12.2026): свободных фото вида не существует (все 5 наблюдений на iNaturalist — CC BY-NC); заменить на фото, если автор 197297053 сменит лицензию |
 
 
 ## Фотогалереи глав «Анатомия» и «Биохимия» (02.12.2026)
@@ -291,3 +281,19 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/photos/biochemistry-red-cabbage-ph.jpg` | Red cabbage pH indicator | Supermartl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Indikator-Blaukraut.JPG |
 | `biology/images/photos/biochemistry-iodine-starch.jpg` | Iodine test for starch | Kopiersperre | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Iod-St%C3%A4rke-Test_2.jpg |
 | `biology/images/photos/biochemistry-egg-denaturation.jpg` | Egg-white protein denaturation | Gribkov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B9%D1%86%D0%B0_%D0%B2%D1%81%D0%BC%D1%8F%D1%82%D0%BA%D1%83_%D0%B8%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B0%D0%BB%D1%8C%D0%B1%D1%83%D0%BC%D0%B8%D0%BD%D0%B0.jpg |
+
+
+## Кыргызстанские фото под CC BY-NC (02.12.2026, только некоммерческое использование; убрать, если Атлас станет коммерческим)
+
+| Файл | Что | Автор (iNaturalist) | Лицензия | Источник |
+|---|---|---|---|---|
+| `biology/images/species/marmota-menzbieri.jpg` | Menzbier's marmot (NC) | shakhzod1994 (Shakhzod Dekhkonov) | CC BY-NC 4.0 | https://www.inaturalist.org/observations/197297053 |
+| `biology/images/species/sus-scrofa.jpg` | Wild boar (NC) | m_fel | CC BY-NC 4.0 | https://www.inaturalist.org/observations/296505155 |
+| `biology/images/species/anthropoides-virgo.jpg` | Demoiselle crane (NC) | tatiana_menshikova | CC BY-NC 4.0 | https://www.inaturalist.org/observations/137847414 |
+| `biology/images/species/grus-grus.jpg` | Common crane (NC) | tatiana_menshikova | CC BY-NC 4.0 | https://www.inaturalist.org/observations/137847392 |
+| `biology/images/species/plegadis-falcinellus.jpg` | Glossy ibis (NC) | tatiana_menshikova | CC BY-NC 4.0 | https://www.inaturalist.org/observations/137887511 |
+| `biology/images/species/bufotes-viridis.jpg` | European green toad (NC) | amarzee | CC BY-NC 4.0 | https://www.inaturalist.org/observations/396543229 |
+| `biology/images/species/gyps-himalayensis.jpg` | Himalayan griffon (NC) | shukov | CC BY-NC 4.0 | https://www.inaturalist.org/observations/194415064 |
+| `biology/images/species/tulipa-kolpakowskiana.jpg` | Kolpakowsky's tulip (NC) | achertok | CC BY-NC 4.0 | https://www.inaturalist.org/observations/154120211 |
+| `biology/images/species/fritillaria-eduardii.jpg` | Eduard's fritillary (NC) | rachel_v_murray | CC BY-NC 4.0 | https://www.inaturalist.org/observations/198077908 |
+| `biology/images/species/abies-sibirica-semenovii.jpg` | Semenov's fir (NC) | padraicflood | CC BY-NC-SA 4.0 | https://www.inaturalist.org/observations/135090408 |
