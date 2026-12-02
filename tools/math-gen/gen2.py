@@ -19,6 +19,7 @@ BLK = {
  'VI':  (('УГЛУБЛЁННО · 9–11 КЛАССЫ', 'ADVANCED · GRADES 9–11'), ('algebra-and-trigonometry-2e', 'Algebra and Trigonometry 2e')),
  'VII': (('УГЛУБЛЁННО · 10–12 КЛАССЫ', 'ADVANCED · GRADES 10–12'), ('calculus-volume-1', 'Calculus Volume 1')),
  'VIII':(('ОСНОВЫ / УГЛУБЛЁННО · 7–12 КЛАССЫ', 'BASICS / ADVANCED · GRADES 7–12'), ('introductory-statistics-2e', 'Introductory Statistics 2e')),
+ 'IX':  (('УГЛУБЛЁННО · 11–12 КЛАССЫ', 'ADVANCED · GRADES 11–12'), ('algebra-and-trigonometry-2e', 'Algebra and Trigonometry 2e')),
 }
 
 def M(title, ctrls, st, cap_ru, cap_en, label, js, vb='0 0 600 250'):

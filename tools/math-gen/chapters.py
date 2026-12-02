@@ -41,7 +41,12 @@ BLOCKS = [{'en': 'Numbers and counting',
              'advanced.',
   'note_ru': 'Как считать варианты, оценивать шансы и читать данные: правила суммы и произведения, перестановки и сочетания, вероятность, случайные величины, среднее, медиана, разброс. Уровень — '
              'основы и углублённо.',
-  'ru': 'Комбинаторика, вероятность, статистика'}]
+  'ru': 'Комбинаторика, вероятность, статистика'},
+ {'en': 'Advanced topics',
+  'id': 'IX',
+  'note_en': 'Complex numbers and matrices: extra topics for senior school and curious readers. Level — advanced.',
+  'note_ru': 'Комплексные числа и матрицы: дополнительные темы для старшей школы и любознательных. Уровень — углублённо.',
+  'ru': 'Углублённые темы'}]
 # n, slug, ru, en, descRu, descEn, block
 CHAPTERS = [('01',
   '01-numbers-to-20.html',
@@ -399,4 +404,18 @@ CHAPTERS = [('01',
   'Statistics: mean, median, spread',
   'Выборка, диаграммы, стандартное отклонение, как читать данные.',
   'Samples, charts, standard deviation, how to read data.',
-  'VIII')]
+  'VIII'),
+ ('58',
+  '58-complex-numbers.html',
+  'Комплексные числа',
+  'Complex numbers',
+  'Мнимая единица, комплексная плоскость, умножение как поворот.',
+  'The imaginary unit, the complex plane, multiplication as rotation.',
+  'IX'),
+ ('59',
+  '59-matrices.html',
+  'Матрицы',
+  'Matrices',
+  'Матрица как преобразование плоскости, определитель, системы уравнений.',
+  'A matrix as a transformation of the plane, the determinant, systems of equations.',
+  'IX')]
