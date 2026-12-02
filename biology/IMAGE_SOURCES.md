@@ -318,3 +318,6 @@ By the owner-level rule recorded in the project `CLAUDE.md` (no neural-network g
 ## 9. Note on the folder name `images/generated/`
 
 Despite its name, this folder holds original SVG diagrams and the 15 documentary photographs listed in section 2 (WebP derivatives, sources recorded above). The only AI-generated raster it contained was the Aygul plate, now removed.
+
+## Фото внутри схем-SVG (02.12.2026)
+Рисованные звери в схемах `zoology-vertebrates`, `zoology-adaptation`, `fauna-invertebrates` и `fauna-*-habitats` заменены настоящими фото из реестра выше (встроены в SVG как base64, авторы и лицензии указаны в строке «Фото:» внизу каждой схемы). Генераторы: `tools/bio-svg/photo_cards.py`, `tools/bio-svg/habitats_photos.py`. Дополнительно использованы файлы из разделов выше: `species/salmo-trutta.jpg` (США, public domain), `photos/ecology-issyk-kul.jpg`, `photos/zoology-agama.jpg`.

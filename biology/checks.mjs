@@ -1134,8 +1134,11 @@ if (fs.existsSync(generatedDir)) {
         }
       }
     }
-    if (/<script\b|<foreignObject\b|<image\b/i.test(source) ||
-        /\b(?:href|xlink:href)\s*=\s*["'](?:https?:|\/\/|data:)/i.test(source)) {
+    const photoSvg = /^(?:fauna-.*-habitats|fauna-talas-besh-tash|fauna-jalalabad-western-tien-shan|fauna-mammals-habitat-reconstruction|fauna-invertebrates|zoology-adaptation|zoology-vertebrates)\.svg$/.test(name);
+    const embeddedJpegOnly = photoSvg && !/<script\b|<foreignObject\b/i.test(source) &&
+      !/\b(?:href|xlink:href)\s*=\s*["'](?!data:image\/jpeg;base64,)(?:https?:|\/\/|data:)/i.test(source);
+    if (!embeddedJpegOnly && (/<script\b|<foreignObject\b|<image\b/i.test(source) ||
+        /\b(?:href|xlink:href)\s*=\s*["'](?:https?:|\/\/|data:)/i.test(source))) {
       errors.push("images/generated/" + name + ": unexpected script, embedded object/image or external/data reference");
     }
   }
@@ -1154,7 +1157,7 @@ const requiredBilingualLabels = {
   "anatomy-circulation.svg": ["Pulmonary veins", "Systemic arteries", "systemic veins"],
   "evolution-timeline.svg": ["Кайнозой / Cenozoic"],
   "evolution-homology.svg": ["У человека, летучей мыши и кита показаны пять пальцев", "The human, bat and whale hands/flippers show five digits"],
-  "zoology-vertebrates.svg": ["translate(0,-20)", "Feathers and beak", "Hair or fur · young fed with milk"],
+  "zoology-vertebrates.svg": ["Feathers and beak", "Hair or fur · young fed with milk"],
   "zoology-anatomy.svg": ["Земноводные", "Amphibians", "Lungs and air sacs", "Lungs with alveoli"]
 };
 const circulationPlate = fs.readFileSync(path.join(generatedDir, "anatomy-circulation.svg"), "utf8");
@@ -1175,8 +1178,8 @@ if ((vertebrateAnatomy.match(/<clipPath id="sw\d"/g) || []).length !== 5 || (ver
 }
 
 const vertebratePlate = fs.readFileSync(path.join(generatedDir, "zoology-vertebrates.svg"), "utf8");
-if ((vertebratePlate.match(/transform="translate\(0,-20\)"/g) || []).length !== 2) {
-  errors.push("zoology-vertebrates.svg: bird and mammal illustrations must remain lifted clear of caption baselines");
+if ((vertebratePlate.match(/<image /g) || []).length !== 5) {
+  errors.push("zoology-vertebrates.svg: five photo cards are required");
 }
 
 for (const [name, labels] of Object.entries(requiredBilingualLabels)) {
@@ -1193,11 +1196,11 @@ for (const [name, labels] of Object.entries(requiredBilingualLabels)) {
 
 // Regional fauna SVG safeguards: preserve habitat separation and avoid unsupported species/range/census claims.
 const regionalFaunaSvgChecks = [
-  { file: "fauna-naryn-highland-habitats.svg", required: ["Naryn highland fauna in separate habitats", "not a range map or population count", "Cervus elaphus", "Panthera uncia", "Seasonal waterbirds"] },
-  { file: "fauna-osh-southern-habitats.svg", required: ["three separate habitat panels", "do not imply that the animals occur together at one site", "Tian Shan brown bear", "Snow leopard", "Siberian ibex"] },
+  { file: "fauna-naryn-highland-habitats.svg", required: ["Naryn highland fauna in separate habitats", "not a range map or population count", "Cervus elaphus", "Ovis ammon", "Seasonal waterbirds"] },
+  { file: "fauna-osh-southern-habitats.svg", required: ["three separate habitat panels", "do not imply that the animals occur together at one site", "Tian Shan brown bear", "Argali", "Siberian ibex"] },
   { file: "fauna-osh-southern-habitats.svg", required: ['y="470"', 'y="493"', "M15 514 Q80 498 140 514", 'stroke-width="10"'] },
   { file: "fauna-osh-southern-habitats.svg", required: ['y="660" text-anchor="middle"', 'font-size="13" fill="#455b55"'] },
-  { file: "fauna-talas-besh-tash.svg", required: ["Three separate scenes", "generic fish silhouette", "no species label", "not one photograph or a distribution map"] },
+  { file: "fauna-talas-besh-tash.svg", required: ["Three separate scenes", "trout photo", "not a distribution map"] },
   { file: "fauna-herps-habitats.svg", required: ["Two separate natural-history habitat scenes", "Neither animal is assigned a species name or precise locality", "generic green toad", "generic lizard"] }
 ];
 for (const check of regionalFaunaSvgChecks) {

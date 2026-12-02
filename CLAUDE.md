@@ -49,3 +49,4 @@
 - Проверки: `math/` входит в `check-local-links.mjs` и `check-inline-js.mjs`.
 - Остались инструменты физики и географии в `tools/` (`physics-gen`, `geo-maps`); пути могут потребовать правки.
 - (02.12.2026) Схема «Покровы тела и дыхание позвоночных» (`biology/images/generated/zoology-anatomy.svg`) перерисована генератором `tools/bio-svg/zoology_anatomy.py` (значки покровов и органов дыхания вместо рисунков животных); проверка в `biology/checks.mjs` обновлена.
+- (02.12.2026) По просьбе владельца («схемы страшные для детей») рисованные звери в SVG биологии заменены фото: `tools/bio-svg/photo_cards.py`, `habitats_photos.py` (запускать на закоммиченных версиях из git: читает `HEAD:`), `biology/checks.mjs` допускает встроенные JPEG только в этих схемах. Не проверены: SVG географии (`geography/assets/diagrams`), химии, мелкие значки животных в `ecology-web` и др.
