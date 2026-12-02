@@ -1585,3 +1585,17 @@ The Chapter 08 browser smoke test now checks that all 14 RU/EN Markdown image em
 | `photos/21-argali-kg.jpg` | [Réserve d'Etat de Naryn Août 2018 12.jpg](https://commons.wikimedia.org/wiki/File:R%C3%A9serve_d%27Etat_de_Naryn_Ao%C3%BBt_2018_12.jpg) | Abujoy | CC BY 4.0 | архары в Кыргызстане; заменил монгольский снимок `21-argali.jpg` (не используется) |
 
 | `photos/25-toktogul-dam.jpg` | [Плотина Токтогульской ГЭС - Toktogul dam.jpg](https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%82%D0%B8%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BA%D1%82%D0%BE%D0%B3%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%AD%D0%A1_-_Toktogul_dam.jpg) | heinerbischkek | «Copyrighted free use» (нестандартная, но свободная для любого использования лицензия Commons; атрибуция не требуется, указываем из уважения) | единственный снимок самой плотины на Commons; оставлено решением владельца проекта 20.11.2026 |
+
+## Фото глав 9, 10, 14 (02.12.2026)
+
+Wikimedia Commons, лицензия и автор — с карточки файла.
+
+| Файл в репозитории | Страница файла на Commons | Автор | Лицензия | Дата съёмки |
+|---|---|---|---|---|
+| `assets/photos/09-people-of-bishkek.jpg` | [People of Bishkek 03.jpg](https://commons.wikimedia.org/wiki/File:People_of_Bishkek_03.jpg) | Davide Mauro | CC BY-SA 4.0 | — |
+| `assets/photos/09-kyrgyz-family-sary-mogol.jpg` | [Kyrgyz family Sary-Mogol.jpg](https://commons.wikimedia.org/wiki/File:Kyrgyz_family_Sary-Mogol.jpg) | Betta27 | CC BY 3.0 | — |
+| `assets/photos/10-bishkek-monument.jpg` | [Bishkek, Kyrgyzstan (44662092801).jpg](https://commons.wikimedia.org/wiki/File:Bishkek,_Kyrgyzstan_%2844662092801%29.jpg) | Ninara | CC BY 2.0 | — |
+| `assets/photos/10-jogorku-kenesh.jpg` | [OSCE - Pia Kauma meeting with Deputy Speaker of the Jogorku Kenesh (Supreme Council) Zhamilya Isaeva and members of Parliament, Bishkek, 21 April 2022.jpg](https://commons.wikimedia.org/wiki/File:OSCE_-_Pia_Kauma_meeting_with_Deputy_Speaker_of_the_Jogorku_Kenesh_%28Supreme_Council%29_Zhamilya_Isaeva_and_members_of_Parliament,_Bishkek,_21_April_2022.jpg) | OSCE Parliamentary Assembly | CC BY-SA 2.0 | — |
+| `assets/photos/14-gps-receiver.jpg` | [GPS P1150832.JPG](https://commons.wikimedia.org/wiki/File:GPS_P1150832.JPG) | David Monniaux | CC BY-SA 3.0 | — |
+| `assets/photos/14-drone-survey.jpg` | [USGS Team Flies Drones for Oregon BLM Forestry Research (14757976186).jpg](https://commons.wikimedia.org/wiki/File:USGS_Team_Flies_Drones_for_Oregon_BLM_Forestry_Research_%2814757976186%29.jpg) | Bureau of Land Management Oregon and Washington | Public domain | — |
+| `assets/photos/14-total-station.jpg` | [Surveying with total station 03.jpg](https://commons.wikimedia.org/wiki/File:Surveying_with_total_station_03.jpg) | Indrajit Das | CC BY-SA 4.0 | — |

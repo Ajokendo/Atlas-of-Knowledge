@@ -23,6 +23,10 @@ After studying this chapter, readers will be able to explain the scope of politi
 Политическая география пересекается с политологией, международными отношениями, историей, правом, экономической географией, картографией и геоинформатикой. Её задача — не только описывать политическую карту, но и объяснять процессы, формирующие её, и последствия территориальных решений для людей и окружающей среды.
 
 ## 10.2. Государство, нация и территория / State, Nation and Territory
+
+![Встреча с заместителем председателя Жогорку Кенеша (парламента Кыргызстана) / A meeting with the Deputy Speaker of the Jogorku Kenesh, Kyrgyzstan’s parliament](../assets/photos/10-jogorku-kenesh.jpg)
+
+*Встреча с заместителем председателя Жогорку Кенеша (парламента Кыргызстана) — орган власти государства. Фото: OSCE Parliamentary Assembly, CC BY-SA 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSCE_-_Pia_Kauma_meeting_with_Deputy_Speaker_of_the_Jogorku_Kenesh_%28Supreme_Council%29_Zhamilya_Isaeva_and_members_of_Parliament,_Bishkek,_21_April_2022.jpg) / A meeting with the Deputy Speaker of the Jogorku Kenesh, Kyrgyzstan’s parliament — a state body of power. Photo: OSCE Parliamentary Assembly, CC BY-SA 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSCE_-_Pia_Kauma_meeting_with_Deputy_Speaker_of_the_Jogorku_Kenesh_%28Supreme_Council%29_Zhamilya_Isaeva_and_members_of_Parliament,_Bishkek,_21_April_2022.jpg).*
 ![Государства мира с выделением Кыргызстана. / The states of the world with Kyrgyzstan highlighted.](../assets/diagrams/10-A-world-political-map-bilingual.svg)
 
 *10-A. Политическая карта мира. / World political map.*
@@ -154,6 +158,10 @@ After studying this chapter, readers will be able to explain the scope of politi
 **EN production brief:** Compare unitary and federal arrangements of governmental powers using schematic blocks for levels of government. Do not portray a federation as merely an administrative subdivision.
 
 ## 10.7. Столицы, политические центры и территориальное управление / Capitals, Political Centres and Territorial Governance
+
+![Бишкек / Bishkek, the capital of Kyrgyzstan](../assets/photos/10-bishkek-monument.jpg)
+
+*Бишкек — столица Кыргызстана: памятник и здания администрации в центре города. Фото: Ninara, CC BY 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bishkek,_Kyrgyzstan_%2844662092801%29.jpg) / Bishkek, the capital of Kyrgyzstan: a monument and government buildings in the city centre. Photo: Ninara, CC BY 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bishkek,_Kyrgyzstan_%2844662092801%29.jpg).*
 
 Столица обычно является местом размещения высших государственных органов, но не всегда единственным политическим или экономическим центром. В некоторых странах отдельные функции распределены между несколькими городами. Столичные функции включают законодательное, исполнительное и судебное управление, дипломатические представительства и национальные институты.
 

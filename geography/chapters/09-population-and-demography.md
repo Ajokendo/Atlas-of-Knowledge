@@ -38,6 +38,10 @@ After studying this chapter, readers will be able to explain core demographic co
 
 ## 9.2. Численность населения и её изменение / Population Size and Change
 
+![Жители Бишкека на улице / People on a street in Bishkek](../assets/photos/09-people-of-bishkek.jpg)
+
+*Жители Бишкека на улице: численность и состав населения города меняются из-за притока людей из сёл. Фото: Davide Mauro, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:People_of_Bishkek_03.jpg) / People on a street in Bishkek: the size and make-up of the city’s population change as people move in from villages. Photo: Davide Mauro, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:People_of_Bishkek_03.jpg).*
+
 ![Страны мира по численности населения (оценки около 2019 г.). / Countries of the world by population (estimates c. 2019).](../assets/diagrams/09-H-world-population-by-country-bilingual.svg)
 
 *Страны мира по численности населения (оценки около 2019 г.). Карта по открытым данным. / Countries of the world by population (estimates c. 2019). Map from open data.*
@@ -67,6 +71,10 @@ r_{ест} = \frac{B-D}{P_{mid}}\times 1000, \qquad r_{мигр} = \frac{I-E}{P_
 где \(P_{mid}\) — численность населения на середину года, обычно используемая как приближение среднегодовой численности при расчёте годовых коэффициентов; при сравнении следует придерживаться определения конкретного источника. Сумма естественного и миграционного компонентов даёт общий прирост в расчёте на 1 000 жителей только при согласованных периодах, территориях и методах учёта. Для среднего экспоненциального темпа роста за период используют формулу \(r = \ln(P_2/P_1)/n\times100\), где \(P_1\) и \(P_2\) — численность в начале и конце периода, а \(n\) — его продолжительность в годах. В показателе годового темпа изменения населения UN World Population Prospects 2024 сравниваются оценки на 1 января двух последовательных лет; результат выражается в процентах. Это не то же самое, что простое процентное изменение или геометрический темп сложного роста. Перед сравнением необходимо проверить определение и временные точки в метаданных конкретного источника. Относительные показатели позволяют сравнивать территории разной численности, но не устраняют различия в определениях и качестве данных.
 
 ## 9.3. Рождаемость и плодовитость / Births and Fertility
+
+![Кыргызская семья в селе Сары-Могол / A Kyrgyz family in the village of Sary-Mogol](../assets/photos/09-kyrgyz-family-sary-mogol.jpg)
+
+*Кыргызская семья в селе Сары-Могол: в сельских семьях детей традиционно больше, чем в городских. Фото: Betta27, CC BY 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kyrgyz_family_Sary-Mogol.jpg) / A Kyrgyz family in the village of Sary-Mogol: rural families traditionally have more children than urban ones. Photo: Betta27, CC BY 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kyrgyz_family_Sary-Mogol.jpg).*
 
 Рождаемость характеризует фактическое число рождений в населении за определённое время. Общий коэффициент рождаемости рассчитывается как число живорождений за год, делённое на численность населения на середину года и умноженное на 1 000:
 

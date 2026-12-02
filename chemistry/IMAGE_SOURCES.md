@@ -360,3 +360,11 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 
 | `chemistry/images/photos/kumtor-mine.jpg` | Gold mining: the Kumtor mine | Michael Karavanov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kumtor_Gold_Mine_-_panoramio_-_Michael_Karavanov.jpg |
 | `chemistry/images/photos/fluorite-stibnite-kadamjay.jpg` | Fluorite and stibnite, Kadamjay mine | Robert M. Lavinsky | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fluorite-Stibnite-149515.jpg |
+
+
+## Ещё фото химии (02.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px.
+
+| Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|
+| `chemistry/images/photos/periodic-table-classroom.jpg` | A periodic table in a chemistry classroom | Solomon203 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:SSSH_Chemistry_Classroom_wooden_door_and_periodic_table_20251108.jpg |

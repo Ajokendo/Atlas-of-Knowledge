@@ -241,6 +241,18 @@ The coordinates 42° and 74° are illustrative and do not identify an exact addr
 
 ## 14.6. Сбор пространственных данных / Spatial Data Acquisition
 
+![Геодезист с тахеометром / A surveyor with a total station](../assets/photos/14-total-station.jpg)
+
+*Геодезист с тахеометром: прибор измеряет углы и расстояния для точного плана участка. Фото: Indrajit Das, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surveying_with_total_station_03.jpg) / A surveyor with a total station: the instrument measures angles and distances for an accurate plan. Photo: Indrajit Das, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surveying_with_total_station_03.jpg).*
+
+![Беспилотник для аэросъёмки / A survey drone](../assets/photos/14-drone-survey.jpg)
+
+*Беспилотник для аэросъёмки: снимки с воздуха дают данные для карт и моделей местности. Фото: Bureau of Land Management Oregon and Washington, Public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USGS_Team_Flies_Drones_for_Oregon_BLM_Forestry_Research_%2814757976186%29.jpg) / A survey drone: aerial images supply data for maps and terrain models. Photo: Bureau of Land Management Oregon and Washington, Public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USGS_Team_Flies_Drones_for_Oregon_BLM_Forestry_Research_%2814757976186%29.jpg).*
+
+![GPS-приёмник / A GPS receiver](../assets/photos/14-gps-receiver.jpg)
+
+*GPS-приёмник: определяет координаты по сигналам спутников — один из источников данных для ГИС. Фото: David Monniaux, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_P1150832.JPG) / A GPS receiver: it finds coordinates from satellite signals — one of the data sources for GIS. Photo: David Monniaux, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_P1150832.JPG).*
+
 Источники пространственных данных:
 
 - геодезическая съёмка и GNSS;
