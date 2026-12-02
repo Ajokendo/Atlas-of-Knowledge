@@ -109,3 +109,15 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 68 | `math/images/photos/compass-rose.jpg` | A compass rose on the pavement | Artaxerxes | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Compass_rose_Langdon_Street_downtown_Montpelier_VT_August_2016.jpg |
 | 69 | `math/images/photos/kg-license-plate.jpg` | A Kyrgyz licence plate | Dickelbers | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:License_plate_Kyrgyzstan_02.jpg |
 | 72 | `math/images/photos/roulette.jpg` | A roulette wheel | Håkan Dahlström | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Roulette_wheel_(5276348473).jpg |
+
+
+## Фото глав математики (02.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 9, 32, 38.
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 9 | `math/images/photos/alamedin-railway.jpg` | Rails at Alamedin station (Bishkek) | Nikolai Bulykin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%90%D0%BB%D0%B0%D0%BC%D0%B5%D0%B4%D0%B8%D0%BD.jpg |
+| 9 | `math/images/photos/tunduk.jpg` | The tündük, the “eye of the yurt” | Ataian | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_T%C3%BCnd%C3%BCk.jpg |
+| 32 | `math/images/photos/shyrdak.jpg` | A shyrdak on the floor of a Kyrgyz home | Firespeaker | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Shyrdak_on_floor.jpg |
+| 38 | `math/images/photos/land-survey-kyrgyzstan.jpg` | A land surveyor in a Kyrgyz village | Staff Sgt. Clay Lancaster, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:A_U.S._Airman_uses_a_Trimble_DR200_instrument_to_perform_a_land_survey_during_a_theater_security_cooperation_(TSC)_engagement_near_the_village_of_Jeny_Jehr,_Kyrgyzstan,_Aug._5,_2012_120805-F-JO436-563.jpg |
+| 73 | `math/images/photos/dice.jpg` | Dice | Diacritica | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:6sided_dice.jpg |
