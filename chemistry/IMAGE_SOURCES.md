@@ -353,3 +353,7 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | `chemistry/images/photos/crude-oil.jpg` | Crude oil | Glasbruch2007 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Crude_oil.JPG |
 | `chemistry/images/photos/vitamin-c.jpg` | Vitamin C tablets | Mx. Granger | CC0 | https://commons.wikimedia.org/wiki/File:Vitamin_C_supplements_2.jpg |
 | `chemistry/images/photos/balance.jpg` | Laboratory balance | Karelj | Public domain | https://commons.wikimedia.org/wiki/File:Balance_Scaltec.jpg |
+
+| `chemistry/images/photos/orpiment-khaidarkan.jpg` | Orpiment (arsenic sulfide As₂S₃) | Lech Darski | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Aurypigment_-_Chajdarakan,_Kirgistan.jpg |
+| `chemistry/images/photos/stibnite-kyrgyzstan.jpg` | Stibnite with barite (antimony sulfide Sb₂S₃) | James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Stibnite-barite_(Kyrgyzstan)_(18926121315).jpg |
+| `chemistry/images/photos/tyuyamunite.jpg` | Tyuyamunite — a uranium and vanadium mineral | Robert M. Lavinsky | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tyuyamunite-270239.jpg |
