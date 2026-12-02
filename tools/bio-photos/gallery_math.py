@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Фотогалереи в главах физики (02.12.2026). Вход: /mnt/user-data/uploads/Downloads/atlas_ph_<k>.img (Commons)."""
+import os, glob, html
+from PIL import Image
+from urllib.parse import quote
+ROOT = '/home/claude/atlas-of-knowledge/math/'
+SRC = '/mnt/user-data/uploads/Downloads/atlas_mt_%d.img'
+# k, глава, slug, ru, en, подпись ru, подпись en, автор, лицензия, файл на Commons
+D = [
+(0,1,'sheep-on-road','Отара на дороге','A flock of sheep on the road','Считать овец можно поштучно, десятками и сотнями — так начинается счёт','Sheep can be counted one by one, by tens and by hundreds — this is how counting begins','Peretz Partensky','CC BY-SA 2.0','Herding on the Road (3968829772).jpg'),
+(1,1,'shepherd-flock','Чабан с отарой в Кыргызстане','A shepherd with a flock in Kyrgyzstan','Сколько овец в отаре? Поможет счёт группами','How many sheep are in the flock? Counting in groups helps','Mirzoulugʻbek','CC0','Shepherd with a flock of sheep in Kyrgyzstan 01.jpg'),
+(2,4,'osh-bazaar','Ош-базар в Бишкеке','Osh Bazaar in Bishkek','На базаре умножают: цена одной штуки на число штук','At the bazaar we multiply: price per item times the number of items','neiljs','CC BY 2.0','Osh Bazaar in Bishkek, Kyrgyzstan.jpg'),
+(3,8,'pizza-slices','Пицца, разрезанная на доли','A pizza cut into slices','Целое делят на равные доли — так появляются дроби','A whole is split into equal parts — this is how fractions appear','Michael Rivera','CC BY-SA 4.0','Fellini\'s Pizza, Roswell Rd, Atlanta, 2 slices Hawaiian.JPG'),
+(4,11,'yurts-altyn-arashan','Юрты в Алтын-Арашане','Yurts in Altyn Arashan','Окружность юрты и площадь пола: периметр и площадь на практике','The circle of a yurt and its floor area: perimeter and area in practice','Adam Harangozó','CC BY-SA 4.0','Yurts in Altyn Arashan, Kyrgyzstan.jpg'),
+(5,12,'shyrdak','Ширдак — войлочный ковёр','A shyrdak felt carpet','Узор ширдака симметричен: зеркальные части повторяются','The shyrdak pattern is symmetric: mirror-image parts repeat','Firespeaker','CC BY-SA 3.0','Shyrdak on floor.jpg'),
+(6,23,'chessboard','Шахматная доска','A chessboard','Клетка задаётся двумя числами — как точка в системе координат','A square is given by two numbers — like a point in a coordinate system','Tiia Monto','CC BY-SA 4.0','Chessboard 2.jpg'),
+(7,36,'roof-truss','Стропила: треугольники в крыше','A roof frame made of triangles','Прямоугольные треугольники и теорема Пифагора — основа строительных расчётов','Right triangles and the Pythagorean theorem underlie building calculations','JiriMatejicek','CC BY-SA 4.0','Horni Alberice Vapenka d.jpg'),
+(9,49,'ferris-wheel','Колесо обозрения','A Ferris wheel','Движение по окружности: угол, радиан, синус и косинус','Motion on a circle: angle, radian, sine and cosine','Cayambe','CC BY-SA 3.0','Ferris wheel Nice Dec 2008 a.jpg'),
+(10,63,'pyrite-cube','Кристалл пирита в форме куба','A cube-shaped pyrite crystal','Куб — правильный многогранник: 6 граней, 12 рёбер, 8 вершин','A cube is a regular polyhedron: 6 faces, 12 edges, 8 vertices','Vassil','Public domain','Pyrite 60608.jpg'),
+(11,63,'quartz','Кристалл кварца','A quartz crystal','Природа строит многогранники: у кристалла плоские грани и острые рёбра','Nature builds polyhedra: a crystal has flat faces and sharp edges','JJ Harrison','CC BY-SA 2.5','Quartz, Tibet.jpg'),
+(12,64,'giza-pyramids','Пирамиды в Гизе','The Pyramids of Giza','Правильные четырёхугольные пирамиды: основание — квадрат','Regular square pyramids: the base is a square','Ricardo Liberato','CC BY-SA 2.0','All Gizah Pyramids.jpg'),
+(13,65,'burana-tower','Башня Бурана','The Burana Tower','Круглая башня похожа на усечённый конус и цилиндр','The round tower resembles a truncated cone and a cylinder','Ondřej Žváček','CC BY 2.5','Burana.JPG'),
+(14,71,'dice','Игральные кости','Dice','Каждая грань выпадает с вероятностью 1/6 — если кубик честный','Each face comes up with probability 1/6 — if the die is fair','Schlurcher','CC BY 4.0','Spielwürfel.jpg'),
+]
+CSS = ('<style>.sp-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}'
+       '.sp-card{margin:0;background:#fff;border:1px solid #deded9;min-width:0}.sp-card img{display:block;width:100%;height:170px;object-fit:cover}'
+       '.sp-card figcaption{padding:9px 11px 11px;font-size:12.5px;line-height:1.5;color:#57575a}.sp-card small{display:block;margin-top:4px;color:#66666b;font-size:11.5px}'
+       '.sp-card a{color:#2f6f5d}</style>')
+E_ = lambda s: html.escape(s, quote=False)
+cards = {}; reg = []
+os.makedirs(ROOT + 'images/photos', exist_ok=True)
+for k, ch, slug, ru, en, nr, ne, au, lic, fn in D:
+    p = SRC % k
+    if not os.path.exists(p):
+        print('нет файла', k, slug); continue
+    im = Image.open(p).convert('RGB'); im.thumbnail((1400, 1400))
+    out = ROOT + f'images/photos/{slug}.jpg'
+    for q in (82, 76, 70, 64, 58):
+        im.save(out, quality=q, optimize=True, progressive=True)
+        if os.path.getsize(out) <= 320000: break
+    w, h = im.size
+    url = 'https://commons.wikimedia.org/wiki/' + quote('File:' + fn.replace(' ', '_'), safe=":_(),.-!'")
+    c = (f'<figure class="sp-card"><img src="../images/photos/{slug}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E_(ru)} / {E_(en)}"><figcaption>'
+         f'<b><span data-l="ru">{E_(ru)}</span><span data-l="en">{E_(en)}</span></b><small>'
+         f'<span data-l="ru">{E_(nr)} · Фото: {E_(au)}, {lic}, <a href="{url}" target="_blank" rel="noopener">Wikimedia Commons</a></span>'
+         f'<span data-l="en">{E_(ne)} · Photo: {E_(au)}, {lic}, <a href="{url}" target="_blank" rel="noopener">Wikimedia Commons</a></span></small></figcaption></figure>')
+    cards.setdefault(ch, []).append(c)
+    reg.append(f'| {ch} | `math/images/photos/{slug}.jpg` | {en} | {au} | {lic} | {url} |')
+for ch, L in sorted(cards.items()):
+    p = glob.glob(ROOT + f'chapters/{ch:02d}-*.html')[0]
+    t = open(p, encoding='utf-8').read()
+    if 'sp-gallery' in t: print('уже есть', ch); continue
+    k = t.index('<section class="section" id="sources"')
+    sec = (f'{CSS}<section class="section" id="photos"><h2><span data-l="ru">Фото</span><span data-l="en">Photos</span></h2>'
+           f'<p><span data-l="ru">Настоящие фотографии из Wikimedia Commons: подпись называет автора и лицензию.</span><span data-l="en">Real photographs from Wikimedia Commons; each caption names the author and the licence.</span></p>'
+           f'<div class="sp-gallery">{"".join(L)}</div></section>\n')
+    open(p, 'w', encoding='utf-8').write(t[:k] + sec + t[k:]); print('галерея', ch, len(L))
+if reg:
+    open(ROOT + 'IMAGE_SOURCES.md', 'a', encoding='utf-8').write(
+        '\n\n## Фото глав математики (02.12.2026)\nWikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 1, 4, 11, 12, 65.\n\n| Глава | Файл | Что | Автор | Лицензия | Источник |\n|---|---|---|---|---|---|\n' + '\n'.join(reg) + '\n')
