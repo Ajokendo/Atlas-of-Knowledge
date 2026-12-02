@@ -141,3 +141,89 @@ b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Карстова�
    T(610,420,'Сталактит — свисает сверху',13,'#fff',False,'middle')+T(645,640,'Сталагмит — растёт снизу',13,'#23332c',False,'middle')+
    T(645,656,'Stalactite hangs down · Stalagmite grows up',12,'#52625a',False,'middle'))
 svg('04-9-A-karst-system-bilingual.svg','КАРСТОВАЯ СИСТЕМА / KARST SYSTEM','Блок-диаграмма карстового массива с воронкой, понором, пещерой, подземным потоком, источником, сталактитами и сталагмитами. / Block diagram of a karst massif with sinkhole, swallow hole, cave, underground flow, spring, stalactites and stalagmites.',b,SKY+GR+RK)
+
+MN='<linearGradient id="mantle" x2="0" y2="1"><stop stop-color="#e5a15a"/><stop offset="1" stop-color="#c9602f"/></linearGradient><linearGradient id="crust" x2="0" y2="1"><stop stop-color="#b0a58f"/><stop offset="1" stop-color="#8b8068"/></linearGradient>'
+# ---------- 6. Строение вулкана ----------
+cone='M80 600 C200 590 330 520 440 420 C470 394 500 372 520 360 L560 360 C580 372 610 394 640 420 C750 520 880 590 1020 600 L1020 700 L80 700Z'
+b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Строение вулкана и опасности','Volcano anatomy and hazards')+
+   '<path d="M0 600 H1200 V712 H0Z" fill="url(#crust)"/>'+
+   '<path d="M0 600 C60 596 100 600 160 598 C400 580 480 420 520 362 L560 362 C600 420 700 580 1000 598 C1070 600 1140 596 1200 600V610H0Z" fill="url(#rock)"/>'+
+   '<path d="M0 596 C100 600 300 586 400 540 C470 500 500 400 520 362 L560 362 C590 410 640 500 740 560 C860 596 1100 598 1200 592 L1200 604 L0 604Z" fill="url(#grass)" opacity=".55"/>'+
+   '<path d="M520 362 L560 362 C556 380 552 400 553 430 L553 600 C553 640 560 680 545 700 L535 700 C520 680 527 640 527 600 L527 430 C528 400 524 380 520 362Z" fill="#d6552b"/>'+
+   '<path d="M527 470 C440 500 400 520 360 560" stroke="#d6552b" stroke-width="12" fill="none" stroke-linecap="round" opacity=".9"/>'+
+   '<ellipse cx="540" cy="700" rx="150" ry="36" fill="#d6552b"/><ellipse cx="540" cy="700" rx="150" ry="36" fill="none" stroke="#a63a1b" stroke-width="3"/>'+
+   '<path d="M500 360 C470 300 430 250 470 200 C500 160 560 150 600 110 C640 150 700 190 690 240 C680 290 620 330 590 360Z" fill="#8d9296" opacity=".75"/>'+
+   '<path d="M520 362 C470 376 440 400 400 450 C380 474 350 500 320 540" fill="none" stroke="#e86a2a" stroke-width="12" stroke-linecap="round"/>'+
+   '<path d="M575 372 C640 420 680 470 760 540 L780 560" fill="none" stroke="#7a5a48" stroke-width="22" stroke-linecap="round" opacity=".8"/>'+
+   '<path d="M880 598 C940 590 1000 596 1100 590" stroke="#6f94ad" stroke-width="12" fill="none" stroke-linecap="round"/>'+
+   tree(160,598,.9)+tree(215,596,.8)+tree(1100,590,.8)+tree(1150,592,.7)+
+   ln(540,170,610,230)+lab(790,120,'Пеплопад','Ash fall',190)+ln(690,150,640,200)+
+   lab(380,320,'Кратер','Crater',150)+ln(440,366,520,362)+
+   lab(900,360,'Жерло','Conduit',150)+ln(830,383,545,500)+
+   lab(900,660,'Магматический очаг','Magma reservoir',260)+ln(770,683,690,700)+
+   lab(180,430,'Лавовый поток','Lava flow',210)+ln(260,476,340,540)+
+   lab(890,460,'Пирокластический поток','Pyroclastic density current',290)+ln(750,483,700,520)+
+   lab(1080,500,'Лахар','Lahar',130)+ln(1080,546,1070,592),
+   )
+svg('03-7-A-volcano-anatomy-bilingual.svg','СТРОЕНИЕ ВУЛКАНА И ОПАСНОСТИ / VOLCANO ANATOMY AND HAZARDS','Разрез вулкана с магматическим очагом, жерлом, кратером, пеплопадом, лавовым и пирокластическим потоками и лахаром. / Volcano cross-section with magma reservoir, conduit, crater, ash fall, lava and pyroclastic flows, and a lahar.',b,SKY+GR+RK+MN,note='Лахары — водонасыщенные потоки вулканического материала; показанные зоны условны. / Lahars are water-rich flows of volcanic material; hazard zones are schematic.')
+
+# ---------- 7. DEM / DSM / DTM ----------
+def terrain(x,y,w,h,objs=''):
+    return ('<clipPath id="t%d"><rect x="%d" y="%d" width="%d" height="%d" rx="14"/></clipPath><g clip-path="url(#t%d)"><rect x="%d" y="%d" width="%d" height="%d" fill="url(#sky)"/>'
+            '<path d="M%d %d C%d %d %d %d %d %d S%d %d %d %d L%d %d L%d %d Z" fill="url(#grass)"/>'%(x,x,y,w,h,x,x,y,w,h,
+              x,y+h-120,x+70,y+h-170,x+150,y+h-150,x+210,y+h-190,x+320,y+h-190,x+w,y+h-110,x+w,y+h,x,y+h)+objs+'</g>'
+            '<rect x="%d" y="%d" width="%d" height="%d" rx="14" fill="none" stroke="#9fb3a5" stroke-width="2"/>'%(x,y,w,h))
+def house(x,y): return '<rect x="%d" y="%d" width="46" height="34" fill="#c98f6b"/><path d="M%d %d l23 -20 l23 20z" fill="#a9573c"/>'%(x,y-34,x-4,y-34)
+def contour(x,y,w,h,col='#2f5a8a'): 
+    return '<path d="M%d %d C%d %d %d %d %d %d S%d %d %d %d" fill="none" stroke="%s" stroke-width="5" stroke-dasharray="1 0"/>'%(x,y+h-120,x+70,y+h-170,x+150,y+h-150,x+210,y+h-190,x+320,y+h-190,x+w,y+h-110,col)
+cols=[40,420,800]; W=360; H=440; Y=100
+names=[('DEM','Цифровая модель высот','Digital elevation model'),('DSM','Поверхность с объектами','Surface incl. buildings and vegetation'),('DTM','Голый рельеф','Bare-earth terrain')]
+objs=['', tree(150+420,0,0)+'','']
+def panel_obj(i):
+    x=cols[i]; 
+    if i==0: return contour(x,Y,W,H)
+    if i==1: return contour(x,Y,W,H,'#b9503f')+house(x+70,Y+H-134+14)+house(x+260,Y+H-96)+tree(x+170,Y+H-168,1.1)+tree(x+225,Y+H-182,1.0)+tree(x+120,Y+H-170,.9)
+    return contour(x,Y,W,H,'#2f5a8a')
+b=title('DEM, DSM и DTM','DEM, DSM and DTM')
+for i in range(3):
+    b+=terrain(cols[i],Y,W,H)+panel_obj(i)+T(cols[i]+W/2,Y+H+32,names[i][0],24,'#1f3b31',True)+T(cols[i]+W/2,Y+H+56,names[i][1],16,'#23332c')+T(cols[i]+W/2,Y+H+76,names[i][2],13,'#52625a')
+b+=T(600,682,'Термины DEM/DTM различаются между организациями; всегда проверяйте определение, разрешение, точность, дату и вертикальную систему отсчёта.',13,'#52625a')+T(600,700,'DEM/DTM terminology varies by provider; check definition, resolution, accuracy, date and vertical datum.',13,'#52625a')
+svg('04-14-B-dem-dsm-dtm-bilingual.svg','DEM, DSM И DTM / DEM, DSM AND DTM','Сравнение цифровой модели высот, модели поверхности с объектами и модели рельефа без зданий и растительности. / Comparison of an elevation model, a surface model including objects, and a bare-earth terrain model with buildings and vegetation removed.',b,SKY+GR+RK,note='Учебная схема, не реальные данные высот / Teaching schematic, not actual elevation data')
+
+# ---------- 8. Цикл суперконтинента ----------
+def sp(i,ru,en,inner):
+    x=40+(i%3)*380; y=90+(i//3)*330
+    return ('<g transform="translate(%d %d)"><rect width="360" height="300" rx="16" fill="#fffdf6" stroke="#b9c7bc"/><clipPath id="sc%d"><rect width="360" height="230" rx="16"/></clipPath>'
+            '<g clip-path="url(#sc%d)"><rect width="360" height="230" fill="url(#sky)"/>%s</g>%s%s</g>')%(x,y,i,i,inner,T(180,256,'%d. %s'%(i+1,ru),18,'#1f3b31',True),T(180,278,en,14,'#52625a'))
+mant='<rect y="150" width="360" height="90" fill="url(#mantle)"/>'
+def cont(x1,x2,top=110): return '<path d="M%d %d L%d %d L%d 168 L%d 168Z" fill="url(#crust)"/><path d="M%d %d L%d %d L%d %d L%d %d Z" fill="#7aa35f" opacity=".8"/>'%(x1,top,x2,top,x2-10,x1+10,x1,top,x2,top,x2,top+10,x1,top+10)
+p0=mant+cont(40,320)+'<path d="M180 110 L168 168 L192 168Z" fill="#d6552b"/><path d="M150 100 l-24 0 M210 100 l24 0" stroke="#b9503f" stroke-width="4" marker-end="url(#ah)"/>'
+p1=mant+'<rect y="120" width="360" height="48" fill="url(#water)"/>'+cont(10,130)+cont(230,350)+'<path d="M160 160 L180 130 L200 160Z" fill="#8c7f6c"/>'
+p2=mant+'<rect y="120" width="360" height="48" fill="url(#water)"/>'+cont(190,350)+'<path d="M20 160 C100 160 160 168 200 210 L230 240 L20 240Z" fill="url(#crust)" opacity=".95"/>'+'<path d="M200 110 L212 70 L224 110Z" fill="#8c7f6c"/><path d="M212 70 L218 84 L206 84Z" fill="#fff"/><path d="M80 150 L170 190" stroke="#b9503f" stroke-width="4" marker-end="url(#ah)"/>'
+p3=mant+cont(10,170)+cont(190,350)+'<path d="M170 110 L178 90 L186 110Z" fill="#8c7f6c"/><path d="M110 100 l40 0 M250 100 l-40 0" stroke="#b9503f" stroke-width="4" marker-end="url(#ah)"/>'
+p4=mant+cont(10,350)+'<path d="M90 110 L130 40 L160 80 L190 20 L230 90 L260 50 L290 110Z" fill="#9a8f7a"/><path d="M190 20 L200 38 L180 38Z M130 40 L138 54 L122 54Z" fill="#fff"/>'
+b=title('Цикл суперконтинента','Supercontinent cycle')
+stg=[('Рифтинг','Rifting',p0),('Океан','Ocean opens',p1),('Субдукция','Subduction',p2),('Столкновение','Collision',p3),('Горообразование','Mountains',p4)]
+b+=''.join(sp(i,*stg[i]) for i in range(5))
+b+=('<g transform="translate(800 420)"><rect width="360" height="300" rx="16" fill="#eef4ee" stroke="#b9c7bc"/>'+T(180,120,'Цикл может повториться',20,'#1f3b31',True)+T(180,146,'The cycle may begin again',15,'#52625a')+T(180,190,'Сборка суперконтинента',16,'#23332c')+T(180,210,'Supercontinent assembly',13,'#52625a')+'</g>')
+svg('03-10-A-supercontinent-cycle-bilingual.svg','ЦИКЛ СУПЕРКОНТИНЕНТА / SUPERCONTINENT CYCLE','Упрощённый цикл: рифтинг, раскрытие океана, субдукция, столкновение континентов и горообразование; после объединения континентов цикл может повториться. / Simplified cycle: rifting, ocean opening, subduction, continental collision and mountain building; after the continents merge the cycle may repeat.',b,SKY+GR+RK+MN+WT+AH,note='Схема концептуальная: суперконтинентальные циклы длятся сотни миллионов лет. / Conceptual diagram: supercontinent cycles last hundreds of millions of years.')
+
+# ---------- 9. Горный ландшафт ----------
+mt=('M0 640 L0 600 C80 590 150 560 230 500 C290 455 330 400 380 330 C410 290 440 250 470 230 L500 262 C520 290 545 330 560 332 '
+    'C590 336 610 300 640 290 C660 284 690 310 720 360 C780 450 860 560 960 600 C1040 628 1120 600 1200 610 L1200 640Z')
+b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Анатомия горного ландшафта','Anatomy of a mountain landscape')+
+   '<path d="%s" fill="url(#rock)"/>'%mt+
+   '<path d="M0 640 L0 600 C80 590 150 560 230 500 C260 560 330 600 420 620 L640 640Z" fill="url(#grass)" opacity=".8"/>'+
+   '<path d="M960 600 C1040 628 1120 600 1200 610 L1200 640 L900 640Z" fill="url(#grass)"/>'+
+   '<path d="M470 230 L452 264 L470 258 L488 270Z" fill="#fff"/><path d="M640 290 L628 308 L646 302 L656 312Z" fill="#fff" opacity=".9"/>'+
+   '<path d="M0 640H1200" stroke="#7a8a80" stroke-width="2" stroke-dasharray="7 6"/>'+
+   '<path d="M600 232V640" stroke="#b9503f" stroke-width="3" stroke-dasharray="8 6"/>'+
+   tree(130,598,.9)+tree(190,584,.8)+tree(1010,606,.8)+tree(1090,604,.8)+
+   ln(470,150,470,230)+lab(470,104,'Вершина','Summit',190)+
+   ln(560,230,560,332)+lab(640,184,'Перевал','Pass',160)+ln(640,230,560,330)+
+   ln(275,423,340,392)+lab(190,400,'Гребень','Ridge',170)+
+   ln(870,403,790,452)+lab(950,380,'Склон','Slope',160)+
+   ln(300,662,300,620)+lab(300,662,'Долина','Valley',180)+
+   ln(1010,662,990,606)+lab(1040,662,'Подножие','Mountain foot',200)+
+   lab(760,520,'Относительное превышение','Local relief',270)+ln(625,543,604,520))
+svg('04-4-A-mountain-landscape-bilingual.svg','АНАТОМИЯ ГОРНОГО ЛАНДШАФТА / ANATOMY OF A MOUNTAIN LANDSCAPE','Двуязычный профиль горного ландшафта с вершиной, гребнем, перевалом, склоном, долиной, подножием и относительным превышением. / Bilingual mountain profile showing summit, ridge, pass, slope, valley, mountain foot and local relief.',b,SKY+GR+RK,note='Условный профиль: формы и их взаимное положение схематизированы; высоты не заданы. / Conceptual profile: landforms and their relationships are schematic; no elevations are specified.')
