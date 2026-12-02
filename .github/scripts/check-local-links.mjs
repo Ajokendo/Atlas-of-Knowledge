@@ -18,6 +18,10 @@ const htmlFiles = [
   ...readdirSync("geometry/chapters")
     .filter((name) => name.endsWith(".html"))
     .map((name) => "geometry/chapters/" + name),
+  "astronomy/index.html",
+  ...readdirSync("astronomy/chapters")
+    .filter((name) => name.endsWith(".html"))
+    .map((name) => "astronomy/chapters/" + name),
 ];
 
 const errors = [];

@@ -32,7 +32,7 @@ body += '<section class="note">%s</section>\n' % ('<p>%s</p>' % bi('Постро
 body = body.replace('@NB@', str(len({c[6] for c in CHAPTERS}))).replace('@NC@', str(len(CHAPTERS)))
 body += '</main>\n'
 tail = ph[ph.index('<footer>'):]
-tail = re.sub(r'<span><span data-l="ru">АТЛАС ФИЗИКИ · БЛОК I</span><span data-l="en">ATLAS OF PHYSICS · BLOCK I</span></span>', '<span>%s</span>' % bi('АТЛАС МАТЕМАТИКИ', 'ATLAS OF GEOMETRY'), tail)
+tail = re.sub(r'<span><span data-l="ru">АТЛАС ФИЗИКИ · БЛОК I</span><span data-l="en">ATLAS OF PHYSICS · BLOCK I</span></span>', '<span>%s</span>' % bi('АТЛАС ГЕОМЕТРИИ', 'ATLAS OF GEOMETRY'), tail)
 tail = tail.replace('Атлас физики — Atlas of Knowledge', 'Атлас геометрии — Atlas of Knowledge').replace('Atlas of Physics — Atlas of Knowledge', 'Atlas of Geometry — Atlas of Knowledge')
 assert 'ФИЗИК' not in tail and 'Physics' not in tail, 'tail'
 wr('geometry/index.html', head + body + tail)
