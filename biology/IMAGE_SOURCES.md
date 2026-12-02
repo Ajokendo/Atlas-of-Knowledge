@@ -309,3 +309,12 @@ The former “rights authority / licence decision pending” wording is supersed
 | Файл | Что | Автор (iNaturalist) | Лицензия | Источник |
 |---|---|---|---|---|
 | `biology/images/species/oxyura-leucocephala.jpg` | White-headed duck | grishahasanov | CC BY 4.0 | https://www.inaturalist.org/observations/159222563 |
+
+
+## 8. Removal of the AI-generated Aygul plate — 2 December 2026
+
+By the owner-level rule recorded in the project `CLAUDE.md` (no neural-network generation for scientific images), the supplementary AI-generated plate `images/generated/flora-batken-aygul-botanical-plate.webp` (section 7) was **removed** from `chapters/flora-kyrgyzstan.html` and from the repository. The chapter keeps the original bilingual SVG diagram, and the species gallery now has a real photograph of *Fritillaria eduardii* from Kyrgyzstan (`images/species/fritillaria-eduardii.jpg`, see the CC BY-NC section below). Earlier audit notes that mention the plate are historical.
+
+## 9. Note on the folder name `images/generated/`
+
+Despite its name, this folder holds original SVG diagrams and the 15 documentary photographs listed in section 2 (WebP derivatives, sources recorded above). The only AI-generated raster it contained was the Aygul plate, now removed.
