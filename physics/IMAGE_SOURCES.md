@@ -310,7 +310,6 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 28 | `physics/images/photos/burana-tower.jpg` | The Burana Tower | Thomas Depenbusch (Depi) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(36171025581).jpg |
 | 29 | `physics/images/photos/solar-eclipse.jpg` | A total solar eclipse | Luc Viatour | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg |
 | 29 | `physics/images/photos/sundial.jpg` | A sundial | Charlie from UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sundial_(that_seemed_to_be_in_shadow_even_on_a_sunny_day!)_(7434806728).jpg |
-| 30 | `physics/images/photos/mirror-lake.jpg` | A mirror-like lake | Jenny from Taipei | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mirror_Lake_-_Southland.jpg |
 | 31 | `physics/images/photos/rainbow.jpg` | A rainbow | Askarbek | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:May_2012_Rainbow_-_panoramio.jpg |
 | 32 | `physics/images/photos/human-eye.jpg` | A human eye | Qirille | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Human_eye_close_up_2.jpg |
 | 33 | `physics/images/photos/horse-cart.jpg` | The Dungan village of Milyanfan | Vmenkov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:E7998-Milyanfan-village-street.jpg |
@@ -328,7 +327,6 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 44 | `physics/images/photos/hot-air-balloon.jpg` | A hot air balloon | Benh Lieu Song | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cappadocia_Balloon_Inflating_Wikimedia_Commons.JPG |
 | 45 | `physics/images/photos/capacitors.jpg` | Electrolytic capacitors | Elcap | CC0 | https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG |
 | 46 | `physics/images/photos/aurora.jpg` | An aurora | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg |
-| 47 | `physics/images/photos/substation.jpg` | An electrical substation | CEphoto, Uwe Aranas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Electrical-Substation-at-Taipei-Zoo-South-Station-01.jpg |
 | 48 | `physics/images/photos/radio-telescope.jpg` | A radio telescope | Steve Jurvetson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg |
 | 49 | `physics/images/photos/gps-satellite.jpg` | A GPS satellite | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg |
 | 24 | `physics/images/photos/toktogul-reservoir.jpg` | The Toktogul Reservoir from space | NASA Johnson Space Center | Public domain | https://commons.wikimedia.org/wiki/File:Toktogul_Reservoir,_an_artificial_lake_located_in_Kyrgyzstan's_portion_of_the_Tian_Shan_mountain_range_(iss074e0825692).jpg |
@@ -372,7 +370,6 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 28 | `physics/images/photos/burana-tower.jpg` | The Burana Tower | Thomas Depenbusch (Depi) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(36171025581).jpg |
 | 29 | `physics/images/photos/solar-eclipse.jpg` | A total solar eclipse | Luc Viatour | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg |
 | 29 | `physics/images/photos/sundial.jpg` | A sundial | Charlie from UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sundial_(that_seemed_to_be_in_shadow_even_on_a_sunny_day!)_(7434806728).jpg |
-| 30 | `physics/images/photos/mirror-lake.jpg` | A mirror-like lake | Jenny from Taipei | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mirror_Lake_-_Southland.jpg |
 | 31 | `physics/images/photos/rainbow.jpg` | A rainbow | Askarbek | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:May_2012_Rainbow_-_panoramio.jpg |
 | 32 | `physics/images/photos/human-eye.jpg` | A human eye | Qirille | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Human_eye_close_up_2.jpg |
 | 33 | `physics/images/photos/horse-cart.jpg` | The Dungan village of Milyanfan | Vmenkov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:E7998-Milyanfan-village-street.jpg |
@@ -390,8 +387,19 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 44 | `physics/images/photos/hot-air-balloon.jpg` | A hot air balloon | Benh Lieu Song | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cappadocia_Balloon_Inflating_Wikimedia_Commons.JPG |
 | 45 | `physics/images/photos/capacitors.jpg` | Electrolytic capacitors | Elcap | CC0 | https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG |
 | 46 | `physics/images/photos/aurora.jpg` | An aurora | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg |
-| 47 | `physics/images/photos/substation.jpg` | An electrical substation | CEphoto, Uwe Aranas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Electrical-Substation-at-Taipei-Zoo-South-Station-01.jpg |
 | 48 | `physics/images/photos/radio-telescope.jpg` | A radio telescope | Steve Jurvetson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg |
 | 49 | `physics/images/photos/gps-satellite.jpg` | A GPS satellite | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg |
 | 24 | `physics/images/photos/toktogul-reservoir.jpg` | The Toktogul Reservoir from space | NASA Johnson Space Center | Public domain | https://commons.wikimedia.org/wiki/File:Toktogul_Reservoir,_an_artificial_lake_located_in_Kyrgyzstan's_portion_of_the_Tian_Shan_mountain_range_(iss074e0825692).jpg |
 | 23 | `physics/images/photos/induction-cooktop.jpg` | An induction cooktop | Grillo | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Induktionsh%C3%A4ll.JPG |
+
+## Кыргызстанские фото физики (02.12.2026)
+Замены иностранных кадров (озеро-зеркало, подстанция) и добавления. Все лицензии проверены через API Commons.
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 30 | `physics/images/photos/kyrgyz-lake-reflection.jpg` | A mirror-like lake in Kyrgyzstan | Peretz Partensky | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bizarre_Colors_and_Reflections_(3968054461).jpg |
+| 47 | `physics/images/photos/karakol-substation.jpg` | A transformer substation in Karakol | Nikolai Bulykin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B0%D0%BA%D0%BE%D0%BB,_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0,_%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F.jpg |
+| 40 | `physics/images/photos/mailuu-suu-tailings.jpg` | Uranium tailings at Mailuu-Suu | IAEA Imagebank | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Uranium_Tailing_Sites_(04710132)_(4770415439).jpg |
+| 24 | `physics/images/photos/kurpsai-dam.jpg` | Kurpsai Hydropower Station | Firespeaker | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kurpsai_Dam_GES.jpg |
+| 43 | `physics/images/photos/milky-way-son-kol.jpg` | The Milky Way above Song-Kul | Benjamin Goetzinger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Milky_way,_Lake_Son_Kol,_Kyrgyzstan.jpg |
+| 11 | `physics/images/photos/inylchek-merzbacher.jpg` | Inylchek Glacier and Lake Merzbacher | Julia Neelmeijer | CC BY-SA 3.0 DE | https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg |
