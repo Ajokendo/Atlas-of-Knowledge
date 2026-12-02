@@ -271,3 +271,23 @@ The former “rights authority / licence decision pending” wording is supersed
 (02.12.2026) Кандидат на замену марала: Commons «Kirghizstan 16.jpg» / «17.jpg», автор Abujoy, CC BY 4.0, самец Cervus canadensis songaricus, Нарынский заповедник, 20.08.2018 (https://commons.wikimedia.org/wiki/File:Kirghizstan_16.jpg). Файлы `atlas_maral_16/17.img` скачаны панелью, ждут сохранения в «Загрузки».
 
 | `biology/images/species/marmota-menzbieri.svg` | Marmota menzbieri | проект Atlas of Knowledge | CC BY 4.0 | — | схема (02.12.2026): свободных фото вида не существует (все 5 наблюдений на iNaturalist — CC BY-NC); заменить на фото, если автор 197297053 сменит лицензию |
+
+
+## Фотогалереи глав «Анатомия» и «Биохимия» (02.12.2026)
+Фото Wikimedia Commons (CC0 / общественное достояние / CC BY / CC BY-SA), сжаты до ≤1400 px.
+
+| Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|
+| `biology/images/photos/anatomy-chest-xray.jpg` | Chest X-ray | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg |
+| `biology/images/photos/anatomy-hands-xray.jpg` | Hands on an X-ray (1896) | Wellcome Collection | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Two_hands,_viewed_through_x-ray._Photoprint_from_radiograph_Wellcome_L0013210.jpg |
+| `biology/images/photos/anatomy-skeletal-muscle-tem.jpg` | Skeletal muscle (electron micrograph) | Louisa Howard | Public domain | https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg |
+| `biology/images/photos/anatomy-cardiac-muscle.jpg` | Cardiac muscle under the microscope | Berkshire Community College Bioscience Image Library | CC0 | https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Intercalated_Discs_in_Cardiac_Muscle_(27061943807).jpg |
+| `biology/images/photos/anatomy-blood-smear.jpg` | Human blood smear | Ajay Kumar Chaurasiya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:WBC_(neutrophil)_at_centre,_numerous_erythrocytes_and_platelets_(dot_like_bodies)_in_Wright's_stained_peripheral_blood_smear_(PBS)_microscopy.jpg |
+| `biology/images/photos/anatomy-thyroid.jpg` | Thyroid gland under the microscope | Lazar.zenit | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Thyroid_gland_microscope2.jpg |
+| `biology/images/photos/anatomy-pancreatic-islet.jpg` | Pancreatic islet | Afferent | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Human_pancreatic_islet.jpg |
+| `biology/images/photos/anatomy-lung-tissue.jpg` | Lung tissue: bronchiole and alveoli | Yale Rosen | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg |
+| `biology/images/photos/biochemistry-lysozyme-crystals.jpg` | Lysozyme protein crystals | Leberechtc | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Lysozymkristalle.JPG |
+| `biology/images/photos/biochemistry-strawberry-dna.jpg` | Strawberry DNA in a tube | Drkirstyross | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:DNA_extraction_from_strawberries.jpg |
+| `biology/images/photos/biochemistry-red-cabbage-ph.jpg` | Red cabbage pH indicator | Supermartl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Indikator-Blaukraut.JPG |
+| `biology/images/photos/biochemistry-iodine-starch.jpg` | Iodine test for starch | Kopiersperre | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Iod-St%C3%A4rke-Test_2.jpg |
+| `biology/images/photos/biochemistry-egg-denaturation.jpg` | Egg-white protein denaturation | Gribkov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B9%D1%86%D0%B0_%D0%B2%D1%81%D0%BC%D1%8F%D1%82%D0%BA%D1%83_%D0%B8%D0%BB%D0%B8_%D0%B4%D0%B5%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B0%D0%BB%D1%8C%D0%B1%D1%83%D0%BC%D0%B8%D0%BD%D0%B0.jpg |
