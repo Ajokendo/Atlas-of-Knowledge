@@ -1155,7 +1155,7 @@ const requiredBilingualLabels = {
   "evolution-timeline.svg": ["Кайнозой / Cenozoic"],
   "evolution-homology.svg": ["У человека, летучей мыши и кита показаны пять пальцев", "The human, bat and whale hands/flippers show five digits"],
   "zoology-vertebrates.svg": ["translate(0,-20)", "Feathers and beak", "Hair or fur · young fed with milk"],
-  "zoology-anatomy.svg": ["label-small", "translate(0,67.5) scale(1,.75)", "translate(0,124) scale(1,.8)"]
+  "zoology-anatomy.svg": ["Земноводные", "Amphibians", "Lungs and air sacs", "Lungs with alveoli"]
 };
 const circulationPlate = fs.readFileSync(path.join(generatedDir, "anatomy-circulation.svg"), "utf8");
 if (!circulationPlate.includes('d="M1090 270C1150 300 1160 360 1130 405C1100 450 1000 460 900 450C830 445 790 420 745 370"')) {
@@ -1170,11 +1170,8 @@ if (!botanyAnatomyPlate.includes('width="450" height="620" rx="18" class="panel"
 }
 
 const vertebrateAnatomy = fs.readFileSync(path.join(generatedDir, "zoology-anatomy.svg"), "utf8");
-if ((vertebrateAnatomy.split('transform="translate(0,124) scale(1,.8)"').length - 1) !== 2) {
-  errors.push("zoology-anatomy.svg: bird and mammal illustrations must remain clear of caption rows");
-}
-if (!vertebrateAnatomy.includes('class="ink label-small" x="835" y="180">Пресмыкающиеся / Reptiles</text>')) {
-  errors.push("zoology-anatomy.svg: reptile heading must use the fitted label style");
+if ((vertebrateAnatomy.match(/<clipPath id="sw\d"/g) || []).length !== 5 || (vertebrateAnatomy.match(/font-size="25" font-weight="bold"/g) || []).length !== 5) {
+  errors.push("zoology-anatomy.svg: five cards with fitted two-line headings (Russian name above English) are required");
 }
 
 const vertebratePlate = fs.readFileSync(path.join(generatedDir, "zoology-vertebrates.svg"), "utf8");
