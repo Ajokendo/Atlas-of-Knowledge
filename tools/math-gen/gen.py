@@ -119,6 +119,9 @@ def build(c):
     src = ''
     for r, e, links in c['sources']:
         src += '<li>%s %s</li>' % (bi(r, e), links)
+    _ph = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'photos', '%s.html' % n)
+    if os.path.exists(_ph):  # блок «Фото» хранится отдельно и не пропадает при пересборке
+        body += open(_ph, encoding='utf-8').read()
     body += ('<section class="section" id="sources"><h2>%s</h2><ul class="src">%s</ul>%s</section>\n' % (
         bi('Источники', 'Sources'), src, callout(*c['note'])))
     p = c['prev']; nx = c['next']

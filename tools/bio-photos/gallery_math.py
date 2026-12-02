@@ -87,6 +87,7 @@ for ch, L in sorted(cards.items()):
            f'<p><span data-l="ru">Настоящие фотографии из Wikimedia Commons: подпись называет автора и лицензию.</span><span data-l="en">Real photographs from Wikimedia Commons; each caption names the author and the licence.</span></p>'
            f'<div class="sp-gallery">{"".join(L)}</div></section>\n')
     open(p, 'w', encoding='utf-8').write(t[:k] + sec + t[k:]); print('галерея', ch, len(L))
+    open(ROOT + f'../tools/math-gen/photos/{ch:02d}.html', 'w', encoding='utf-8').write(sec)  # чтобы блок не пропадал при пересборке главы (gen.py его подставляет)
 if reg:
     open(ROOT + 'IMAGE_SOURCES.md', 'a', encoding='utf-8').write(
         '\n\n## Фото глав математики (02.12.2026)\nWikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 1, 4, 11, 12, 33, 65.\n\n| Глава | Файл | Что | Автор | Лицензия | Источник |\n|---|---|---|---|---|---|\n' + '\n'.join(reg) + '\n')
