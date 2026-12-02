@@ -1,0 +1,64 @@
+# -*- coding: utf-8 -*-
+from gen2 import *
+
+ENG = r'''const PJ=p=>[200+150*(p[0]-0.35*p[1]),228-150*(p[2]+0.25*p[1])];
+function SEC(V,E,n,d){const out=[];const f=p=>n[0]*p[0]+n[1]*p[1]+n[2]*p[2]-d;
+ E.forEach(e=>{const p=V[e[0]],q=V[e[1]],fp=f(p),fq=f(q);let r=null;if(Math.abs(fp)<1e-9)r=p;else if(Math.abs(fq)<1e-9)r=q;else if(fp*fq<0){const t=fp/(fp-fq);r=[p[0]+t*(q[0]-p[0]),p[1]+t*(q[1]-p[1]),p[2]+t*(q[2]-p[2])]}
+  if(r&&!out.some(o=>Math.hypot(o[0]-r[0],o[1]-r[1],o[2]-r[2])<1e-7))out.push(r)});
+ if(out.length<3)return out;const c=[0,1,2].map(i=>out.reduce((s,p)=>s+p[i],0)/out.length);
+ let u=Math.abs(n[0])<0.9?[1,0,0]:[0,1,0];const dp=u[0]*n[0]+u[1]*n[1]+u[2]*n[2],nn=n[0]*n[0]+n[1]*n[1]+n[2]*n[2];u=[u[0]-dp*n[0]/nn,u[1]-dp*n[1]/nn,u[2]-dp*n[2]/nn];
+ const w=[n[1]*u[2]-n[2]*u[1],n[2]*u[0]-n[0]*u[2],n[0]*u[1]-n[1]*u[0]];
+ const ang=p=>{const r=[p[0]-c[0],p[1]-c[1],p[2]-c[2]];return Math.atan2(r[0]*w[0]+r[1]*w[1]+r[2]*w[2],r[0]*u[0]+r[1]*u[1]+r[2]*u[2])};
+ return out.sort((a,b)=>ang(a)-ang(b))}
+function AREA(P){let sx=0,sy=0,sz=0;for(let i=0;i<P.length;i++){const p=P[i],q=P[(i+1)%P.length];sx+=p[1]*q[2]-p[2]*q[1];sy+=p[2]*q[0]-p[0]*q[2];sz+=p[0]*q[1]-p[1]*q[0]}return Math.hypot(sx,sy,sz)/2}
+const NAME=k=>k<3?U("нет сечения","no section"):k==3?U("треугольник","triangle"):k==4?U("четырёхугольник","quadrilateral"):k==5?U("пятиугольник","pentagon"):U("шестиугольник","hexagon");
+const CV=[[0,0,0],[1,0,0],[1,1,0],[0,1,0],[0,0,1],[1,0,1],[1,1,1],[0,1,1]],CE=[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+function DRAW(V,E,P,col){let g="";E.forEach(e=>{const a=PJ(V[e[0]]),b=PJ(V[e[1]]);g+=L(a[0],a[1],b[0],b[1],COL.ink,1.8)});if(P.length>=3)g+=poly(P.map(PJ),col,COL.a,2.5);P.forEach(p=>{const q=PJ(p);g+=C(q[0],q[1],4,COL.d,COL.ink,1.2)});return g}'''
+
+m1 = M(('Сечение куба плоскостью', 'A plane section of a cube'),
+ [('r', 'a', 'Наклон по x', 'Tilt along x', 0, 3, 1, 1), ('r', 'b', 'Наклон по y', 'Tilt along y', 0, 3, 1, 1), ('r', 'c', 'Наклон по z', 'Tilt along z', 0, 3, 1, 2), ('r', 'p', 'Положение плоскости, %', 'Plane position, %', 10, 90, 10, 50)],
+ [('Фигура сечения', 'Shape of the section'), ('Число вершин', 'Vertices'), ('Площадь (ребро 1)', 'Area (edge 1)')],
+ 'Сечение — многоугольник, вершины которого лежат на рёбрах тела, а стороны — на гранях. Сторон не больше, чем граней: у куба их 6, значит сечение имеет от 3 до 6 сторон.', 'A section is a polygon whose vertices lie on the edges of the solid and whose sides lie on faces. It has no more sides than the solid has faces: a cube has 6, so a section has from 3 to 6 sides.', ('Плоскость режет куб', 'A plane cuts a cube'),
+ ENG + r'''const n=(v.a+v.b+v.c==0)?[0,0,1]:[v.a,v.b,v.c],s=n[0]+n[1]+n[2],P=SEC(CV,CE,n,s*v.p/100);
+ return {svg:DRAW(CV,CE,P,"rgba(201,162,74,0.35)"),st:[NAME(P.length),P.length,P.length>=3?fnum(AREA(P),3):"—"],fb:U("Плоскость задана уравнением "+n[0]+"x + "+n[1]+"y + "+n[2]+"z = "+fnum(s*v.p/100,2)+"; каждая сторона сечения лежит на своей грани.","The plane is "+n[0]+"x + "+n[1]+"y + "+n[2]+"z = "+fnum(s*v.p/100,2)+"; each side of the section lies on its own face.")}''', '0 0 600 256')
+
+m2 = M(('От треугольника до правильного шестиугольника', 'From a triangle to a regular hexagon'),
+ [('r', 'd', 'Расстояние от вершины, %', 'Distance from the vertex, %', 5, 295, 5, 150)],
+ [('Фигура сечения', 'Shape of the section'), ('Число вершин', 'Vertices'), ('Площадь (ребро 1)', 'Area (edge 1)')],
+ 'Плоскость x + y + z = d перпендикулярна диагонали куба. Пока она близко к вершине, сечение — треугольник, затем шестиугольник, а в середине (d = 1,5) — правильный шестиугольник со стороной √2/2.', 'The plane x + y + z = d is perpendicular to a diagonal of the cube. Near a vertex the section is a triangle, then a hexagon, and in the middle (d = 1.5) a regular hexagon with side √2/2.', ('Сечение перпендикулярно диагонали', 'A section perpendicular to a diagonal'),
+ ENG + r'''const d=v.d/100,P=SEC(CV,CE,[1,1,1],d),reg=Math.abs(d-1.5)<0.026;
+ return {svg:DRAW(CV,CE,P,"rgba(47,111,93,0.35)"),st:[NAME(P.length)+(reg?U(" (правильный)"," (regular)"):""),P.length,P.length>=3?fnum(AREA(P),3):"—"],fb:reg?U("Правильный шестиугольник: площадь 3√3/4 ≈ 1,299.","A regular hexagon: area 3√3/4 ≈ 1.299."):U("Передвиньте ползунок к 150 %, чтобы получить правильный шестиугольник.","Move the slider to 150 % to get the regular hexagon.")}''', '0 0 600 256')
+
+m3 = M(('Сечение пирамиды', 'A section of a pyramid'),
+ [('r', 'h', 'Высота плоскости, %', 'Plane height, %', 10, 90, 10, 50), ('r', 'a', 'Наклон', 'Tilt', 0, 2, 0.5, 0)],
+ [('Фигура сечения', 'Shape of the section'), ('Число вершин', 'Vertices'), ('Площадь (основание 1)', 'Area (base 1)')],
+ 'Плоскость, параллельная основанию, даёт фигуру, подобную основанию, с коэффициентом (1 − h), где h — доля высоты. Площадь уменьшается в (1 − h)² раз. Наклонная плоскость даёт трапецию или многоугольник другого вида.', 'A plane parallel to the base gives a figure similar to the base with coefficient (1 − h), where h is the fraction of the height. The area shrinks by a factor (1 − h)². A tilted plane gives a trapezoid or another polygon.', ('Сечение четырёхугольной пирамиды', 'A section of a quadrilateral pyramid'),
+ ENG + r'''const V=[[0,0,0],[1,0,0],[1,1,0],[0,1,0],[0.5,0.5,1]],E=[[0,1],[1,2],[2,3],[3,0],[0,4],[1,4],[2,4],[3,4]],P=SEC(V,E,[v.a,0,1],v.h/100+v.a*0.5),t=1-v.h/100;
+ return {svg:DRAW(V,E,P,"rgba(182,83,63,0.30)"),st:[NAME(P.length),P.length,P.length>=3?fnum(AREA(P),3):"—"],fb:v.a==0?U("Подобие с коэффициентом "+fnum(t,2)+": площадь "+fnum(t*t,3)+" от основания.","Similarity ratio "+fnum(t,2)+": the area is "+fnum(t*t,3)+" of the base."):U("Наклонная плоскость нарушает подобие: сечение — "+NAME(P.length)+".","A tilted plane breaks similarity: the section is a "+NAME(P.length)+".")}''', '0 0 600 256')
+
+chapter('24', '24-sections.html', 'V', ('Сечения многогранников', 'Sections of polyhedra'),
+ ('Что получится, если разрезать куб или пирамиду плоскостью: от треугольника до шестиугольника.', 'What we get when a plane cuts a cube or a pyramid: from a triangle to a hexagon.'),
+ ('Кубик сыра режут одним ровным движением ножа. Срез — плоская фигура.\n\nМожет ли срез оказаться правильным шестиугольником?', 'A cube of cheese is cut by one straight stroke of a knife. The cut is a flat figure.\n\nCan the cut be a regular hexagon?'),
+ ('Разгадка: да, может', 'The answer: yes, it can'),
+ ('Если провести плоскость перпендикулярно диагонали куба через её середину, она пересечёт шесть граней, и каждая сторона среза будет диагональю половины грани. Все шесть сторон равны √2/2 · a, а углы — по 120°. Получится правильный шестиугольник.', 'If a plane is drawn perpendicular to a diagonal of the cube through its midpoint, it crosses six faces, and each side of the cut is the diagonal of half a face. All six sides equal (√2/2)·a and the angles are 120°: a regular hexagon.'),
+ [S('cube', 'Сечение куба', 'Sections of a cube', ('<strong>Сечение</strong> многогранника плоскостью — многоугольник, получающийся в пересечении. Его вершины лежат на рёбрах, стороны — на гранях, поэтому сторон не больше числа граней. Чтобы построить сечение, находят точки пересечения плоскости с рёбрами и соединяют те, что лежат на одной грани.', 'A <strong>section</strong> of a polyhedron by a plane is the polygon of intersection. Its vertices lie on edges, its sides on faces, so it has no more sides than the solid has faces. To construct a section, find where the plane meets the edges and join the points lying on the same face.'),
+    ('сторон ≤ граней', 'Число сторон сечения не больше числа граней', 'A section has no more sides than the solid has faces'), m1),
+  S('hex', 'Правильный шестиугольник', 'The regular hexagon', ('Куб можно разрезать на треугольник, четырёхугольник, пятиугольник и шестиугольник, но не на семиугольник — граней всего шесть. Плоскость, перпендикулярная диагонали, при движении даёт: треугольник → шестиугольник → правильный шестиугольник → шестиугольник → треугольник. Правильный шестиугольник со стороной s имеет площадь 3√3/2 · s².', 'A cube can be cut into a triangle, quadrilateral, pentagon or hexagon, but never a heptagon: it has only six faces. A plane perpendicular to a diagonal, as it moves, gives: triangle → hexagon → regular hexagon → hexagon → triangle. A regular hexagon of side s has area (3√3/2)s².'),
+    ('S = 3√3/2 · s²', 'Площадь правильного шестиугольника', 'The area of a regular hexagon'), m2),
+  S('pyr', 'Сечения пирамиды', 'Sections of a pyramid', ('Плоскость, параллельная основанию, отсекает от пирамиды меньшую, подобную ей. Если она на высоте h (в долях высоты), коэффициент подобия 1 − h, площади относятся как (1 − h)², а объёмы как (1 − h)³. Сечение, проходящее через вершину, — треугольник.', 'A plane parallel to the base cuts off a smaller, similar pyramid. If it is at height h (as a fraction of the height), the ratio is 1 − h, areas scale as (1 − h)² and volumes as (1 − h)³. A section through the apex is a triangle.'),
+    ('k = 1 − h', 'Коэффициент подобия сечения, параллельного основанию', 'The similarity ratio of a section parallel to the base'), m3)],
+ [TK(('Диагональное сечение', 'A diagonal section'), ('Ребро куба 4. Найдите площадь сечения через два противоположных ребра (диагональное).', 'The edge of a cube is 4. Find the area of the section through two opposite edges (the diagonal section).'), 'Прямоугольник 4 × 4√2', '4 · 4√2 = 16√2 ≈ 22,6.', '16√2 ≈ 22,6.'),
+  TK(('Шестиугольник', 'The hexagon'), ('Ребро куба 2. Найдите площадь правильного шестиугольного сечения.', 'The edge of a cube is 2. Find the area of the regular hexagonal section.'), 's = a√2/2 = √2', '3√3/2 · 2 = 3√3 ≈ 5,2.', '3√3 ≈ 5,2.'),
+  TK(('Пирамида', 'A pyramid'), ('Высота пирамиды 6, сторона квадратного основания 6. Плоскость параллельна основанию и проходит на высоте 2. Найдите сторону сечения.', 'The height of a pyramid is 6 and the base is a square of side 6. A plane parallel to the base passes at height 2. Find the side of the section.'), '1 − 2/6 = 2/3', '6 · 2/3 = 4.', '4.'),
+  TK(('Площадь сечения', 'Area of a section'), ('В условиях предыдущей задачи найдите площадь сечения.', 'With the data of the previous task, find the area of the section.'), '4²', '16 (в (2/3)² = 4/9 раза меньше 36).', '16.'),
+  TK(('Угол куба', 'A corner of the cube'), ('Плоскость отсекает от куба с ребром 1 угол через три соседние вершины. Найдите площадь сечения.', 'A plane cuts off a corner of a cube of edge 1 through three neighbouring vertices. Find the area of the section.'), 'Равносторонний треугольник со стороной √2', '(√3/4) · 2 = √3/2 ≈ 0,87.', '√3/2 ≈ 0,87.')],
+ [Q('Сечение многогранника — это', 'A section of a polyhedron is', ('многоугольник', 'a polygon'), ('отрезок', 'a segment'), ('окружность', 'a circle'), ('Пересечение плоскости с телом.', 'The intersection of a plane with the solid.')),
+  Q('Наибольшее число сторон сечения куба', 'The most sides a cube section can have', '6', '8', '12', ('Граней шесть.', 'There are six faces.')),
+  Q('Можно ли получить в сечении куба семиугольник', 'Can a cube section be a heptagon', ('нет', 'no'), ('да', 'yes'), ('при наклоне', 'when tilted'), ('Сторон не больше граней.', 'No more sides than faces.')),
+  Q('Сечение куба, перпендикулярное диагонали через центр, —', 'The cube section perpendicular to a diagonal through the centre is', ('правильный шестиугольник', 'a regular hexagon'), ('квадрат', 'a square'), ('пятиугольник', 'a pentagon'), ('Углы по 120°.', 'Angles of 120°.')),
+  Q('Сечение пирамиды плоскостью, параллельной основанию, подобно', 'A pyramid section parallel to the base is', ('основанию', 'similar to the base'), ('боковой грани', 'similar to a side face'), ('треугольнику', 'a triangle'), ('Отсекается меньшая пирамида.', 'A smaller pyramid is cut off.')),
+  Q('Площадь сечения на половине высоты — доля основания', 'The area of the section at half height is what fraction of the base', '1/4', '1/2', '3/4', ('(1/2)².', '(1/2)².')),
+  Q('Сечение, проходящее через вершину пирамиды, —', 'A section through the apex of a pyramid is', ('треугольник', 'a triangle'), ('квадрат', 'a square'), ('круг', 'a circle'), ('Две стороны — рёбра из вершины.', 'Two sides are edges from the apex.')),
+  Q('Вершины сечения лежат на', 'The vertices of a section lie on', ('рёбрах', 'edges'), ('гранях', 'faces'), ('диагоналях', 'diagonals'), ('Там плоскость пересекает тело.', 'That is where the plane meets the solid.'))],
+ src=[('Wikipedia: Cross section (geometry)', 'https://en.wikipedia.org/wiki/Cross_section_(geometry)'), ('Wikipedia: Cube', 'https://en.wikipedia.org/wiki/Cube'), ('Wikipedia: Pyramid (geometry)', 'https://en.wikipedia.org/wiki/Pyramid_(geometry)')],
+ note=('Кубик сыра в загадке — условный пример.', 'The cube of cheese in the puzzle is an illustrative example.'))
