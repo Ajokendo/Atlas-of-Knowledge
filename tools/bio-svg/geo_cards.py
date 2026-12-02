@@ -11,7 +11,8 @@ P='assets/photos/'
 PK='photos/'
 CR={'san':'San Andreas, Carrizo Plain — Bureau of Land Management (Commons)','etna':'Этна из космоса — NASA, общественное достояние','lena':'дельта Лены — Landsat, общественное достояние',
     'glen':'Глен-Ко, Шотландия — Brian Gratwicke, CC BY 2.0','sos':'Соссусфлей, Намибия — Winfried Bruenken, CC BY-SA 2.5','gc':'Гранд-Каньон — Mgimelfarb, CC0',
-    'iny':'долина ледника, Хан-Тенгри — Maryliflower, CC BY-SA 4.0','merz':'озеро Мерцбахера с МКС — NASA, общественное достояние','nar':'река Нарын — Ninara, CC BY 2.0','hart':'складки, Хартленд — Herby, CC BY 2.5','kum':'рудник Кумтор — Michael Karavanov, CC BY-SA 3.0','terr':'террасы Лунцзи — Kurinurm, CC0','dam':'Токтогульская плотина — heinerbischkek, Copyrighted free use','boom':'река Чу, Боомское ущелье — Vmenkov, CC BY-SA 3.0'}
+    'iny':'долина ледника, Хан-Тенгри — Maryliflower, CC BY-SA 4.0','merz':'озеро Мерцбахера с МКС — NASA, общественное достояние','nar':'река Нарын — Ninara, CC BY 2.0','hart':'складки, Хартленд — Herby, CC BY 2.5','kum':'рудник Кумтор — Michael Karavanov, CC BY-SA 3.0','terr':'террасы Лунцзи — Kurinurm, CC0','dam':'Токтогульская плотина — heinerbischkek, Copyrighted free use','tal':'река Талас — Thermokarst, общественное достояние','kt':'Хан-Тенгри с базового лагеря — Maryliflower, CC BY-SA 4.0','boom':'река Чу, Боомское ущелье — Vmenkov, CC BY-SA 3.0'}
+OUTD='/home/claude/atlas-of-knowledge/geography/assets/diagrams/'
 def cards(name,title,sub,items,desc,cols=None,h=430):
     n=len(items); cols=cols or n; cw=(1200-80-(cols-1)*20)//cols; rows=(n+cols-1)//cols
     H=100+rows*(h+20)+20
@@ -23,7 +24,7 @@ def cards(name,title,sub,items,desc,cols=None,h=430):
     cs=[CR[i[4]] for i in items]; half=(len(cs)+1)//2
     for j,c in enumerate([cs[:half],cs[half:]]):
         if c: lines.append(T(600,H+8+j*15,'Фото: '+'; '.join(c),11,'muted',anchor='middle'))
-    lines.append('</svg>'); open(OUT+name,'w',encoding='utf-8').write('\n'.join(lines)); print(name)
+    lines.append('</svg>'); open((OUTD if name.startswith('18-') else OUT)+name,'w',encoding='utf-8').write('\n'.join(lines)); print(name)
 cards('04-3-A-landform-classification-bilingual.svg','Формы рельефа по происхождению','Landforms by origin · 5 примеров / 5 examples',
  [(P+'03-san-andreas.jpg','Тектонические','Tectonic · fault',(.5,.5),'san'),(P+'03-etna-iss.jpg','Вулканические','Volcanic · eruption',(.5,.5),'etna'),
   (P+'04-lena-delta.jpg','Речные','Fluvial · delta',(.5,.5),'lena'),(P+'04-u-valley-glencoe.jpg','Ледниковые','Glacial · U-valley',(.5,.5),'glen'),(P+'04-sossusvlei.jpg','Эоловые','Aeolian · dunes',(.5,.5),'sos')],
@@ -50,3 +51,10 @@ cards('04-8-A-aeolian-landforms-bilingual.svg','Эоловые формы: дю�
 cards('04-15-A-human-modification-bilingual.svg','Изменение рельефа человеком','Human modification of relief',
  [(P+'25-kumtor.jpg','Карьер · рудник Кумтор','Open pit · Kumtor mine',(.5,.5),'kum'),(P+'11-rice-terraces.jpg','Террасирование склонов','Terraced slopes',(.5,.5),'terr'),(P+'25-toktogul-dam.jpg','Плотина · Токтогульская ГЭС','Dam · Toktogul HPP',(.5,.5),'dam')],
  'Три фото: карьер рудника Кумтор, террасы на склонах и плотина Токтогульской ГЭС. / Three photos: Kumtor open pit, terraced slopes and the Toktogul dam.',h=430)
+
+cards('18-D-glacial-landforms-bilingual.svg','Ледниковые формы рельефа Тянь-Шаня','Glacial landforms of the Tien Shan',
+ [(P+'18-inylchek-valley.jpg','Долина ледника Иныльчек','Inylchek glacier valley',(.5,.5),'iny'),(P+'20-merzbacher-iss.jpg','Озеро Мерцбахера · с МКС','Lake Merzbacher · from ISS',(.5,.5),'merz'),(P+'18-khan-tengri.jpg','Хан-Тенгри над ледником','Khan Tengri above the glacier',(.5,.5),'kt')],
+ 'Три фото Центрального Тянь-Шаня: долина ледника Иныльчек, озеро Мерцбахера со спутника и пик Хан-Тенгри. / Three photos of the Central Tien Shan: Inylchek glacier valley, Lake Merzbacher from space and Khan Tengri.',h=430)
+cards('18-H-river-valley-landforms-bilingual.svg','Речные долины Кыргызстана','River valleys of Kyrgyzstan',
+ [(P+'20-naryn-river.jpg','Долина реки Нарын','Naryn River valley',(.5,.5),'nar'),(P+'20-talas-river.jpg','Река Талас','Talas River',(.5,.5),'tal'),(P+'20-boom-gorge-chu.jpg','Боомское ущелье · Чу','Boom gorge · Chu River',(.5,.5),'boom')],
+ 'Три фото речных долин: Нарын, Талас и Боомское ущелье реки Чу. / Three river valley photos: Naryn, Talas and the Chu Boom gorge.',h=430)

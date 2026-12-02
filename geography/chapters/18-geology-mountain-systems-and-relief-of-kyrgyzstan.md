@@ -482,7 +482,7 @@ These processes operate together. For example, tectonic uplift increases river g
 
 *Ледниковая долина Комсомолец (съёмка с вертолёта над ледником Южный Иныльчек), Тянь-Шань. Фото: Maryliflower, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glacier_valley_in_Khan_Tengri_Nature_Park,_Tien_Shan.jpg) / The Komsomolets glacier valley (photographed from a helicopter over the South Inylchek Glacier), Tien Shan. Photo: Maryliflower, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glacier_valley_in_Khan_Tengri_Nature_Park,_Tien_Shan.jpg).*
 
-![Ледниковые формы: кар, рог, арет, висячая долина, трог и морены / Glacial landforms: cirque, horn, arête, hanging valley, trough and moraines](../assets/diagrams/18-D-glacial-landforms-bilingual.svg)
+![Долина ледника Иныльчек, озеро Мерцбахера со спутника и пик Хан-Тенгри. / Inylchek glacier valley, Lake Merzbacher from space and Khan Tengri.](../assets/diagrams/18-D-glacial-landforms-bilingual.svg)
 
 *Оригинальная двуязычная учебная схема, не в масштабе; формы показаны в концептуальном сочетании. / Original bilingual teaching diagram, not to scale; landforms are shown in a conceptual arrangement.*
 
@@ -516,7 +516,7 @@ Hazard maps should be dated and should state the method, scale, data sources and
 
 ## 18.9. Речные долины, террасы и конусы выноса / River Valleys, Terraces and Alluvial Fans
 
-![Формы речной долины: террасы, пойма, действующее русло и конус выноса / River-valley landforms: terraces, floodplain, active channel and alluvial fan](../assets/diagrams/18-H-river-valley-landforms-bilingual.svg)
+![Долины рек Нарын и Талас и Боомское ущелье реки Чу. / Naryn and Talas river valleys and the Chu Boom gorge.](../assets/diagrams/18-H-river-valley-landforms-bilingual.svg)
 
 *Оригинальная двуязычная концептуальная схема; поперечный профиль не в масштабе и не описывает конкретную долину Кыргызстана. / Original bilingual conceptual diagram; the cross-section is not to scale and does not represent a specific Kyrgyz valley.*
 
