@@ -14,7 +14,7 @@
 
 Материалы подготовлены с помощью ИИ (ChatGPT, Claude) по замыслу и под редакцией Азамата Орозобекова. Факты сверяются с источниками, указанными в конце каждой главы.
 
-Лицензия не распространяется на материалы третьих лиц (например, фотографии с Wikimedia Commons): у каждого из них своя лицензия, указанная в подписи и в реестре `IMAGE_SOURCES.md` предмета. Программный код сайта распространяется по лицензии MIT (`LICENSE`).
+Лицензия не распространяется на материалы третьих лиц (например, фотографии с Wikimedia Commons): у каждого из них своя лицензия, указанная в подписи и в реестре `IMAGE_SOURCES.md` предмета. Часть фотографий — под лицензиями CC BY-NC / CC BY-NC-SA: их можно использовать только некоммерчески, и условия CC BY 4.0 атласа на них не распространяются. Программный код сайта распространяется по лицензии MIT (`LICENSE`).
 
 ## English
 
@@ -30,4 +30,4 @@ and indicate if changes were made.
 
 The materials are prepared with the help of AI (ChatGPT, Claude) to the concept and under the editorship of Azamat Orozobekov. Facts are checked against the sources listed at the end of each chapter.
 
-This licence does not cover third-party material (for example, photographs from Wikimedia Commons); each such item keeps its own licence, stated in its caption and in the subject's `IMAGE_SOURCES.md` register. The site's source code is licensed under the MIT License (`LICENSE`).
+This licence does not cover third-party material (for example, photographs from Wikimedia Commons); each such item keeps its own licence, stated in its caption and in the subject's `IMAGE_SOURCES.md` register. Some photographs are under CC BY-NC / CC BY-NC-SA: they may be used for non-commercial purposes only, and the atlas's CC BY 4.0 terms do not apply to them. The site's source code is licensed under the MIT License (`LICENSE`).
