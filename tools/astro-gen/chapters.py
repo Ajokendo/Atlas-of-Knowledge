@@ -8,7 +8,7 @@ BLOCKS = [
  {'id': 'V', 'ru': 'Галактики и Вселенная', 'en': 'Galaxies and the Universe', 'note_ru': 'Млечный Путь, мир галактик, расширение Вселенной, тёмная материя, экзопланеты. Уровень — углублённо.', 'note_en': 'The Milky Way, the world of galaxies, the expanding Universe, dark matter, exoplanets. Level — advanced.'},
  {'id': 'VI', 'ru': 'Практика', 'en': 'Practice', 'note_ru': 'Телескопы, наблюдения невооружённым глазом, космонавтика. Уровень — основы.', 'note_en': 'Telescopes, naked-eye observing, spaceflight. Level — basics.'},
 ]
-PLANNED = [20, 21, 22, 23, 24, 25, 26]
+PLANNED = [21, 22, 23, 24, 25, 26]
 CHAPTERS = [
  ('01', '01-celestial-sphere.html', 'Небесная сфера и созвездия', 'The celestial sphere and constellations', 'Как мы видим небо: координаты на небесной сфере и созвездия.', 'How we see the sky: coordinates on the celestial sphere and constellations.', 'I'),
  ('02', '02-daily-motion.html', 'Суточное движение и широта места', 'Daily motion and your latitude', 'Почему звёзды ходят по кругу и как высота Полярной звезды выдаёт широту.', 'Why the stars circle and how the height of the Pole Star reveals latitude.', 'I'),
