@@ -270,3 +270,65 @@
 | 21–24 | Условные значения моделей (не факты): расстояния до магнита, проницаемость сердечника 500, сопротивление цепи 0,5 Ом, напор 130 м в задаче, сопротивление линии, параметры ползунков | — | 18.11.2026 |
 | 14–20 | Условные значения моделей (не факты): заряды и расстояния, число электронов, сопротивления тела и заземления, мощности приборов, цена кВт·ч, линейность проводимости, пропорциональность пробоя давлению; примеры задач | Условные учебные значения, авторские | 18.11.2026 |
 | 14–20 | Электричество входит в программу 8 класса | Программа по физике 7–9 классов: https://edu.gov.kg/media/files/f34d9f4a-9197-49bd-8e3e-939cb10015e1.pdf | 18.11.2026 |
+
+
+## Фото глав физики (02.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 1, 3, 9, 10, 16, 24, 28, 33, 36, 38, 43 (и комуз в гл. 27).
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 1 | `physics/images/photos/yurt-song-kul.jpg` | Yurts in the Song-Kul valley | Myrzabek Ozubekov | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:SK_yurt_camp_(1_of_1)-8.jpg |
+| 1 | `physics/images/photos/yurt-karakul.jpg` | A yurt by Lake Karakul | Preston Rhea | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyz_Yurt_at_Karakul_Lake.jpg |
+| 2 | `physics/images/photos/snowflake.jpg` | A snowflake under the microscope | Janeklass | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Fernlike_stellar_dendrite_snowflake,_brightfield,_focus_stack.jpg |
+| 3 | `physics/images/photos/rider-tien-shan.jpg` | A rider in the Tien Shan | Thomas Depenbusch (Depi) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(6052093045).jpg |
+| 4 | `physics/images/photos/aneroid-barometer.jpg` | An aneroid barometer | Wikimedia Commons (public domain) | Public domain | https://commons.wikimedia.org/wiki/File:Modern_Aneroid_Barometer.jpg |
+| 4 | `physics/images/photos/iceberg.jpg` | An iceberg | IlyaHaykinson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Glacial_iceberg_in_Argentina.jpg |
+| 5 | `physics/images/photos/harbour-cranes.jpg` | Harbour cranes | CEphoto, Uwe Aranas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Crane-booms-in-Dalian-harbour-01.jpg |
+| 6 | `physics/images/photos/well-sweep.jpg` | A hand-dug well | Cataclasite | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Well.handdug.mali.jpg |
+| 6 | `physics/images/photos/pulley.jpg` | A pulley over a well | ezhuttukari | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Water_well_Pulley.jpg |
+| 7 | `physics/images/photos/sprinters.jpg` | Sprinters on the track | Staff Sgt. Christopher Griffin, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110517-F-3646G-224.jpg |
+| 8 | `physics/images/photos/thermometer.jpg` | A clinical thermometer | Menchi | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Clinical_thermometer_38.7.JPG |
+| 9 | `physics/images/photos/yurt-chongaryk.jpg` | A yurt at the foot of a hill | Nichelle Anderson, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Traditional_Kyrgyz_nomadic_Yurt.jpg |
+| 10 | `physics/images/photos/issyk-kul-shore.jpg` | The northern shore of Issyk-Kul | Thomas Depenbusch (Depi) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(6052644436).jpg |
+| 11 | `physics/images/photos/steam.jpg` | Steam over a pot | W.carter | CC0 | https://commons.wikimedia.org/wiki/File:Steam-boiling_green_asparagus.jpg |
+| 12 | `physics/images/photos/steam-locomotive.jpg` | A steam locomotive | Geof Sheppard | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Minehead_7828_Jubilee_Express.jpg |
+| 13 | `physics/images/photos/weather-station.jpg` | A weather station | Scott Bauer, USDA | Public domain | https://commons.wikimedia.org/wiki/File:Weather_Station_USDA.jpg |
+| 14 | `physics/images/photos/static-slide.jpg` | Hair standing up on a slide | Ken Bosma | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Static_slide.jpg |
+| 14 | `physics/images/photos/lightning.jpg` | Lightning over a lake | JJ Harrison | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sheet_Lightning_over_Mt_Wellington.jpg |
+| 15 | `physics/images/photos/plasma-ball.jpg` | A plasma ball | Chocolateoak | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Plasma_Ball_(short_exposure).jpg |
+| 16 | `physics/images/photos/kyzyl-kopuro-pylon.jpg` | A power-line pylon beside a railway (Kyzyl-Kopuro) | Nikolai Bulykin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB-%D0%9A%D0%BE%D0%BF%D1%83%D1%80%D0%BE,_%D0%BC%D0%BE%D1%81%D1%82_%D0%B8_%D0%BE%D0%BF%D0%BE%D1%80%D0%B0.jpg |
+| 17 | `physics/images/photos/multimeter.jpg` | A multimeter | Javiereduturcios | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Turn_the_multimeter_on.jpg |
+| 18 | `physics/images/photos/electricity-meter.jpg` | Electricity meters | Asurnipal | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kos-Kos_city-Electricity_meter-01ASD.jpg |
+| 19 | `physics/images/photos/copper-electrolysis.jpg` | Copper crystals from electrolysis | 范皓程 | CC0 | https://commons.wikimedia.org/wiki/File:Copper_crystals_obtained_by_electrolysis.jpg |
+| 20 | `physics/images/photos/hv-sign.jpg` | A “High voltage” warning sign | Timberwind | Public domain | https://commons.wikimedia.org/wiki/File:High_voltage_warning_sign_Beromuenster.JPG |
+| 21 | `physics/images/photos/compass.jpg` | A compass | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg |
+| 21 | `physics/images/photos/iron-filings.jpg` | Iron filings in a magnetic field | Wikimedia Commons | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Field_of_magnetised_iron_filings.jpg |
+| 22 | `physics/images/photos/maglev.jpg` | A maglev train | Alex Needham | Public domain | https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg |
+| 25 | `physics/images/photos/pendulum.jpg` | A pendulum | Chase Bohannon | CC0 | https://commons.wikimedia.org/wiki/File:Pendulum_(Chase_Bohannon).jpg |
+| 26 | `physics/images/photos/ripple-tank.jpg` | Waves in a ripple tank | Psgs123xyz | CC0 | https://commons.wikimedia.org/wiki/File:Spherical_Reflection_of_Waves_with_the_focus_as_observed_in_the_Ripple_Tank_Experiment.jpg |
+| 27 | `physics/images/photos/temir-ooz-komuz.jpg` | A Kyrgyz temir ooz komuz (jaw harp) | Byimyrza | Public domain | https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_004.jpg |
+| 28 | `physics/images/photos/burana-tower.jpg` | The Burana Tower | Thomas Depenbusch (Depi) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(36171025581).jpg |
+| 29 | `physics/images/photos/solar-eclipse.jpg` | A total solar eclipse | Luc Viatour | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg |
+| 29 | `physics/images/photos/sundial.jpg` | A sundial | Charlie from UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sundial_(that_seemed_to_be_in_shadow_even_on_a_sunny_day!)_(7434806728).jpg |
+| 30 | `physics/images/photos/mirror-lake.jpg` | A mirror-like lake | Jenny from Taipei | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mirror_Lake_-_Southland.jpg |
+| 31 | `physics/images/photos/rainbow.jpg` | A rainbow | Askarbek | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:May_2012_Rainbow_-_panoramio.jpg |
+| 32 | `physics/images/photos/human-eye.jpg` | A human eye | Qirille | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Human_eye_close_up_2.jpg |
+| 33 | `physics/images/photos/horse-cart.jpg` | The Dungan village of Milyanfan | Vmenkov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:E7998-Milyanfan-village-street.jpg |
+| 33 | `physics/images/photos/soyuz-launch.jpg` | A Soyuz launch | Bill Ingalls, NASA | Public domain | https://commons.wikimedia.org/wiki/File:Soyuz_TMA-5_launch.jpg |
+| 34 | `physics/images/photos/newtons-cradle.jpg` | Newton’s cradle | Sheila Sund | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Newton's_Cradle_(15221366308).jpg |
+| 35 | `physics/images/photos/skater.jpg` | A figure skater | deerstop | CC0 | https://commons.wikimedia.org/wiki/File:2011_World_Figure_Skating_Championships.jpg |
+| 36 | `physics/images/photos/iss-kyrgyzstan.jpg` | Kyrgyzstan from space | NASA / ISS crew | Public domain | https://commons.wikimedia.org/wiki/File:ISS036-E-9717_-_View_of_Kyrgyzstan.jpg |
+| 37 | `physics/images/photos/roller-coaster.jpg` | A roller coaster | David Clayton Ellsworth | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Roller_coaster,_North_Korea_01.jpg |
+| 38 | `physics/images/photos/iss-kyrgyzstan-2.jpg` | Snow-covered mountains of Kyrgyzstan | NASA / ISS crew | Public domain | https://commons.wikimedia.org/wiki/File:ISS006-E-50447_-_View_of_Kyrgyzstan.jpg |
+| 39 | `physics/images/photos/noble-gas-tubes.jpg` | Glowing gas-discharge tubes | Alchemist-hp (www.pse-mendelejew.de) | CC BY-SA 2.0 de | https://commons.wikimedia.org/wiki/File:Edelgase_in_Entladungsroehren.jpg |
+| 40 | `physics/images/photos/geiger-counter.jpg` | A Geiger counter | Boffy b | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Geiger_counter.jpg |
+| 41 | `physics/images/photos/cooling-towers.jpg` | Cooling towers of a nuclear power plant | Wikimedia Commons | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cofrentes_nuclear_power_plant_cooling_towers.jpg |
+| 42 | `physics/images/photos/saturn.jpg` | Saturn | NASA/JPL/Space Science Institute | Public domain | https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg |
+| 43 | `physics/images/photos/central-tien-shan.jpg` | The central Tien Shan from space | ISS Expedition 27 crew | Public domain | https://commons.wikimedia.org/wiki/File:Central_Tien_Shan,_China.JPG |
+| 44 | `physics/images/photos/hot-air-balloon.jpg` | A hot air balloon | Benh Lieu Song | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cappadocia_Balloon_Inflating_Wikimedia_Commons.JPG |
+| 45 | `physics/images/photos/capacitors.jpg` | Electrolytic capacitors | Elcap | CC0 | https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG |
+| 46 | `physics/images/photos/aurora.jpg` | An aurora | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg |
+| 47 | `physics/images/photos/substation.jpg` | An electrical substation | CEphoto, Uwe Aranas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Electrical-Substation-at-Taipei-Zoo-South-Station-01.jpg |
+| 48 | `physics/images/photos/radio-telescope.jpg` | A radio telescope | Steve Jurvetson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg |
+| 49 | `physics/images/photos/gps-satellite.jpg` | A GPS satellite | U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg |
+| 24 | `physics/images/photos/toktogul-reservoir.jpg` | The Toktogul Reservoir from space | NASA Johnson Space Center | Public domain | https://commons.wikimedia.org/wiki/File:Toktogul_Reservoir,_an_artificial_lake_located_in_Kyrgyzstan's_portion_of_the_Tian_Shan_mountain_range_(iss074e0825692).jpg |
