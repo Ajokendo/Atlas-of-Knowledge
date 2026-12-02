@@ -30,7 +30,7 @@ BLOCKS = [{'en': 'Foundations of plane geometry',
   'note_en': 'Ellipse, parabola, hyperbola; geometry on a sphere and the non-Euclidean world. Level — advanced.',
   'note_ru': 'Эллипс, парабола, гипербола; геометрия на сфере и неевклидов мир. Уровень — углублённо.',
   'ru': 'Дальше: конические сечения и сфера'}]
-PLANNED = [13, 14, 17, 24, 26, 27]
+PLANNED = [17, 24, 26, 27]
 # n, slug, ru, en, descRu, descEn, block
 CHAPTERS = [('01',
   '01-angles-parallel.html',
