@@ -1,0 +1,7 @@
+#!/bin/bash
+cd /home/claude/atlas-of-knowledge/tools/astro-gen
+for f in c[0-9]*.py; do python3 $f >/dev/null || echo FAIL $f; done; python3 register.py | tail -1
+cd ../.. && node .github/scripts/check-local-links.mjs | tail -1 && node .github/scripts/check-inline-js.mjs | tail -1 && git add -A && git commit -qm "$1
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01G7qTt2A4gPUhp7Xha7StDJ" && git push -q 2>&1 | tail -1; echo shipped
