@@ -213,3 +213,54 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/juniperus-semiglobosa.jpg` | Juniperus semiglobosa | Dr. Alexey Yakovlev | CC BY 4.0 | https://www.inaturalist.org/observations/286524279 | Alay District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/coregonus-lavaretus.jpg` | Coregonus lavaretus | Andrea Battisti | CC BY 4.0 | https://www.inaturalist.org/observations/248431406 | Photographed in Trento, Italy; whitefish was introduced to Issyk-Kul (iNaturalist) |
 | `biology/images/species/abies-sibirica.jpg` | Abies sibirica | Oleg Kosterin | CC BY 4.0 | https://www.inaturalist.org/observations/402155087 | Altai Nature Reserve, Russia; the Tien Shan Semenov's fir is a close form (iNaturalist) |
+
+
+## Фотогалереи общих глав (02.12.2026)
+Фото Wikimedia Commons (CC0 / общественное достояние / CC BY / CC BY-SA), сжаты до ≤1400 px.
+
+| Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|
+| `biology/images/photos/zoology-trout.jpg` | Brown trout | USFWS Mountain Prairie | Public domain | https://commons.wikimedia.org/wiki/File:Brown_Trout_(51238488071).jpg |
+| `biology/images/photos/zoology-frog.jpg` | Common frog | Chmee2 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rana_temporaria_in_nature_park_Trho%C5%88_in_2014_(2).jpg |
+| `biology/images/photos/zoology-agama.jpg` | Steppe agama | Dûrzan cîrano | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gumgumok-3.jpg |
+| `biology/images/photos/zoology-eagle.jpg` | Golden eagle | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:016_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg |
+| `biology/images/photos/zoology-snow-leopard.jpg` | Snow leopard | Tambako The Jaguar (обработка: Niabot) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Snow_leopard_portrait-2010-07-09.jpg |
+| `biology/images/photos/zoology-honeybee.jpg` | Honey bee | John Severns | Public domain | https://commons.wikimedia.org/wiki/File:European_honey_bee_extracts_nectar.jpg |
+| `biology/images/photos/zoology-snail.jpg` | Garden snail | Zachi Evenor | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Snail-wiki-120-Zachi-Evenor.jpg |
+| `biology/images/photos/zoology-orb-weaver.jpg` | Orb-weaver spider | NorbertNagel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2025_-_Red-legged_Orb-weaver_-_Trichonephila_inaurata_-_02.jpg |
+| `biology/images/photos/botany-leaf-surface.jpg` | Leaf surface under an electron microscope | Louisa Howard (Dartmouth Electron Microscope Facility) | Public domain | https://commons.wikimedia.org/wiki/File:Leaf_epidermis.jpg |
+| `biology/images/photos/botany-vascular-bundle.jpg` | Vascular bundle of a fern rhizome | Anatoly Mikhaltsov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Pteridium_pinetorum_ssp._sibiricum.jpg |
+| `biology/images/photos/botany-root-hairs.jpg` | Root hairs | Oregon Caves from Cave Junction, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mycorhizae_fungus_(10333483254).jpg |
+| `biology/images/photos/botany-fern-sori.jpg` | Fern sori | Vitaium | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Monarch_fern_sori.jpeg |
+| `biology/images/photos/botany-moss.jpg` | Moss with sporophytes | Bob Blaylock | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Moss_Gametophytes_Sporophytes.JPG |
+| `biology/images/photos/botany-wheat.jpg` | Wheat ears | ㇹヮィㇳ | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ears_of_Wheat_-_Aylesham,_Dover_district_of_Kent_-_England.jpg |
+| `biology/images/photos/microbiology-e-coli.jpg` | Escherichia coli (electron micrograph) | NIAID | Public domain | https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(7316101966).jpg |
+| `biology/images/photos/microbiology-bacillus.jpg` | Bacillus subtilis, Gram stain | Dr Graham Beards | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bacillus_subtilis_2.jpg |
+| `biology/images/photos/microbiology-influenza.jpg` | Influenza A virus (electron micrograph) | Центры по контролю и профилактике заболеваний США (CDC) | Public domain | https://commons.wikimedia.org/wiki/File:Influenza_A_virus_-_negative_stain_image_TEM.JPG |
+| `biology/images/photos/microbiology-phage.jpg` | Bacteriophage T2 | SnaxMikn | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Enterobacteria_phage_T2_transmission_electron_micrograph.jpg |
+| `biology/images/photos/microbiology-colonies.jpg` | Bacterial colonies on agar | Bill Branson (обработка Fir0002, Drhx), NCI | Public domain | https://commons.wikimedia.org/wiki/File:Agarplate_redbloodcells_edit.jpg |
+| `biology/images/photos/microbiology-mold.jpg` | Mould colonies | Andrei Trigubovich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BB%D0%B5%D1%81%D0%BD%D0%B5%D0%B2%D1%8B%D1%85_%D0%B3%D1%80%D0%B8%D0%B1%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D1%80%D0%B5%D0%B4%D0%B5.jpg |
+| `biology/images/photos/microbiology-lactobacillus.jpg` | Lactic acid bacteria | Gengiskanhg (предположительно) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Lactobacillus_bulgaricus.jpeg |
+| `biology/images/photos/ecology-song-kul.jpg` | Alpine meadow near Song-Kul | Peretz Partensky | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Horses_alpine_meadow_Kyrgyzstan.jpg |
+| `biology/images/photos/ecology-khan-tengri-valleys.jpg` | Forested valleys and alpine meadows, Khan Tengri Nature Park | Maryliflower | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Aerial_view_of_forested_valleys_and_alpine_meadows,_Khan_Tengri_Nature_Park,_Tien_Shan.jpg |
+| `biology/images/photos/ecology-shepherd.jpg` | Shepherd with a flock | Mirzoulugʻbek | CC0 | https://commons.wikimedia.org/wiki/File:Shepherd_with_a_flock_of_sheep_in_Kyrgyzstan_01.jpg |
+| `biology/images/photos/ecology-lichen.jpg` | Lichens on rock | Tomascastelazo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rock_covered_with_multicolored_patches_of_lichen.jpg |
+| `biology/images/photos/ecology-issyk-kul.jpg` | Issyk-Kul shore | Mzximvs VdB | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Issyk-Kul_lake_sunset_(14939485577).jpg |
+| `biology/images/photos/ecology-talas.jpg` | A valley in the Talas region | Калачев Сергей | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Talas,_Kyrgyzstan_-_panoramio_(3).jpg |
+| `biology/images/photos/evolution-finch.jpg` | Genovesa ground finch | D. Gordon E. Robertson | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Genovesa_Ground_Finch,_female,_Genovesa.jpg |
+| `biology/images/photos/evolution-trilobite.jpg` | Trilobite fossil | Anonymsiy | CC0 | https://commons.wikimedia.org/wiki/File:Trilobite_Fossil.jpg |
+| `biology/images/photos/evolution-ammonite.jpg` | Ammonite in section | Tomomarusan | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Ammonite_section.JPG |
+| `biology/images/photos/evolution-peppered-moth.jpg` | Peppered moth | Ben Sale | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:-1931-_Peppered_Moth_(Biston_betularia)_(40936387433).jpg |
+| `biology/images/photos/evolution-tortoise.jpg` | Galápagos giant tortoise | E bailey | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_giant_tortoise,_head_profile_(Chelonoidis_niger_hoodensis).jpg |
+| `biology/images/photos/evolution-darwin.jpg` | Charles Darwin (1809–1882) | Julia Margaret Cameron | Public domain | https://commons.wikimedia.org/wiki/File:Charles_Darwin_01.jpg |
+| `biology/images/photos/systematics-linnaeus.jpg` | Carl Linnaeus | Alexander Roslin | Public domain | https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9.jpg |
+| `biology/images/photos/systematics-amanita.jpg` | Fly agaric | Tony Wills | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fly_Agaric_mushroom_04.jpg |
+| `biology/images/photos/systematics-herbarium.jpg` | A herbarium sheet | Musée national d’histoire naturelle Luxembourg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ferdinand_Paul_Wirtgen_herbarium_specimen_Rosa.jpg |
+| `biology/images/photos/cell-onion-cells.jpg` | Onion epidermis cells | loganrickert | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_276.jpg |
+| `biology/images/photos/cell-onion-mitosis.jpg` | Mitosis in an onion root tip | staticd | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Onion_root_mitosis.jpg |
+| `biology/images/photos/cell-red-blood-cells.jpg` | Red blood cells (electron micrograph) | Scootdive | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Red_blood_cells_(2).jpg |
+| `biology/images/photos/cell-paramecium.jpg` | Paramecium | Sayanur Rahaman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gram-negative_Bacteria_and_Paramecium_forming_cyst.jpg |
+| `biology/images/photos/cell-elodea.jpg` | Chloroplasts in Elodea cells | Juan Carlos Fonseca Mata | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chloroplasts_-_Microscopic_view_of_Elodea_canadensis.jpg |
+| `biology/images/photos/genetics-mendel.jpg` | Gregor Mendel | Daniel J. Fairbanks | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_Gregor_Johann_Mendel_by_Daniel_J._Fairbanks.jpg |
+| `biology/images/photos/genetics-drosophila.jpg` | Fruit fly | Sanjay Acharya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg |
+| `biology/images/photos/genetics-karyotype.jpg` | Human karyotype (diagram) | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Human_karyotype_with_bands_and_sub-bands.png |

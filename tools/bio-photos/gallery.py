@@ -67,7 +67,7 @@ for i,ch,slug,ru,en,lat,nr,ne,au,lic,fn in D:
     w,h=im.size
     url='https://commons.wikimedia.org/wiki/'+quote('File:'+fn.replace(' ','_'),safe=":_(),.-!'")
     latin=f' <i class="latin">{E(lat)}</i>' if lat else ''
-    c=(f'<figure class="sp-card"><img src="../images/photos/{ch}-{slug}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E(ru)}"><figcaption><b><span class="ru">{E(ru)}</span><span class="en">{E(en)}</span></b>{latin}<small>'
+    c=(f'<figure class="sp-card"><img src="../images/photos/{ch}-{slug}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E(ru)} / {E(en)}"><figcaption><b><span class="ru">{E(ru)}</span><span class="en">{E(en)}</span></b>{latin}<small>'
        f'<span class="ru">{E(nr)} · Фото: {E(au)}, {lic}, <a href="{url}" target="_blank" rel="noopener">Wikimedia Commons</a></span>'
        f'<span class="en">{E(ne)} · Photo: {E(au)}, {lic}, <a href="{url}" target="_blank" rel="noopener">Wikimedia Commons</a></span></small></figcaption></figure>')
     cards.setdefault(ch,[]).append(c)
