@@ -166,7 +166,7 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/ovis-ammon.jpg` | Ovis ammon | James Eaton | CC0 | https://commons.wikimedia.org/wiki/File:Ovis_ammon_350434313.jpg | photographed in Mongolia |
 | `biology/images/species/capra-sibirica.jpg` | Capra sibirica | Griha Hasanov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Capra_sibirica_276630918.jpg | photographed in Kyrgyzstan |
 | `biology/images/species/gazella-subgutturosa.jpg` | Gazella subgutturosa | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Gazella_subgutturosa.jpg | photographed in the Gobi Desert, Mongolia |
-| `biology/images/species/cervus-canadensis.jpg` | Cervus canadensis | автор не указан (наблюдение iNaturalist) | CC0 | https://commons.wikimedia.org/wiki/File:Siberian_Wapiti,_Altanbulag,_T%C3%B6v,_Mongolia.jpg | photographed in Mongolia; the Tien Shan subspecies is a close relative |
+| `biology/images/species/cervus-canadensis.jpg` | Cervus canadensis songaricus | Abujoy | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kirghizstan_16.jpg | Нарынский заповедник, 20.08.2018; кадр обрезан (02.12.2026) |
 | `biology/images/species/otocolobus-manul.jpg` | Otocolobus manul | Barry Stewart | CC BY 4.0 | https://www.inaturalist.org/observations/364058737 | Photographed in the wild, Mongolia (Khalzan) (iNaturalist) |
 | `biology/images/species/sus-scrofa.jpg` | Sus scrofa | df7ii | Public domain | https://commons.wikimedia.org/wiki/File:Frischlinge_mit_Bachen.jpg | location not stated |
 | `biology/images/species/capreolus-pygargus.jpg` | Capreolus pygargus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/156864826 | Issyk-Ata District, Kyrgyzstan (iNaturalist) |
