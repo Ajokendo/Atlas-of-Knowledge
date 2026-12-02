@@ -264,3 +264,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/photos/genetics-mendel.jpg` | Gregor Mendel | Daniel J. Fairbanks | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_Gregor_Johann_Mendel_by_Daniel_J._Fairbanks.jpg |
 | `biology/images/photos/genetics-drosophila.jpg` | Fruit fly | Sanjay Acharya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg |
 | `biology/images/photos/genetics-karyotype.jpg` | Human karyotype (diagram) | Mikael Häggström | CC0 | https://commons.wikimedia.org/wiki/File:Human_karyotype_with_bands_and_sub-bands.png |
+
+## Заметки о поиске кыргызстанских кадров (02.12.2026)
+Проверены iNaturalist (place Кыргызстан, CC0/CC BY/CC BY-SA) и GBIF (страна KG, CC BY/CC0) для ~30 видов с чужими фото. Свободных кыргызстанских снимков годного качества нашлось только для двух видов: чомга (iNat 121552719, Бишкек, Дмитрий Выдраганов, CC BY) и гималайский гриф (iNat 121553731, Кыргызстан, он же, CC BY); файлы `atlas_kg_*.img` скачаны панелью, но не сохранены (нужен перезапуск приложения). Остальное в GBIF — NC-коллекционные образцы, гербарные листы или фото naturgucker с неясной лицензией на изображение (не берём). Для архара, фламинго, стрепета, журавлей, форели, тюльпанов, пихты Семёнова открытых кадров из Кыргызстана нет.
