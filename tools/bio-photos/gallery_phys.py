@@ -62,6 +62,7 @@ D = [
 (52,48,'radio-telescope','Радиотелескоп','A radio telescope','Параболическая антенна собирает радиоволны из космоса','A parabolic dish collects radio waves from space','Steve Jurvetson','CC BY 2.0','Radio telescope The Dish.jpg'),
 (53,49,'gps-satellite','Спутник GPS','A GPS satellite','Часы на спутниках идут иначе, чем на Земле: учтены поправки теории относительности','Satellite clocks run differently from clocks on Earth, so relativity corrections are applied','U.S. Air Force','Public domain','GPS Block IIIA.jpg'),
 (54,24,'toktogul-reservoir','Токтогульское водохранилище из космоса','The Toktogul Reservoir from space','Водохранилище в Тянь-Шане питает каскад ГЭС, дающих около 90 % электричества страны','The Tien Shan reservoir feeds the cascade of hydro plants that supplies about 90% of the country’s electricity','NASA Johnson Space Center','Public domain','Toktogul Reservoir, an artificial lake located in Kyrgyzstan\'s portion of the Tian Shan mountain range (iss074e0825692).jpg'),
+(55,23,'induction-cooktop','Индукционная плита','An induction cooktop','Переменное магнитное поле катушки наводит токи в дне кастрюли — и она нагревается','The coil’s alternating magnetic field induces currents in the pot’s base and heats it','Grillo','CC BY-SA 3.0','Induktionshäll.JPG'),
 ]
 CSS = ('<style>.sp-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}'
        '.sp-card{margin:0;background:#fff;border:1px solid #deded9;min-width:0}.sp-card img{display:block;width:100%;height:170px;object-fit:cover}'
