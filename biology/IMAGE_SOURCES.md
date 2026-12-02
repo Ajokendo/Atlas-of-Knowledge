@@ -163,7 +163,6 @@ The former “rights authority / licence decision pending” wording is supersed
 
 | Файл | Вид | Автор | Лицензия | Источник | Место съёмки |
 |---|---|---|---|---|---|
-| `biology/images/species/ovis-ammon.jpg` | Ovis ammon | James Eaton | CC0 | https://commons.wikimedia.org/wiki/File:Ovis_ammon_350434313.jpg | photographed in Mongolia |
 | `biology/images/species/capra-sibirica.jpg` | Capra sibirica | Griha Hasanov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Capra_sibirica_276630918.jpg | photographed in Kyrgyzstan |
 | `biology/images/species/gazella-subgutturosa.jpg` | Gazella subgutturosa | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Gazella_subgutturosa.jpg | photographed in the Gobi Desert, Mongolia |
 | `biology/images/species/cervus-canadensis.jpg` | Cervus canadensis songaricus | Abujoy | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kirghizstan_16.jpg | Нарынский заповедник, 20.08.2018; кадр обрезан (02.12.2026) |
@@ -172,7 +171,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/ochotona-macrotis.jpg` | Ochotona macrotis | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/166409192 | Ak-Suu District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/aquila-chrysaetos.jpg` | Aquila chrysaetos | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149917154 | Alamedin District, Chüy Region, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/gypaetus-barbatus.jpg` | Gypaetus barbatus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/156771754 | Issyk-Ata District, Kyrgyzstan (iNaturalist) |
-| `biology/images/species/tetraogallus-himalayensis.jpg` | Tetraogallus himalayensis | Alastair Rae | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Himalayan_Snowcock.jpg | location not stated |
 | `biology/images/species/ciconia-nigra.jpg` | Ciconia nigra | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/171237757 | near Osh, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/phoenicopterus-roseus.jpg` | Phoenicopterus roseus | Kate Bazhenova83 | CC0 | https://commons.wikimedia.org/wiki/File:Flamingo_close-up.jpg | location not stated |
 | `biology/images/species/cygnus-cygnus.jpg` | Cygnus cygnus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/162113227 | Issyk-Kul Region, Kyrgyzstan (iNaturalist) |
@@ -187,7 +185,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/schizothorax-intermedius.jpg` | Schizothorax intermedius | Amirekul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Schizothorax_intermedius.jpg | location not stated |
 | `biology/images/species/juglans-regia.jpg` | Juglans regia | surrealpenguin | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Walnut_forest_in_Arslanbab.jpg | walnut forest in Arslanbob, Kyrgyzstan |
 | `biology/images/species/picea-schrenkiana.jpg` | Picea schrenkiana | Patrick Barry | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Picea_schrenkiana_forest_in_the_Tien_Shan_mountains_near_Song-Kul,_Kyrgyzstan.jpg | forest near Song-Kul, Kyrgyzstan |
-| `biology/images/species/juniperus-seravschanica.jpg` | Juniperus seravschanica | Krzysztof Ziarnek, Kenraiz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Juniperus_seravschanica_kz02.jpg | photographed in Oman |
 | `biology/images/species/hippophae-rhamnoides.jpg` | Hippophae rhamnoides | Nikolay Yushnikov | Public domain | https://commons.wikimedia.org/wiki/File:IK_2006_SCN_-_177.JPG | Issyk-Kul shore, Kyrgyzstan |
 | `biology/images/species/malus-sieversii.jpg` | Malus sieversii | Алексей Яковлев (botalex) | CC BY 4.0 | https://www.inaturalist.org/observations/384874565 | Джалал-Абад, 12.07.2026 |
 | `biology/images/species/clematis-songorica.jpg` | Clematis songorica | Svetlana Polevova | CC0 | https://www.inaturalist.org/observations/130674932 | Tong District, Kyrgyzstan (iNaturalist) |
@@ -198,7 +195,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/pelophylax-ridibundus.jpg` | Pelophylax ridibundus | Nikolai Bulykin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Бишкек,_Карагачёвая_роща,_лягушка_озёрная_в_Пионерском_озере_(4).jpg | Карагачёвая роща, Бишкек |
 
 | `biology/images/species/ursus-arctos-isabellinus.jpg` | Ursus arctos isabellinus | Fábio Olmos | CC BY 4.0 | https://www.inaturalist.org/observations/75887472 | Photographed in the wild, Tajikistan (Himalayan subspecies, a close relative of the Tien Shan bear) (iNaturalist) |
-| `biology/images/species/lynx-lynx.jpg` | Lynx lynx | Julia Moning | CC BY 4.0 | https://www.inaturalist.org/observations/143728649 | Photographed in the wild, Bavaria, Germany (iNaturalist) |
 | `biology/images/species/tulipa-kaufmanniana.jpg` | Tulipa kaufmanniana | Hanson59 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tulipa_kaufmanniana2.jpg | Botanical garden, Berlin |
 | `biology/images/species/ichthyaetus-ichthyaetus.jpg` | Ichthyaetus ichthyaetus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149984809 | Alamedin District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/primula-algida.jpg` | Primula algida | Alexey Yakovlev (yakovlev.alexey) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Primula_algida_(Primulaceae)_(32488163454).jpg | Alay, Kyrgyzstan, 2800 m |
@@ -297,3 +293,13 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/tulipa-kolpakowskiana.jpg` | Kolpakowsky's tulip (NC) | achertok | CC BY-NC 4.0 | https://www.inaturalist.org/observations/154120211 |
 | `biology/images/species/fritillaria-eduardii.jpg` | Eduard's fritillary (NC) | rachel_v_murray | CC BY-NC 4.0 | https://www.inaturalist.org/observations/198077908 |
 | `biology/images/species/abies-sibirica-semenovii.jpg` | Semenov's fir (NC) | padraicflood | CC BY-NC-SA 4.0 | https://www.inaturalist.org/observations/135090408 |
+
+
+## Ещё кыргызстанские фото iNaturalist (02.12.2026; CC BY-NC — только некоммерческое использование; убрать, если Атлас станет коммерческим)
+
+| Файл | Что | Автор (iNaturalist) | Лицензия | Источник |
+|---|---|---|---|---|
+| `biology/images/species/ovis-ammon.jpg` | Argali (NC) | nicehelix | CC BY-NC 4.0 | https://www.inaturalist.org/observations/285056546 |
+| `biology/images/species/tetraogallus-himalayensis.jpg` | Himalayan snowcock | opisska | CC BY 4.0 | https://www.inaturalist.org/observations/74408741 |
+| `biology/images/species/juniperus-seravschanica.jpg` | Zeravshan juniper (NC) | kocar | CC BY-NC 4.0 | https://www.inaturalist.org/observations/370406521 |
+| `biology/images/species/lynx-lynx.jpg` | Eurasian lynx (NC) | andrey19780619 | CC BY-NC 4.0 | https://www.inaturalist.org/observations/263053291 |
