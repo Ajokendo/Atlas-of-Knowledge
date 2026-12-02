@@ -210,3 +210,4 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/tulipa-kaufmanniana.jpg` | Tulipa kaufmanniana | Hanson59 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tulipa_kaufmanniana2.jpg | Botanical garden, Berlin |
 | `biology/images/species/ichthyaetus-ichthyaetus.jpg` | Ichthyaetus ichthyaetus | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149984809 | Alamedin District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/primula-algida.jpg` | Primula algida | Alexey Yakovlev (yakovlev.alexey) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Primula_algida_(Primulaceae)_(32488163454).jpg | Alay, Kyrgyzstan, 2800 m |
+| `biology/images/species/juniperus-semiglobosa.jpg` | Juniperus semiglobosa | Dr. Alexey Yakovlev | CC BY 4.0 | https://www.inaturalist.org/observations/286524279 | Alay District, Kyrgyzstan (iNaturalist) |
