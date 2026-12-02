@@ -1,51 +1,53 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Логарифм как показатель', 'A logarithm as an exponent'),
- [('r', 'a', 'Основание a', 'Base a', 2, 10, 1, 2), ('r', 'y', 'Число b', 'Number b', 1, 1000, 1, 8)],
- [('logₐ b', 'logₐ b'), ('Проверка: a^(лог.)', 'Check: a^(log)'), ('Целая степень?', 'Whole power?')],
- 'Логарифм logₐ b — это показатель степени, в которую нужно возвести a, чтобы получить b.', 'The logarithm logₐ b is the exponent to which a must be raised to get b.', ('Шкала степеней основания', 'A scale of powers of the base'),
- r'''const L0=Math.log(v.y)/Math.log(v.a),mx=Math.max(4,Math.ceil(L0)+1);let g=L(40,90,560,90,COL.ink,2);for(let k=0;k<=mx&&k<=8;k++){const x=40+k*(520/Math.min(mx,8));g+=L(x,82,x,98,COL.ink,2)+TX(x,120,String(k),COL.mut,13,"middle",600)}
- const xp=40+Math.min(L0,Math.min(mx,8))*(520/Math.min(mx,8));g+=C(xp,90,8,COL.b)+TX(xp,60,"log = "+fnum(L0,3),COL.b,15,"middle",700);
- const isInt=Math.abs(L0-Math.round(L0))<1e-9;
- return {svg:g,st:[fnum(L0,4),fnum(Math.pow(v.a,L0),3),isInt?U("да","yes"):U("нет","no")],fb:U("log"+v.a+" "+v.y+" — показатель: "+v.a+" в степени "+fnum(L0,3)+" даёт "+v.y+".","log"+v.a+" "+v.y+" is the exponent: "+v.a+" to the power "+fnum(L0,3)+" gives "+v.y+".")}''', '0 0 600 140')
+m1 = M(('Два кубика: сумма очков', 'Two dice: the sum'),
+ [('r', 's', 'Сумма очков', 'The sum', 2, 12, 1, 7)],
+ [('Благоприятных исходов', 'Favourable outcomes'), ('Всех исходов', 'All outcomes'), ('Вероятность P', 'Probability P')],
+ 'Классическая вероятность: P = m / n, где n — число равновозможных исходов, m — число благоприятных. У двух кубиков n = 36.', 'Classical probability: P = m / n where n is the number of equally likely outcomes and m the number of favourable ones. For two dice n = 36.', ('Таблица исходов 6 × 6', 'The 6 × 6 table of outcomes'),
+ r'''let g="",m=0;for(let a=1;a<=6;a++)for(let b=1;b<=6;b++){const x=150+(b-1)*52,y=18+(a-1)*36,ok=a+b===v.s;if(ok)m++;g+=R(x,y,50,34,ok?COL.b:COL.bg,COL.mut,1,3)+TX(x+25,y+22,String(a+b),ok?COL.bg:COL.ink,15,"middle",ok?700:400)}
+ g+=TX(120,120,U("кубик 1","die 1"),COL.mut,12,"end")+TX(300,246,U("кубик 2","die 2"),COL.mut,12,"middle");
+ return {svg:g,st:[m,36,m+"/36 = "+fnum(m/36,3)+" ≈ "+fnum(m/36*100,1)+"%"],fb:v.s===7?U("Сумма 7 — самая вероятная: 6 способов из 36.","Sum 7 is the most likely: 6 ways out of 36."):U("Чем ближе сумма к 7, тем больше способов её получить.","The closer the sum is to 7, the more ways to get it.")}''', '0 0 600 255')
 
-m2 = M(('График логарифма', 'The graph of a logarithm'),
- [('r', 'a', 'Основание a', 'Base a', 1.5, 8, 0.5, 2), ('r', 'x', 'Аргумент x', 'Argument x', 0.1, 10, 0.1, 4)],
- [('logₐ x', 'logₐ x'), ('Обратная aˣ', 'Inverse aˣ'), ('Область определения', 'Domain')],
- 'График логарифма — зеркальное отражение графика aˣ относительно прямой y = x. Он определён только при x &gt; 0.', 'The graph of a logarithm is the mirror image of the graph of aˣ in the line y = x. It is defined only for x &gt; 0.', ('Логарифм и показательная функция', 'Logarithm and exponential'),
- r'''const G=Gr({x0:-3,x1:10,y0:-3,y1:6,L:70,T:10,W:470,H:210});const ly=Math.log(v.x)/Math.log(v.a);let g=G.grid(1,1)+G.fn(t=>Math.pow(v.a,t),COL.b,2.5,-3,10)+G.fn(t=>t,COL.mut,1.5,-3,6,true)+G.fn(t=>Math.log(t)/Math.log(v.a),COL.a,3.5,0.02,10)+G.pt(v.x,ly,COL.c,8);
- return {svg:g,st:[fnum(ly,4),fnum(Math.pow(v.a,ly),4)+" = x","x > 0"],fb:U("Логарифм и показательная функция «отменяют» друг друга.","The logarithm and the exponential “undo” each other.")}''', '0 0 600 250')
+m2 = M(('Противоположное событие', 'The complementary event'),
+ [('r', 'p', 'Вероятность успеха за попытку', 'Success probability per try', 0.05, 0.9, 0.05, 0.2), ('r', 'k', 'Число попыток k', 'Number of tries k', 1, 15, 1, 5)],
+ [('P(ни одного успеха)', 'P(no success)'), ('P(хотя бы один успех)', 'P(at least one success)'), ('Сумма', 'The sum')],
+ 'Вероятности события и противоположного дают 1. Для «хотя бы один» проще найти «ни одного»: P = 1 − (1 − p)ᵏ.', 'The probabilities of an event and its opposite add to 1. For “at least one” it is easier to find “none”: P = 1 − (1 − p)ᵏ.', ('Как растёт шанс «хотя бы раз»', 'How the chance of “at least once” grows'),
+ r'''const G=Gr({x0:0,x1:15,y0:0,y1:1.05,L:80,T:10,W:470,H:210});const f=n=>1-Math.pow(1-v.p,n);let g=G.grid(5,0.25)+G.fn(x=>1-Math.pow(1-v.p,x),COL.a,3.5,0,15)+G.pt(v.k,f(v.k),COL.b,8)+G.seg(0,1,15,1,COL.c,1.5,true);
+ const none=Math.pow(1-v.p,v.k);
+ return {svg:g,st:[fnum(none,4),fnum(1-none,4),fnum(none+1-none,2)],fb:U("Даже при малом шансе p многократные попытки делают успех почти неизбежным.","Even with a small chance p many tries make success almost certain.")}''', '0 0 600 250')
 
-m3 = M(('Свойства логарифмов', 'Properties of logarithms'),
- [('r', 'm', 'Число m', 'Number m', 1, 100, 1, 8), ('r', 'n', 'Число n', 'Number n', 1, 100, 1, 4)],
- [('log₂(m·n)', 'log₂(m·n)'), ('log₂ m + log₂ n', 'log₂ m + log₂ n'), ('log₂(m/n) = log₂ m − log₂ n', 'log₂(m/n) = log₂ m − log₂ n')],
- 'Логарифм превращает умножение в сложение, а деление — в вычитание. Раньше на этом строились логарифмические линейки.', 'A logarithm turns multiplication into addition and division into subtraction. Slide rules were once built on this.', ('Сложение длин вместо умножения', 'Adding lengths instead of multiplying'),
- r'''const l2=x=>Math.log(x)/Math.LN2,a=l2(v.m),b=l2(v.n),sc=500/Math.max(a+b,1);let g=R(50,40,a*sc,34,COL.a,COL.ink,1.5,2)+R(50+a*sc,40,b*sc,34,COL.b,COL.ink,1.5,2)+TX(50+a*sc/2,62,"log₂ "+v.m,COL.bg,13,"middle",700)+TX(50+a*sc+b*sc/2,62,"log₂ "+v.n,COL.bg,13,"middle",700)+TX(300,120,"log₂("+v.m+"·"+v.n+") = "+fnum(a+b,3),COL.ink,18,"middle",700);
- return {svg:g,st:[fnum(l2(v.m*v.n),4),fnum(a+b,4),fnum(l2(v.m/v.n),4)+" = "+fnum(a-b,4)],fb:U("Длины отрезков складываются — это и есть логарифм произведения.","The lengths add up — that is the logarithm of the product.")}''', '0 0 600 150')
+m3 = M(('Частота и вероятность', 'Frequency and probability'),
+ [('r', 'p', 'Вероятность p', 'Probability p', 0.1, 0.9, 0.1, 0.5), ('r', 'n', 'Число испытаний n', 'Number of trials n', 10, 2000, 10, 200)],
+ [('Частота успехов', 'Frequency of successes'), ('Вероятность p', 'Probability p'), ('Отличие', 'Difference')],
+ 'Частота события в серии испытаний при росте n всё ближе к вероятности (закон больших чисел). Последовательность «испытаний» — псевдослучайная, детерминированная, чтобы все видели одно и то же.', 'The frequency of an event in a series of trials gets closer to the probability as n grows (the law of large numbers). The sequence of “trials” is pseudo-random and deterministic so that everyone sees the same.', ('Частота в зависимости от n', 'Frequency against n'),
+ r'''let s=12345;const rnd=()=>{s=(s+0x6D2B79F5)|0;let t=Math.imul(s^(s>>>15),1|s);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296};const N=2000,fr=[];let hits=0;for(let i=1;i<=N;i++){if(rnd()<v.p)hits++;fr.push(hits/i)}
+ const G=Gr({x0:0,x1:N,y0:0,y1:1,L:80,T:10,W:470,H:210});let g=G.grid(500,0.25)+G.seg(0,v.p,N,v.p,COL.c,2,true);let pts=[];for(let i=1;i<=v.n;i+=Math.max(1,Math.floor(v.n/200)))pts.push([G.X(i),G.Y(fr[i-1])]);g+=pline(pts,COL.a,3)+G.pt(v.n,fr[v.n-1],COL.b,7);
+ return {svg:g,st:[fnum(fr[v.n-1],4),fnum(v.p,2),fnum(Math.abs(fr[v.n-1]-v.p),4)],fb:U("После 10 испытаний частота «скачет», после 1000 — почти равна p, но совпадает с ней редко точно.","After 10 trials the frequency jumps around; after 1000 it is close to p but rarely exactly equal.")}''', '0 0 600 250')
 
-chapter('54', '54-logarithms.html', 'VII', ('Логарифмы', 'Logarithms'),
- ('Логарифм как показатель степени, его график и три главных свойства.', 'A logarithm as an exponent, its graph and the three main properties.'),
- ('Землетрясение в 6 баллов магнитуды выделяет энергии не в 6, а примерно в миллионы раз больше, чем слабое в 2 балла. Почему шкала сделана так, что числа маленькие, а различия огромные?', 'A magnitude-6 earthquake releases not 6 times but millions of times more energy than a weak one of magnitude 2. Why is the scale built so that the numbers are small but the differences huge?'),
- ('Разгадка: шкала логарифмическая', 'The answer: the scale is logarithmic'),
- ('Магнитуда — логарифм измеренной величины: рост на единицу означает, что амплитуда колебаний вырастает в 10 раз (энергия — примерно в 32 раза). Поэтому разница в 4 единицы — это 10⁴ = 10 000 раз по амплитуде и около 10⁶ по энергии. Логарифмические шкалы используют там, где величины различаются в миллионы раз: магнитуда, децибелы, pH.', 'Magnitude is a logarithm of the measured quantity: one unit means the amplitude grows 10 times (energy about 32 times). So a 4-unit difference is 10⁴ = 10,000 times in amplitude and about 10⁶ in energy. Logarithmic scales are used where quantities differ by millions: magnitude, decibels, pH.'),
- [S('def', 'Что такое логарифм', 'What a logarithm is', ('<strong>logₐ b = x</strong> означает aˣ = b (a &gt; 0, a ≠ 1, b &gt; 0). Например, log₂ 8 = 3, потому что 2³ = 8; log₁₀ 1000 = 3. Основное логарифмическое тождество: a^(logₐ b) = b. Десятичный логарифм lg b — по основанию 10, натуральный ln b — по основанию e.', '<strong>logₐ b = x</strong> means aˣ = b (a &gt; 0, a ≠ 1, b &gt; 0). For example log₂ 8 = 3 because 2³ = 8; log₁₀ 1000 = 3. The basic identity: a^(logₐ b) = b. The common logarithm lg b has base 10, the natural one ln b has base e.'),
-    ('logₐ b = x ⇔ aˣ = b', '', 'logₐ b = x ⇔ aˣ = b'), m1),
-  S('graph', 'График', 'The graph', ('Логарифмическая функция y = logₐ x — обратная к y = aˣ. Определена при x &gt; 0, проходит через (1; 0), при a &gt; 1 возрастает: медленно, но без предела. Ось y — вертикальная асимптота.', 'The logarithmic function y = logₐ x is the inverse of y = aˣ. It is defined for x &gt; 0, passes through (1; 0) and for a &gt; 1 increases slowly but without bound. The y-axis is a vertical asymptote.'),
-    ('y = logₐ x,  x > 0', '', 'y = logₐ x,  x > 0'), m2),
-  S('props', 'Свойства', 'Properties', ('<strong>logₐ(mn) = logₐ m + logₐ n</strong>; <strong>logₐ(m/n) = logₐ m − logₐ n</strong>; <strong>logₐ mᵖ = p · logₐ m</strong>. Формула перехода к другому основанию: logₐ b = lg b / lg a — так считают на калькуляторе.', '<strong>logₐ(mn) = logₐ m + logₐ n</strong>; <strong>logₐ(m/n) = logₐ m − logₐ n</strong>; <strong>logₐ mᵖ = p · logₐ m</strong>. Change of base: logₐ b = lg b / lg a — this is how a calculator computes it.'),
-    ('logₐ(mn) = logₐ m + logₐ n', '', 'logₐ(mn) = logₐ m + logₐ n'), m3)],
- [TK(('Вычислить', 'Compute'), ('Найдите log₃ 81 и log₂ (1/8).', 'Find log₃ 81 and log₂ (1/8).'), '', '3⁴ = 81 → 4; 2⁻³ = 1/8 → −3.', ('4 и −3.', '4 and −3.')),
-  TK(('Сумма', 'Sum'), ('Вычислите log₂ 8 + log₂ 4.', 'Compute log₂ 8 + log₂ 4.'), '', '= log₂ 32 = 5.', '5.'),
-  TK(('Степень', 'Power'), ('Вычислите log₅ 25³.', 'Compute log₅ 25³.'), '', '3 · log₅ 25 = 3 · 2 = 6.', '6.'),
-  TK(('Магнитуда', 'Magnitude'), ('Во сколько раз амплитуда при магнитуде 7 больше, чем при 5?', 'How many times larger is the amplitude at magnitude 7 than at 5?'), '', '10⁷⁻⁵ = 100.', ('В 100 раз.', '100 times.')),
-  TK(('Область', 'Domain'), ('Для каких x определён log₂(x − 3)?', 'For which x is log₂(x − 3) defined?'), '', 'x − 3 > 0, значит x > 3.', 'x > 3.')],
- [Q('log₂ 8 =', 'log₂ 8 =', '3', '4', '2', ('2³ = 8.', '2³ = 8.')),
-  Q('log₁₀ 1000 =', 'log₁₀ 1000 =', '3', '10', '100', ('10³ = 1000.', '10³ = 1000.')),
-  Q('logₐ 1 =', 'logₐ 1 =', '0', '1', 'a', ('a⁰ = 1.', 'a⁰ = 1.')),
-  Q('log₂ 4 + log₂ 8 =', 'log₂ 4 + log₂ 8 =', '5', '12', '32', ('log₂ 32.', 'log₂ 32.')),
-  Q('log₂ x определён при', 'log₂ x is defined for', 'x > 0', 'любом x', 'x < 0', ('Аргумент положителен.', 'The argument is positive.')),
-  Q('Логарифм и aˣ — это функции', 'Logarithm and aˣ are', ('взаимно обратные', 'inverse to each other'), ('одинаковые', 'identical'), ('противоположные', 'opposite'), ('Они «отменяют» друг друга.', 'They undo each other.')),
-  Q('log₃ 3⁵ =', 'log₃ 3⁵ =', '5', '3', '15', ('Показатель степени.', 'The exponent.')),
-  Q('Рост магнитуды на 1 даёт амплитуду', 'A rise of magnitude by 1 gives an amplitude', ('в 10 раз больше', '10 times larger'), ('на 1 больше', '1 larger'), ('в 2 раза больше', '2 times larger'), ('Логарифм по основанию 10.', 'A base-10 logarithm.'))],
- src=[('Wikipedia: Logarithm', 'https://en.wikipedia.org/wiki/Logarithm'), ('Wikipedia: Richter magnitude scale', 'https://en.wikipedia.org/wiki/Richter_magnitude_scale'), ('OpenStax: Algebra and Trigonometry 2e', 'https://openstax.org/details/books/algebra-and-trigonometry-2e')])
+chapter('54', '54-probability.html', 'VIII', ('Вероятность события', 'Probability of an event'),
+ ('Равновозможные исходы, формула P = m/n, противоположные события и закон больших чисел.', 'Equally likely outcomes, the formula P = m/n, complementary events and the law of large numbers.'),
+ ('В настольной игре нужно выбросить на двух кубиках сумму 7 или 12, чтобы выйти из «тюрьмы». Что выгоднее ждать?', 'In a board game you must roll a sum of 7 or 12 with two dice to get out of “jail”. Which one is better to wait for?'),
+ ('Разгадка: 7 — в шесть раз вероятнее', 'The answer: 7 is six times as likely'),
+ ('Всего 36 равновозможных пар. Сумма 7 получается шестью способами (1+6, 2+5, 3+4 и обратные), сумма 12 — единственным (6+6). Поэтому P(7) = 6/36 = 1/6, а P(12) = 1/36. Знание вероятностей помогает в играх, но не гарантирует результат в каждой отдельной партии.', 'There are 36 equally likely pairs. A sum of 7 arises in six ways (1+6, 2+5, 3+4 and the reverses), a sum of 12 in only one (6+6). So P(7) = 6/36 = 1/6 and P(12) = 1/36. Knowing probabilities helps in games but does not guarantee the result of any single round.'),
+ [S('cl', 'Классическая вероятность', 'Classical probability', ('Если все n исходов опыта равновозможны, а событию благоприятны m из них, то <strong>P(A) = m / n</strong>. Всегда 0 ≤ P ≤ 1: 0 — невозможное, 1 — достоверное. Бросок монеты: P(орёл) = 1/2. Одна карта из 36: P(туз) = 4/36 = 1/9.', 'If all n outcomes of an experiment are equally likely and m of them favour the event then <strong>P(A) = m / n</strong>. Always 0 ≤ P ≤ 1: 0 — impossible, 1 — certain. Coin toss: P(heads) = 1/2. One card from 36: P(ace) = 4/36 = 1/9.'),
+    ('P(A) = m / n', '', 'P(A) = m / n'), m1),
+  S('opp', 'Противоположные и несовместные события', 'Complementary and mutually exclusive events', ('<strong>P(не A) = 1 − P(A)</strong>. Несовместные события не происходят вместе, поэтому P(A или B) = P(A) + P(B). Для «хотя бы один» удобно считать через противоположное: 1 − (вероятность «ни одного»).', '<strong>P(not A) = 1 − P(A)</strong>. Mutually exclusive events cannot occur together, so P(A or B) = P(A) + P(B). For “at least one” it is convenient to use the opposite: 1 − (the probability of “none”).'),
+    ('P(не A) = 1 − P(A)', '', 'P(not A) = 1 − P(A)'), m2),
+  S('freq', 'Частота и закон больших чисел', 'Frequency and the law of large numbers', ('Опыт можно повторять: <strong>частота</strong> = число успехов / число испытаний. При большом числе испытаний частота приближается к вероятности — так оценивают вероятность, когда исходы неравновозможны (бракованная деталь, дождливый день). Но на коротких сериях разброс велик.', 'An experiment can be repeated: the <strong>frequency</strong> = successes / trials. For many trials the frequency approaches the probability — this is how probability is estimated when outcomes are not equally likely (a faulty part, a rainy day). But short series vary a lot.'),
+    ('частота → P при n → ∞', '', 'frequency → P as n → ∞'), m3)],
+ [TK(('Кубик', 'A die'), ('Вероятность выпадения чётного числа на кубике?', 'The probability of rolling an even number on a die?'), '', '3/6 = 1/2.', '1/2.'),
+  TK(('Сумма', 'The sum'), ('Вероятность суммы 5 на двух кубиках?', 'The probability of a sum of 5 on two dice?'), '1+4, 2+3, 3+2, 4+1', '4/36 = 1/9.', '1/9.'),
+  TK(('Противоположное', 'Complement'), ('Вероятность дождя 0,3. Вероятность отсутствия дождя?', 'The probability of rain is 0.3. The probability of no rain?'), '', '1 − 0,3 = 0,7.', '0.7.'),
+  TK(('Хотя бы раз', 'At least once'), ('Монету бросили 3 раза. Вероятность хотя бы одного орла?', 'A coin is tossed 3 times. The probability of at least one head?'), '', '1 − (1/2)³ = 7/8.', '7/8.'),
+  TK(('Карты', 'Cards'), ('Из колоды 36 карт берут одну. Вероятность красной масти?', 'One card from a 36-card deck. The probability of a red suit?'), '', '18/36 = 1/2.', '1/2.')],
+ [Q('P(A) = ', 'P(A) = ', ('m / n', 'm / n'), ('n / m', 'n / m'), ('m · n', 'm · n'), ('Благоприятные к всем.', 'Favourable to all.')),
+  Q('Вероятность достоверного события', 'The probability of a certain event', '1', '0', '0,5', ('Всегда происходит.', 'Always happens.')),
+  Q('P(не A) =', 'P(not A) =', '1 − P(A)', 'P(A) − 1', '−P(A)', ('Дополнение.', 'Complement.')),
+  Q('Исходов у двух кубиков', 'Outcomes for two dice', '36', '12', '6', ('6 · 6.', '6 · 6.')),
+  Q('Сумма 12 на двух кубиках: вероятность', 'A sum of 12 on two dice: probability', '1/36', '1/12', '1/6', ('Только 6+6.', 'Only 6+6.')),
+  Q('Вероятность может быть', 'A probability can be', ('от 0 до 1', 'from 0 to 1'), ('от −1 до 1', 'from −1 to 1'), ('больше 1', 'greater than 1'), ('Определение.', 'Definition.')),
+  Q('Закон больших чисел: частота при росте n', 'The law of large numbers: the frequency as n grows', ('приближается к P', 'approaches P'), ('равна P', 'equals P'), ('растёт', 'grows'), ('Приближается.', 'Approaches.')),
+  Q('Монета, 2 броска, хотя бы один орёл', 'A coin, 2 tosses, at least one head', '3/4', '1/2', '1/4', ('1 − 1/4.', '1 − 1/4.'))],
+ src=[('Wikipedia: Probability', 'https://en.wikipedia.org/wiki/Probability'), ('Wikipedia: Law of large numbers', 'https://en.wikipedia.org/wiki/Law_of_large_numbers'), ('OpenStax: Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e')],
+ note=('Сюжет с настольной игрой придуман; «испытания» в модели — псевдослучайные.', 'The board-game story is invented; the “trials” in the model are pseudo-random.'))

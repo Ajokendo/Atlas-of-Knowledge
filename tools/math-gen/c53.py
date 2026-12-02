@@ -1,50 +1,52 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Рост и убывание: график aˣ', 'Growth and decay: the graph of aˣ'),
- [('r', 'a', 'Основание a', 'Base a', 0.2, 4, 0.1, 2), ('r', 'x', 'Показатель x', 'Exponent x', -3, 4, 0.5, 2)],
- [('aˣ при выбранном x', 'aˣ at the chosen x'), ('Характер', 'Behaviour'), ('Через точку', 'Through the point')],
- 'При a &gt; 1 функция возрастает, при 0 &lt; a &lt; 1 убывает. Все графики проходят через (0; 1), и aˣ всегда положительна.', 'For a &gt; 1 the function increases; for 0 &lt; a &lt; 1 it decreases. All graphs pass through (0; 1) and aˣ is always positive.', ('График показательной функции', 'The graph of an exponential function'),
- r'''const G=Gr({x0:-4,x1:5,y0:-1,y1:12,L:90,T:10,W:450,H:210});const y=Math.pow(v.a,v.x);let g=G.grid(1,2)+G.fn(t=>Math.pow(v.a,t),COL.a,3.5,-4,5)+G.pt(0,1,COL.c,6)+G.seg(v.x,0,v.x,Math.min(y,12),COL.mut,1.5)+G.pt(v.x,Math.min(y,12),COL.b,8);
- return {svg:g,st:[fnum(y,4),v.a>1?U("возрастает","increasing"):v.a<1?U("убывает","decreasing"):U("постоянная y = 1","constant y = 1"),"(0; 1)"],fb:U("Показательная функция не бывает отрицательной или нулевой: aˣ > 0.","An exponential function is never negative or zero: aˣ > 0.")}''', '0 0 600 250')
+m1 = M(('Перестановки: n!', 'Permutations: n!'),
+ [('r', 'n', 'Число предметов n', 'Number of objects n', 1, 5, 1, 4), ('r', 'i', 'Номер перестановки', 'Permutation number', 0, 119, 1, 5)],
+ [('n! = 1·2·…·n', 'n! = 1·2·…·n'), ('Номер (по кругу)', 'Number (cyclic)'), ('Следующий ряд из n!', 'Next row of n!')],
+ 'Расставить n разных предметов в ряд можно n! способами: на первое место n вариантов, на второе n − 1 и т. д. Бегунок листает все расстановки по порядку.', 'n different objects can be put in a row in n! ways: n options for the first place, n − 1 for the second and so on. The slider pages through all arrangements in order.', ('Одна из расстановок', 'One of the arrangements'),
+ r'''const N=v.n,tot=fact(N),idx=v.i%tot;let pool=[];for(let j=0;j<N;j++)pool.push(j);let k=idx,perm=[];for(let j=N;j>=1;j--){const f=fact(j-1),q2=Math.floor(k/f);k%=f;perm.push(pool.splice(q2,1)[0])}
+ const cl=[COL.a,COL.b,COL.c,COL.ink,COL.mut],ch=["А","Б","В","Г","Д"];let g="";perm.forEach((p,j)=>{const x=300+(j-(N-1)/2)*80;g+=C(x,90,30,cl[p])+TX(x,98,ch[p],COL.bg,24,"middle",700)});
+ return {svg:g,st:[N+"! = "+tot,(idx+1)+" / "+tot,(N+1)+"! = "+fact(N+1)],fb:U("Каждое новое место умножает число расстановок: 5! = 120, 10! уже 3 628 800.","Each new place multiplies the number of arrangements: 5! = 120, 10! is already 3,628,800.")}''', '0 0 600 150')
 
-m2 = M(('Удвоение и полураспад', 'Doubling and half-life'),
- [('s', 'k', 'Процесс', 'Process', ['удвоение (бактерии)', 'полураспад (вещество)'], ['doubling (bacteria)', 'half-life (a substance)'], 0), ('r', 'T', 'Период T (шаг), ч', 'Period T (step), h', 1, 10, 1, 3), ('r', 'N', 'Начальное количество', 'Initial amount', 1, 100, 1, 10), ('r', 't', 'Время t, ч', 'Time t, h', 0, 40, 1, 12)],
- [('Через время t', 'After time t'), ('Число периодов', 'Number of periods'), ('Формула', 'Formula')],
- 'Если количество каждые T часов удваивается (или уменьшается вдвое), то после t часов оно равно N·2^(t/T) (или N·2^(−t/T)).', 'If the amount doubles (or halves) every T hours, then after t hours it equals N·2^(t/T) (or N·2^(−t/T)).', ('Изменение количества со временем (условная модель)', 'The change of amount over time (illustrative model)'),
- r'''const sg=v.k===0?1:-1,F=t=>v.N*Math.pow(2,sg*t/v.T),mx=Math.max(F(0),F(40),1);const G=Gr({x0:0,x1:40,y0:0,y1:Math.min(mx*1.1,v.N*60),L:90,T:10,W:450,H:210});let g=G.grid(10,Math.max(1,Math.round(Math.min(mx,v.N*60)/4)))+G.fn(F,COL.a,3.5,0,40)+G.pt(v.t,F(v.t),COL.b,8);
- return {svg:g,st:[fnum(F(v.t),2),fnum(v.t/v.T,2),v.N+"·2"+(sg<0?"^(−t/"+v.T+")":"^(t/"+v.T+")")],fb:U("Условная модель: реальные процессы только приближённо подчиняются такой формуле.","An illustrative model: real processes only approximately follow such a formula.")}''', '0 0 600 250')
+m2 = M(('Размещения и сочетания', 'Arrangements and combinations'),
+ [('r', 'n', 'Всего n', 'Total n', 1, 12, 1, 6), ('r', 'k', 'Выбираем k', 'Choose k', 0, 12, 1, 3)],
+ [('Размещения A = n!/(n−k)! (порядок важен)', 'Arrangements A = n!/(n−k)! (order matters)'), ('Сочетания C = n!/(k!(n−k)!)', 'Combinations C = n!/(k!(n−k)!)'), ('A = C·k!', 'A = C·k!')],
+ 'Если порядок выбранных важен (призёры соревнования) — размещения. Если важен лишь состав (команда) — сочетания: каждое сочетание даёт k! размещений.', 'If the order of the chosen matters (prize winners) — arrangements. If only the set matters (a team) — combinations: each combination gives k! arrangements.', ('Выбранные k из n', 'k chosen from n'),
+ r'''const k=Math.min(v.k,v.n),n=v.n;let g="";for(let i=0;i<n;i++){const x=300+(i-(n-1)/2)*Math.min(44,520/n);g+=C(x,80,16,i<k?COL.b:COL.bg,COL.ink,2)+TX(x,86,String(i+1),i<k?COL.bg:COL.ink,14,"middle",700)}
+ const A=fact(n)/fact(n-k),Cc=nCr(n,k);
+ return {svg:g,st:[A.toLocaleString("ru-RU"),Cc.toLocaleString("ru-RU"),Cc+"·"+fact(k)+" = "+Cc*fact(k)],fb:k===0||k===n?U("C(n, 0) = C(n, n) = 1: выбрать «ничего» или «всё» можно одним способом.","C(n, 0) = C(n, n) = 1: choosing “nothing” or “everything” can be done in one way."):U("Из "+n+" выбрать "+k+": "+Cc+" составов; если ещё и расставить — "+A+".","From "+n+" choose "+k+": "+Cc+" selections; arranging them too — "+A+".")}''', '0 0 600 135')
 
-m3 = M(('Число e', 'The number e'),
- [('r', 'n', 'Число делений года n', 'Number of compounding periods n', 1, 365, 1, 4)],
- [('(1 + 1/n)ⁿ', '(1 + 1/n)ⁿ'), ('Предел e', 'The limit e'), ('Отличие', 'The difference')],
- 'Если делить год на всё больше частей и начислять процент всё чаще, итоговая сумма не растёт бесконечно: она приближается к числу e ≈ 2,71828.', 'If we split a year into more and more parts and compound more often, the total does not grow without limit: it approaches the number e ≈ 2.71828.', ('Значения (1 + 1/n)ⁿ при разных n', 'Values of (1 + 1/n)ⁿ for different n'),
- r'''const f=n=>Math.pow(1+1/n,n),G=Gr({x0:0,x1:60,y0:2,y1:3,L:90,T:10,W:450,H:210});let g=G.grid(10,0.2)+G.fn(x=>f(Math.max(x,1)),COL.a,3.5,1,60)+G.seg(0,Math.E,60,Math.E,COL.c,2,true);if(v.n<=60)g+=G.pt(v.n,f(v.n),COL.b,8);
- return {svg:g,st:[fnum(f(v.n),6),fnum(Math.E,6),fnum(Math.E-f(v.n),6)],fb:U("Чем больше n, тем ближе к e: e — предел, а не точная дробь.","The larger n, the closer to e: e is a limit, not an exact fraction.")}''', '0 0 600 250')
+m3 = M(('Треугольник Паскаля', 'Pascal’s triangle'),
+ [('r', 'n', 'Строка n', 'Row n', 0, 8, 1, 6), ('r', 'k', 'Место k', 'Position k', 0, 8, 1, 2)],
+ [('C(n, k)', 'C(n, k)'), ('Сумма строки = 2ⁿ', 'Row sum = 2ⁿ'), ('Коэффициент в (a + b)ⁿ', 'Coefficient in (a + b)ⁿ')],
+ 'Числа C(n, k) образуют треугольник: каждое равно сумме двух над ним. Сумма строки n равна 2ⁿ, а сами числа — коэффициенты разложения (a + b)ⁿ.', 'The numbers C(n, k) form a triangle: each equals the sum of the two above it. The sum of row n is 2ⁿ and the numbers are the coefficients of the expansion of (a + b)ⁿ.', ('Строки 0–8', 'Rows 0–8'),
+ r'''const kk=Math.min(v.k,v.n);let g="";for(let r=0;r<=8;r++)for(let c=0;c<=r;c++){const x=300+(c-r/2)*52,y=22+r*27,sel=(r===v.n&&c===kk),inrow=(r===v.n);g+=(sel?C(x,y-5,14,COL.b):inrow?C(x,y-5,14,COL.a+"44"):"")+TX(x,y,String(nCr(r,c)),sel?COL.bg:COL.ink,13,"middle",sel?700:400)}
+ return {svg:g,st:[nCr(v.n,kk),Math.pow(2,v.n),nCr(v.n,kk)+"·a"+supn(v.n-kk)+"·b"+supn(kk)],fb:U("(a + b)"+supn(v.n)+" = Σ C("+v.n+", k)·aⁿ⁻ᵏ·bᵏ — здесь выбрано слагаемое с b в степени "+kk+".","(a + b)"+supn(v.n)+" = Σ C("+v.n+", k)·aⁿ⁻ᵏ·bᵏ — the term with b to the power "+kk+" is chosen.")}''', '0 0 600 245')
 
-chapter('53', '53-exponential.html', 'VII', ('Показательная функция', 'The exponential function'),
- ('Функции вида aˣ: удвоение, полураспад, сложные проценты и число e.', 'Functions of the form aˣ: doubling, half-life, compound interest and the number e.'),
- ('Вам предлагают на месяц два варианта подарка. Первый: каждый день по 1 000 сомов. Второй: в первый день 1 сом, а каждый следующий день вдвое больше предыдущего.\n\nЧто выгоднее за 30 дней?', 'You are offered two gift options for a month. The first: 1,000 som each day. The second: 1 som on the first day and each next day twice the previous.\n\nWhich is better over 30 days?'),
- ('Разгадка: второй, получится более 1 млрд', 'The answer: the second, over 1 billion'),
- ('Первый вариант за 30 дней — 30 000 сомов. Во втором в день n выплата 2ⁿ⁻¹; в 30-й день 2²⁹ ≈ 537 млн сомов, а сумма за 30 дней 2³⁰ − 1 ≈ 1,07 млрд. Показательный рост поначалу выглядит скромным (1, 2, 4, 8…), но неизбежно обгоняет любой линейный.', 'The first option over 30 days is 30,000 som. In the second the payout on day n is 2ⁿ⁻¹; on day 30 it is 2²⁹ ≈ 537 million som, and the total over 30 days is 2³⁰ − 1 ≈ 1.07 billion. Exponential growth looks modest at first (1, 2, 4, 8…) but inevitably overtakes any linear growth.'),
- [S('def', 'Показательная функция', 'The exponential function', ('<strong>y = aˣ</strong> (a &gt; 0, a ≠ 1). Степень с нулевым показателем равна 1, с отрицательным — обратному числу: a⁻ⁿ = 1/aⁿ, с дробным — корню: a^(1/n) = ⁿ√a. Область значений — все положительные числа. Свойства: aˣ · aʸ = aˣ⁺ʸ, (aˣ)ʸ = aˣʸ.', '<strong>y = aˣ</strong> (a &gt; 0, a ≠ 1). A power with exponent zero is 1, with a negative one the reciprocal: a⁻ⁿ = 1/aⁿ, with a fractional one a root: a^(1/n) = ⁿ√a. The range is all positive numbers. Properties: aˣ · aʸ = aˣ⁺ʸ, (aˣ)ʸ = aˣʸ.'),
-    ('aˣ · aʸ = aˣ⁺ʸ', '', 'aˣ · aʸ = aˣ⁺ʸ'), m1),
-  S('growth', 'Рост и распад', 'Growth and decay', ('Если величина умножается на одно и то же число за равные промежутки времени, она меняется по показательному закону: N(t) = N₀ · 2^(t/T) — удвоение за период T; N(t) = N₀ · 2^(−t/T) — полураспад. Так моделируют размножение бактерий, радиоактивный распад, сложные проценты, но только при условиях, когда модель выполняется.', 'If a quantity is multiplied by the same number over equal time intervals it changes exponentially: N(t) = N₀ · 2^(t/T) — doubling every period T; N(t) = N₀ · 2^(−t/T) — a half-life. This models bacterial growth, radioactive decay and compound interest — but only while the model holds.'),
-    ('N = N₀·2^(t/T)', '', 'N = N₀·2^(t/T)'), m2),
-  S('e', 'Число e', 'The number e', ('Предел (1 + 1/n)ⁿ при n → ∞ — число <strong>e ≈ 2,71828</strong>, как π, иррациональное. Показательная функция eˣ особенна: скорость её роста в каждой точке равна самому значению. Поэтому её используют в уравнениях роста, охлаждения, разряда конденсатора.', 'The limit of (1 + 1/n)ⁿ as n → ∞ is the number <strong>e ≈ 2.71828</strong>, irrational like π. The exponential eˣ is special: its rate of growth at each point equals its own value. This is why it appears in equations of growth, cooling and capacitor discharge.'),
-    ('e ≈ 2,71828', '', 'e ≈ 2.71828'), m3)],
- [TK(('Значение', 'Value'), ('Найдите 2⁻³ и 8^(1/3).', 'Find 2⁻³ and 8^(1/3).'), '', '2⁻³ = 1/8; 8^(1/3) = 2.', ('1/8 и 2.', '1/8 and 2.')),
-  TK(('Свойства', 'Properties'), ('Упростите 3⁵ · 3⁻² и (2³)².', 'Simplify 3⁵ · 3⁻² and (2³)².'), '', '3³ = 27; 2⁶ = 64.', '27; 64.'),
-  TK(('Рост', 'Growth'), ('Колония из 100 клеток удваивается каждый час. Сколько клеток через 5 часов?', 'A colony of 100 cells doubles every hour. How many cells after 5 hours?'), '', '100 · 2⁵ = 3200.', ('3 200.', '3,200.')),
-  TK(('Полураспад', 'Half-life'), ('Период полураспада 4 суток. Сколько останется от 80 г через 12 суток?', 'The half-life is 4 days. How much remains of 80 g after 12 days?'), '12 : 4 = 3', '80 · (1/2)³ = 10 г.', '10 г.'),
-  TK(('Сравнить', 'Compare'), ('Что больше: 2¹⁰ или 10²?', 'Which is larger: 2¹⁰ or 10²?'), '', '2¹⁰ = 1024 > 100.', '2¹⁰.')],
- [Q('a⁰ (a ≠ 0) =', 'a⁰ (a ≠ 0) =', '1', '0', 'a', ('По определению.', 'By definition.')),
-  Q('2⁻² =', '2⁻² =', '1/4', '−4', '4', ('1/2².', '1/2².')),
-  Q('Функция y = (1/2)ˣ', 'The function y = (1/2)ˣ', ('убывает', 'is decreasing'), ('возрастает', 'is increasing'), ('постоянна', 'is constant'), ('0 < a < 1.', '0 < a < 1.')),
-  Q('2ˣ · 2³ =', '2ˣ · 2³ =', '2ˣ⁺³', '4ˣ⁺³', '2³ˣ', ('Показатели складываются.', 'Exponents add.')),
-  Q('Может ли aˣ быть отрицательным (a > 0)?', 'Can aˣ be negative (a > 0)?', ('нет', 'no'), ('да', 'yes'), ('при x < 0', 'when x < 0'), ('Положительная функция.', 'A positive function.')),
-  Q('Через какую точку проходит график aˣ?', 'Through which point does the graph of aˣ pass?', '(0; 1)', '(1; 0)', '(0; 0)', ('a⁰ = 1.', 'a⁰ = 1.')),
-  Q('Число e приблизительно', 'The number e is about', '2,718', '3,14', '1,414', ('e ≈ 2,718.', 'e ≈ 2.718.')),
-  Q('Удвоение каждые 2 часа. За 6 часов количество', 'Doubling every 2 hours. In 6 hours the amount', ('вырастет в 8 раз', 'grows 8 times'), ('вырастет в 6 раз', 'grows 6 times'), ('вырастет в 4 раза', 'grows 4 times'), ('2³ = 8.', '2³ = 8.'))],
- src=[('Wikipedia: Exponential function', 'https://en.wikipedia.org/wiki/Exponential_function'), ('Wikipedia: E (mathematical constant)', 'https://en.wikipedia.org/wiki/E_(mathematical_constant)'), ('OpenStax: Algebra and Trigonometry 2e', 'https://openstax.org/details/books/algebra-and-trigonometry-2e')],
- note=('Условия «подарка» и числа в моделях придуманы.', 'The “gift” terms and the numbers in the models are invented.'))
+chapter('53', '53-combinatorics.html', 'VIII', ('Перестановки, размещения, сочетания', 'Permutations, arrangements, combinations'),
+ ('Факториал, различие «порядок важен — не важен», числа C(n, k) и треугольник Паскаля.', 'The factorial, the difference between “order matters” and “order does not”, the numbers C(n, k) and Pascal’s triangle.'),
+ ('В классе 20 учеников. Нужно выбрать команду из 3 для олимпиады. Сколько существует разных команд? А если надо ещё назначить капитана, вице-капитана и запасного?', 'A class has 20 students. A team of 3 is to be chosen for an olympiad. How many different teams exist? And if a captain, vice-captain and reserve must also be assigned?'),
+ ('Разгадка: 1140 команд и 6840 назначений', 'The answer: 1140 teams and 6840 assignments'),
+ ('Если важен только состав, это сочетания: C(20, 3) = 20·19·18 / (1·2·3) = 1140. Если важна ещё и роль, порядок существен: размещения A(20, 3) = 20·19·18 = 6840. Размещений в 3! = 6 раз больше, чем сочетаний: одну и ту же тройку можно «разыграть по ролям» шестью способами.', 'If only the membership matters these are combinations: C(20, 3) = 20·19·18 / (1·2·3) = 1140. If the role matters too, order is essential: arrangements A(20, 3) = 20·19·18 = 6840. There are 3! = 6 times as many arrangements as combinations: the same trio can be “cast into roles” in six ways.'),
+ [S('perm', 'Перестановки и факториал', 'Permutations and the factorial', ('<strong>n! = 1 · 2 · … · n</strong> — число перестановок n разных предметов; 0! = 1. Рост очень быстрый: 5! = 120, 10! = 3 628 800. Если среди предметов есть одинаковые, делят на факториалы их количеств: слово «МАМА» — 4!/(2!·2!) = 6 перестановок.', '<strong>n! = 1 · 2 · … · n</strong> is the number of permutations of n different objects; 0! = 1. The growth is very fast: 5! = 120, 10! = 3,628,800. If some objects are identical we divide by factorials of their counts: the word “MAMA” gives 4!/(2!·2!) = 6 permutations.'),
+    ('Pₙ = n!', '', 'Pₙ = n!'), m1),
+  S('comb', 'Размещения и сочетания', 'Arrangements and combinations', ('<strong>Размещения</strong> (порядок важен): A(n, k) = n!/(n − k)!. <strong>Сочетания</strong> (порядок не важен): <strong>C(n, k) = n! / (k!·(n − k)!)</strong>. Свойства: C(n, k) = C(n, n − k); C(n, 0) = 1; A(n, k) = C(n, k)·k!.', '<strong>Arrangements</strong> (order matters): A(n, k) = n!/(n − k)!. <strong>Combinations</strong> (order does not matter): <strong>C(n, k) = n! / (k!·(n − k)!)</strong>. Properties: C(n, k) = C(n, n − k); C(n, 0) = 1; A(n, k) = C(n, k)·k!.'),
+    ('C(n, k) = n! / (k!(n − k)!)', '', 'C(n, k) = n! / (k!(n − k)!)'), m2),
+  S('pas', 'Треугольник Паскаля и бином', 'Pascal’s triangle and the binomial', ('C(n, k) = C(n − 1, k − 1) + C(n − 1, k) — правило треугольника. Формула бинома Ньютона: <strong>(a + b)ⁿ = Σ C(n, k)·aⁿ⁻ᵏ·bᵏ</strong>. Например, (a + b)³ = a³ + 3a²b + 3ab² + b³ — коэффициенты 1, 3, 3, 1 — третья строка. Сумма строки n равна 2ⁿ: столько же подмножеств у n-элементного множества.', 'C(n, k) = C(n − 1, k − 1) + C(n − 1, k) — the triangle rule. Newton’s binomial formula: <strong>(a + b)ⁿ = Σ C(n, k)·aⁿ⁻ᵏ·bᵏ</strong>. For example (a + b)³ = a³ + 3a²b + 3ab² + b³ — the coefficients 1, 3, 3, 1 are the third row. The sum of row n is 2ⁿ: the number of subsets of an n-element set.'),
+    ('(a + b)ⁿ = Σ C(n, k)aⁿ⁻ᵏbᵏ', '', '(a + b)ⁿ = Σ C(n, k)aⁿ⁻ᵏbᵏ'), m3)],
+ [TK(('Факториал', 'Factorial'), ('Вычислите 6!/4!.', 'Compute 6!/4!.'), '', '6·5 = 30.', '30.'),
+  TK(('Перестановки', 'Permutations'), ('Сколькими способами 5 учеников встанут в очередь?', 'In how many ways can 5 students line up?'), '', '5! = 120.', '120.'),
+  TK(('Сочетания', 'Combinations'), ('Сколько способов выбрать 2 дежурных из 6?', 'In how many ways can 2 monitors be chosen from 6?'), '', 'C(6, 2) = 15.', '15.'),
+  TK(('Размещения', 'Arrangements'), ('Сколько вариантов распределения золота, серебра, бронзы среди 8 участников?', 'How many ways to award gold, silver and bronze among 8 contestants?'), '', '8 · 7 · 6 = 336.', '336.'),
+  TK(('Слово', 'A word'), ('Сколько различных перестановок букв слова «МАМА»?', 'How many different permutations of the letters of “MAMA”?'), '', '4!/(2!·2!) = 6.', '6.')],
+ [Q('5! =', '5! =', '120', '25', '60', ('1·2·3·4·5.', '1·2·3·4·5.')),
+  Q('0! =', '0! =', '1', '0', 'не определён', ('По определению.', 'By definition.')),
+  Q('C(5, 2) =', 'C(5, 2) =', '10', '20', '7', ('5·4/2.', '5·4/2.')),
+  Q('Когда порядок важен — это', 'When order matters it is', ('размещения', 'arrangements'), ('сочетания', 'combinations'), ('суммы', 'sums'), ('Определение.', 'Definition.')),
+  Q('C(10, 1) =', 'C(10, 1) =', '10', '1', '9', ('Выбрать один из десяти.', 'Choose one of ten.')),
+  Q('Сумма чисел строки n треугольника Паскаля', 'The sum of row n of Pascal’s triangle', '2ⁿ', 'n²', 'n!', ('Число подмножеств.', 'The number of subsets.')),
+  Q('Сколько подмножеств у 3-элементного множества?', 'How many subsets has a 3-element set?', '8', '6', '9', ('2³.', '2³.')),
+  Q('C(8, 3) =', 'C(8, 3) =', '56', '24', '336', ('8·7·6/6.', '8·7·6/6.'))],
+ src=[('Wikipedia: Combination', 'https://en.wikipedia.org/wiki/Combination'), ('Wikipedia: Permutation', 'https://en.wikipedia.org/wiki/Permutation'), ('Wikipedia: Pascal’s triangle', 'https://en.wikipedia.org/wiki/Pascal%27s_triangle'), ('OpenStax: Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e')],
+ note=('Школьная олимпиада и числа в задачах придуманы для атласа.', 'The school olympiad and numbers in the exercises are invented for the atlas.'))

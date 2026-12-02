@@ -1,53 +1,52 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('sin x = a на окружности', 'sin x = a on the circle'),
- [('r', 'a', 'Значение a', 'Value a', -1, 1, 0.1, 0.5)],
- [('Первое решение arcsin a', 'First solution arcsin a'), ('Второе решение π − arcsin a', 'Second solution π − arcsin a'), ('Все решения', 'All solutions')],
- 'На окружности две точки имеют одну и ту же ординату a. Каждую можно повернуть на полный оборот 2πk — получаем бесконечную серию.', 'On the circle two points have the same ordinate a. Each can be rotated by a full turn 2πk — we get an infinite family.', ('Две точки с ординатой a', 'Two points with ordinate a'),
- r'''const x1=Math.asin(v.a),x2=Math.PI-x1,R0=85,cx=300,cy=110;let g=L(cx-110,cy,cx+110,cy,COL.mut,1.5)+L(cx,cy-100,cx,cy+100,COL.mut,1.5)+C(cx,cy,R0,"none",COL.ink,2.5)+L(cx-100,cy-v.a*R0,cx+100,cy-v.a*R0,COL.c,2,0);
- [[x1,COL.a],[x2,COL.b]].forEach(p=>g+=L(cx,cy,cx+R0*Math.cos(p[0]),cy-R0*Math.sin(p[0]),p[1],3)+C(cx+R0*Math.cos(p[0]),cy-R0*Math.sin(p[0]),7,p[1]));
- return {svg:g,st:[fnum(x1,4)+" ≈ "+fnum(x1*180/Math.PI,1)+"°",fnum(x2,4)+" ≈ "+fnum(x2*180/Math.PI,1)+"°",Math.abs(v.a)===1?"x = "+(v.a>0?"π/2":"−π/2")+" + 2πk":"x = "+fnum(x1,3)+" + 2πk;  x = "+fnum(x2,3)+" + 2πk"],fb:U("При a = ±1 две точки сливаются в одну.","At a = ±1 the two points merge into one.")}''', '0 0 600 225')
+m1 = M(('Принцип умножения: дерево выбора', 'The multiplication principle: a choice tree'),
+ [('r', 'a', 'Основных блюд', 'Main dishes', 1, 5, 1, 3), ('r', 'b', 'Напитков', 'Drinks', 1, 4, 1, 2), ('r', 'c', 'Десертов', 'Desserts', 1, 4, 1, 2)],
+ [('Обедов из блюда и напитка', 'Lunches of dish and drink'), ('Обедов из трёх частей', 'Lunches of three parts'), ('Формула', 'Formula')],
+ 'Если первый выбор можно сделать a способами, а после него второй — b способами, то пар a·b. Каждая ветвь дерева — один вариант.', 'If the first choice can be made in a ways and after it the second in b ways then there are a·b pairs. Each branch of the tree is one option.', ('Дерево вариантов (блюдо → напиток)', 'The tree of options (dish → drink)'),
+ r'''let g=C(60,130,6,COL.ink);const dy=Math.min(40,210/(v.a*v.b)*1.0);let k=0;const tot=v.a*v.b,H=Math.min(210,tot*26);for(let i=0;i<v.a;i++){const y1=20+(i+0.5)*H/v.a;g+=L(60,130,260,y1,COL.a,2)+C(260,y1,5,COL.a)+TX(240,y1-9,U("блюдо ","dish ")+(i+1),COL.a,11,"middle");for(let j=0;j<v.b;j++){const y2=20+(k+0.5)*H/tot;k++;g+=L(260,y1,420,y2,COL.b,1.5)+C(420,y2,3.5,COL.b)}}
+ g+=TX(520,135,U("вариантов: ","options: ")+tot,COL.ink,14,"middle",700);
+ return {svg:g,st:[tot,tot*v.c,v.a+"·"+v.b+"·"+v.c+" = "+tot*v.c],fb:U("Каждый новый выбор умножает число вариантов.","Each new choice multiplies the number of options.")}''', '0 0 600 250')
 
-m2 = M(('Сколько решений на отрезке', 'How many solutions on an interval'),
- [('s', 'f', 'Уравнение', 'Equation', ['sin x = a', 'cos x = a'], ['sin x = a', 'cos x = a'], 0), ('r', 'a', 'Значение a', 'Value a', -1.5, 1.5, 0.1, 0.5)],
- [('Решения на [−2π; 2π]', 'Solutions on [−2π; 2π]'), ('Число решений', 'Number of solutions'), ('Период', 'Period')],
- 'Решения — точки пересечения графика с горизонтальной прямой y = a. На каждом периоде их обычно два.', 'The solutions are the intersection points of the graph with the horizontal line y = a. On each period there are usually two.', ('График и прямая y = a', 'The graph and the line y = a'),
- r'''const F=v.f===0?Math.sin:Math.cos,G=Gr({x0:-2*Math.PI,x1:2*Math.PI,y0:-1.7,y1:1.7,L:80,T:10,W:460,H:210});let g=G.grid(Math.PI/2,0.5,false)+G.fn(F,COL.a,3.5,-2*Math.PI,2*Math.PI)+G.fn(x=>v.a,COL.b,2,-2*Math.PI,2*Math.PI,true);const xs=[];
- if(Math.abs(v.a)<=1){const b=v.f===0?Math.asin(v.a):Math.acos(v.a);const base=v.f===0?[b,Math.PI-b]:[b,-b];for(let k=-2;k<=2;k++)base.forEach(x=>{const z=x+2*Math.PI*k;if(z>=-2*Math.PI-1e-9&&z<=2*Math.PI+1e-9&&!xs.some(t=>Math.abs(t-z)<1e-6))xs.push(z)})}
- xs.sort((p,q)=>p-q).forEach(x=>g+=G.pt(x,v.a,COL.c,7));
- return {svg:g,st:[xs.length?xs.map(x=>fnum(x,2)).join("; "):U("решений нет","no solutions"),xs.length,"2π ≈ 6,28"],fb:Math.abs(v.a)>1?U("|a| > 1: прямая выше (ниже) волны, решений нет.","|a| > 1: the line is above (below) the wave — no solutions."):U("Каждая точка пересечения — решение; их бесконечно много на всей оси.","Each intersection is a solution; there are infinitely many on the whole axis.")}''', '0 0 600 250')
+m2 = M(('Правило суммы и пересечение', 'The sum rule and overlap'),
+ [('r', 'm', 'В кружке математики', 'In the maths club', 5, 30, 1, 18), ('r', 'c', 'В шахматном кружке', 'In the chess club', 5, 30, 1, 14), ('r', 'b', 'В обоих', 'In both', 0, 5, 1, 4)],
+ [('Только математика', 'Only maths'), ('Только шахматы', 'Only chess'), ('Всего учеников', 'Total students')],
+ 'Если множества не пересекаются, общее число — сумма. Если пересекаются, пересечение считается дважды: |A ∪ B| = |A| + |B| − |A ∩ B|.', 'If sets do not overlap the total is the sum. If they overlap the intersection is counted twice: |A ∪ B| = |A| + |B| − |A ∩ B|.', ('Диаграмма Венна', 'A Venn diagram'),
+ r'''const b=Math.min(v.b,v.m,v.c);let g=C(230,110,90,COL.a+"44",COL.a,3)+C(340,110,90,COL.b+"44",COL.b,3)+TX(190,115,String(v.m-b),COL.ink,22,"middle",700)+TX(385,115,String(v.c-b),COL.ink,22,"middle",700)+TX(285,115,String(b),COL.ink,22,"middle",700)+TX(200,30,U("математика","maths"),COL.a,13,"middle",700)+TX(370,30,U("шахматы","chess"),COL.b,13,"middle",700);
+ return {svg:g,st:[v.m-b,v.c-b,(v.m+v.c-b)],fb:U("Складывая "+v.m+" и "+v.c+", мы дважды посчитали учеников из обоих кружков — вычтите пересечение.","Adding the two club sizes counts those in both twice — subtract the overlap.")}''', '0 0 600 230')
 
-m3 = M(('tan x = a и общее решение', 'tan x = a and the general solution'),
- [('r', 'a', 'Значение a', 'Value a', -5, 5, 0.5, 1)],
- [('Частное решение arctan a', 'Particular solution arctan a'), ('Решения на (−π; π)', 'Solutions on (−π; π)'), ('Общее решение', 'General solution')],
- 'У тангенса период π, поэтому у уравнения tan x = a одна серия решений: x = arctan a + πk.', 'Tangent has period π, so the equation tan x = a has one family of solutions: x = arctan a + πk.', ('График тангенса и прямая y = a', 'The tangent graph and the line y = a'),
- r'''const G=Gr({x0:-Math.PI*1.5,x1:Math.PI*1.5,y0:-6,y1:6,L:80,T:10,W:460,H:210});const x0=Math.atan(v.a);let g=G.grid(Math.PI/2,2,false)+G.fn(Math.tan,COL.a,3.5,-Math.PI*1.5,Math.PI*1.5)+G.fn(x=>v.a,COL.b,2,-Math.PI*1.5,Math.PI*1.5,true);[x0-Math.PI,x0,x0+Math.PI].forEach(x=>{if(Math.abs(x)<=Math.PI*1.5)g+=G.pt(x,v.a,COL.c,7)});
- return {svg:g,st:[fnum(x0,4)+" ≈ "+fnum(x0*180/Math.PI,1)+"°",fnum(x0-Math.PI,3)+"; "+fnum(x0,3)+"; "+fnum(x0+Math.PI,3),"x = "+fnum(x0,3)+" + πk"],fb:U("Для любого a уравнение tan x = a имеет решение.","For any a the equation tan x = a has a solution.")}''', '0 0 600 250')
+m3 = M(('Сколько кодов', 'How many codes'),
+ [('r', 'n', 'Позиций в коде', 'Positions in the code', 2, 8, 1, 4), ('r', 'd', 'Символов на позицию', 'Symbols per position', 2, 36, 1, 10), ('s', 'rep', 'Повторы', 'Repeats', ['разрешены', 'запрещены'], ['allowed', 'not allowed'], 0)],
+ [('Число кодов', 'Number of codes'), ('Перебор по 1 коду/с', 'Trying 1 code/s'), ('Формула', 'Formula')],
+ 'С повторами n позиций с d символами дают dⁿ кодов; без повторов — d·(d−1)·…·(d−n+1). Каждая лишняя позиция умножает число кодов.', 'With repeats n positions of d symbols give dⁿ codes; without repeats d·(d−1)·…·(d−n+1). Each extra position multiplies the number of codes.', ('Рост числа кодов с длиной', 'Growth of the number of codes with length'),
+ r'''const cnt=m=>{let r=1;for(let i=0;i<m;i++)r*=v.rep===0?v.d:Math.max(0,v.d-i);return r};const tot=cnt(v.n);let g=L(50,200,560,200,COL.ink,2);const mx=cnt(8),lg=x=>Math.log10(Math.max(1,x));for(let i=1;i<=8;i++){const h=170*lg(cnt(i))/Math.max(1,lg(mx)),x=60+(i-1)*62;g+=R(x,200-h,44,h,i===v.n?COL.b:COL.a,COL.ink,1,2)+TX(x+22,218,String(i),COL.ink,12)}g+=TX(300,18,U("высота ∝ log (число кодов)","height ∝ log (number of codes)"),COL.mut,11);
+ const sec=tot,tm=sec<60?fnum(sec,0)+U(" с"," s"):sec<3600?fnum(sec/60,1)+U(" мин"," min"):sec<86400?fnum(sec/3600,1)+U(" ч"," h"):sec<86400*365?fnum(sec/86400,1)+U(" сут"," days"):fnum(sec/86400/365,1)+U(" лет"," years");
+ return {svg:g,st:[tot.toLocaleString("ru-RU"),tm,v.rep===0?v.d+"^"+v.n:U("произведение убывающих","product of decreasing numbers")],fb:U("Условная оценка: реальные системы защищены иначе; важно лишь, как быстро растёт число вариантов.","An illustrative estimate: real systems are protected differently; the point is how fast the number of options grows.")}''', '0 0 600 230')
 
-chapter('52', '52-trig-equations.html', 'VII', ('Тригонометрические уравнения', 'Trigonometric equations'),
- ('Как решать уравнения sin x = a, cos x = a, tan x = a и записывать бесконечные серии решений.', 'How to solve sin x = a, cos x = a, tan x = a and write infinite families of solutions.'),
- ('Высота прилива в порту описывается функцией h(t) = 2 + sin(t), где t — время в часах от начала отсчёта (условно). Корабль может зайти в порт при высоте воды не меньше 2,5 м.\n\nКогда это возможно?', 'The tide height in a port is described by h(t) = 2 + sin(t) where t is the time in hours from a starting point (illustratively). A ship can enter the port when the water is at least 2.5 m.\n\nWhen is this possible?'),
- ('Разгадка: sin t ≥ 0,5', 'The answer: sin t ≥ 0.5'),
- ('Нужно 2 + sin t ≥ 2,5, то есть sin t ≥ 0,5. Граничные значения находим из уравнения sin t = 0,5: t = π/6 и t = 5π/6 (плюс полные периоды 2πk). Между ними синус больше 0,5, то есть окно захода — π/6 ≤ t ≤ 5π/6, это около 2,1 ч за каждый период. Решения уравнения задают границы решения неравенства.', 'We need 2 + sin t ≥ 2.5, i.e. sin t ≥ 0.5. The boundary values come from the equation sin t = 0.5: t = π/6 and t = 5π/6 (plus full periods 2πk). Between them the sine exceeds 0.5, so the window is π/6 ≤ t ≤ 5π/6, about 2.1 h per period. The solutions of the equation give the boundaries of the inequality’s solution.'),
- [S('sin', 'Уравнение sin x = a', 'The equation sin x = a', ('При |a| ≤ 1 решения: <strong>x = arcsin a + 2πk</strong> и <strong>x = π − arcsin a + 2πk</strong>, k — любое целое. При |a| &gt; 1 решений нет. Частные случаи: sin x = 0 → x = πk; sin x = 1 → x = π/2 + 2πk. <em>arcsin a</em> — угол из [−π/2; π/2], синус которого равен a.', 'For |a| ≤ 1 the solutions are <strong>x = arcsin a + 2πk</strong> and <strong>x = π − arcsin a + 2πk</strong> with k any integer. For |a| &gt; 1 there are none. Special cases: sin x = 0 → x = πk; sin x = 1 → x = π/2 + 2πk. <em>arcsin a</em> is the angle in [−π/2; π/2] whose sine is a.'),
-    ('x = (−1)ᵏ arcsin a + πk', '', 'x = (−1)ᵏ arcsin a + πk'), m1),
-  S('cos', 'Уравнение cos x = a', 'The equation cos x = a', ('При |a| ≤ 1: <strong>x = ± arccos a + 2πk</strong>. Графически — точки пересечения косинусоиды с прямой y = a. Частные: cos x = 0 → x = π/2 + πk; cos x = 1 → x = 2πk; cos x = −1 → x = π + 2πk.', 'For |a| ≤ 1: <strong>x = ± arccos a + 2πk</strong>. Graphically — intersection points of the cosine curve with the line y = a. Special cases: cos x = 0 → x = π/2 + πk; cos x = 1 → x = 2πk; cos x = −1 → x = π + 2πk.'),
-    ('x = ± arccos a + 2πk', '', 'x = ± arccos a + 2πk'), m2),
-  S('tan', 'Уравнение tan x = a', 'The equation tan x = a', ('При любом a: <strong>x = arctan a + πk</strong>. Для сложных уравнений используют замену: 2 sin²x − sin x − 1 = 0 при t = sin x даёт квадратное 2t² − t − 1 = 0 с корнями 1 и −1/2.', 'For any a: <strong>x = arctan a + πk</strong>. For complex equations we use a substitution: 2 sin²x − sin x − 1 = 0 with t = sin x gives the quadratic 2t² − t − 1 = 0 with roots 1 and −1/2.'),
-    ('x = arctan a + πk', '', 'x = arctan a + πk'), m3)],
- [TK(('Синус', 'Sine'), ('Решите sin x = 1/2.', 'Solve sin x = 1/2.'), '', 'x = π/6 + 2πk и x = 5π/6 + 2πk.', ('x = π/6 + 2πk; x = 5π/6 + 2πk.', 'x = π/6 + 2πk; x = 5π/6 + 2πk.')),
-  TK(('Косинус', 'Cosine'), ('Решите cos x = 1/2.', 'Solve cos x = 1/2.'), '', 'x = ±π/3 + 2πk.', 'x = ±π/3 + 2πk.'),
-  TK(('Нет решений', 'No solutions'), ('Решите sin x = 1,5.', 'Solve sin x = 1.5.'), '', '|1,5| > 1 — решений нет.', ('Нет решений.', 'No solutions.')),
-  TK(('Тангенс', 'Tangent'), ('Решите tan x = 1.', 'Solve tan x = 1.'), 'arctan 1 = π/4', 'x = π/4 + πk.', 'x = π/4 + πk.'),
-  TK(('Замена', 'Substitution'), ('Решите 2 sin²x − sin x − 1 = 0.', 'Solve 2 sin²x − sin x − 1 = 0.'), 't = sin x', '2t² − t − 1 = 0: t = 1 или t = −1/2. sin x = 1 → π/2 + 2πk; sin x = −1/2 → −π/6 + 2πk, 7π/6 + 2πk.', ('См. решение.', 'See the solution.'))],
- [Q('sin x = 0 при', 'sin x = 0 for', 'x = πk', 'x = 2πk', 'x = π/2 + πk', ('Синус нулевой при кратных π.', 'Sine is zero at multiples of π.')),
-  Q('Решения sin x = 2', 'Solutions of sin x = 2', ('нет', 'none'), ('x = π/2', 'x = π/2'), ('два', 'two'), ('|a| > 1.', '|a| > 1.')),
-  Q('Период решений tan x = a', 'The period of the solutions of tan x = a', 'π', '2π', 'π/2', ('Период тангенса.', 'The period of tangent.')),
-  Q('cos x = 1. x =', 'cos x = 1. x =', '2πk', 'π + 2πk', 'πk', ('Точка (1; 0).', 'The point (1; 0).')),
-  Q('Сколько решений sin x = 1/2 на [0; 2π]?', 'How many solutions has sin x = 1/2 on [0; 2π]?', '2', '1', '4', ('π/6 и 5π/6.', 'π/6 and 5π/6.')),
-  Q('arcsin(1/2) =', 'arcsin(1/2) =', 'π/6', 'π/3', 'π/2', ('sin 30° = 1/2.', 'sin 30° = 1/2.')),
-  Q('Подстановка t = sin x допустима при', 'Substituting t = sin x is valid for', ('|t| ≤ 1', '|t| ≤ 1'), ('любом t', 'any t'), ('t > 1', 't > 1'), ('Синус ограничен.', 'Sine is bounded.')),
-  Q('k в серии решений — это', 'In a family of solutions k is', ('любое целое число', 'any integer'), ('только 0', 'only 0'), ('любое число', 'any number'), ('Целое число оборотов.', 'An integer number of turns.'))],
- src=[('Wikipedia: Inverse trigonometric functions', 'https://en.wikipedia.org/wiki/Inverse_trigonometric_functions'), ('Wikipedia: Trigonometric equation', 'https://en.wikipedia.org/wiki/Trigonometric_equation')],
- note=('Модель прилива в загадке условная.', 'The tide model in the puzzle is illustrative.'))
+chapter('52', '52-counting-rules.html', 'VIII', ('Правила суммы и произведения', 'The sum and product rules'),
+ ('Как пересчитать варианты, не перебирая их все: дерево выбора, умножение, сложение, пересечение множеств.', 'How to count options without listing them all: the choice tree, multiplication, addition, overlapping sets.'),
+ ('В столовой на обед можно выбрать одно из 3 первых блюд, одно из 4 вторых и один из 2 напитков. Сколько разных обедов можно составить?', 'In a canteen you can choose one of 3 first courses, one of 4 main courses and one of 2 drinks. How many different lunches are possible?'),
+ ('Разгадка: 24 обеда', 'The answer: 24 lunches'),
+ ('К каждому из 3 первых блюд подходит любое из 4 вторых — это 3 · 4 = 12 пар; к каждой пары любой из 2 напитков — 12 · 2 = 24 обеда. Такой подсчёт называют принципом (правилом) умножения. Его удобно представлять деревом: каждая ветвь — один вариант. (Меню придумано для задачи.)', 'Each of the 3 first courses goes with any of the 4 main courses — 3 · 4 = 12 pairs; with each pair any of 2 drinks — 12 · 2 = 24 lunches. This counting is called the multiplication principle. It is handy to picture it as a tree: each branch is one option. (The menu is invented for the exercise.)'),
+ [S('mul', 'Правило произведения', 'The product rule', ('Если выбор состоит из последовательных шагов, и на первом шаге n₁ способов, на втором n₂ (при любом первом) и т. д., то всего <strong>n₁ · n₂ · … · nₖ</strong> способов. Пример: код из 4 цифр — 10⁴ = 10 000 вариантов (с повторами).', 'If a choice consists of successive steps with n₁ ways on the first, n₂ on the second (for any first), and so on, there are <strong>n₁ · n₂ · … · nₖ</strong> ways in total. Example: a 4-digit code — 10⁴ = 10,000 options (with repeats).'),
+    ('n₁ · n₂ · … · nₖ', '', 'n₁ · n₂ · … · nₖ'), m1),
+  S('sum', 'Правило суммы', 'The sum rule', ('Если объект можно выбрать либо из одного набора (n способов), либо из другого (m способов), и наборы не пересекаются, то всего n + m. При пересечении: <strong>|A ∪ B| = |A| + |B| − |A ∩ B|</strong> — общие элементы нужно вычесть, чтобы не считать дважды.', 'If an object can be chosen either from one set (n ways) or from another (m ways) and the sets do not overlap then there are n + m in total. With overlap: <strong>|A ∪ B| = |A| + |B| − |A ∩ B|</strong> — common elements are subtracted so as not to count twice.'),
+    ('|A ∪ B| = |A| + |B| − |A ∩ B|', '', '|A ∪ B| = |A| + |B| − |A ∩ B|'), m2),
+  S('code', 'Рост числа вариантов', 'Growth of options', ('Число вариантов растёт очень быстро: пароль из 8 символов-цифр — 10⁸ (100 млн), из 8 букв и цифр (36 символов) — около 2,8 · 10¹². Поэтому длина пароля важнее хитрости. Без повторов: d · (d−1) · … · (d−n+1).', 'The number of options grows very fast: an 8-digit password — 10⁸ (100 million), 8 letters and digits (36 symbols) — about 2.8 · 10¹². So length matters more than cleverness. Without repeats: d · (d−1) · … · (d−n+1).'),
+    ('dⁿ', '', 'dⁿ'), m3)],
+ [TK(('Обед', 'Lunch'), ('3 первых, 4 вторых, 2 напитка. Сколько обедов?', '3 first courses, 4 mains, 2 drinks. How many lunches?'), '', '3 · 4 · 2 = 24.', '24.'),
+  TK(('Код', 'Code'), ('Сколько кодов из 3 цифр?', 'How many 3-digit codes?'), '', '10³ = 1000.', '1000.'),
+  TK(('Без повторов', 'No repeats'), ('Сколько трёхзначных чисел из разных цифр 1–9?', 'How many 3-digit numbers of distinct digits 1–9?'), '', '9 · 8 · 7 = 504.', '504.'),
+  TK(('Пересечение', 'Overlap'), ('В классе 12 играют в футбол, 9 — в волейбол, 5 — и там и там. Сколько всего играют?', 'In a class 12 play football, 9 volleyball, 5 both. How many play in total?'), '', '12 + 9 − 5 = 16.', '16.'),
+  TK(('Дорога', 'Routes'), ('Из A в B 3 дороги, из B в C 2 дороги. Сколько путей A → C?', 'From A to B 3 roads, from B to C 2 roads. How many routes A → C?'), '', '3 · 2 = 6.', '6.')],
+ [Q('Первых блюд 2, вторых 5. Вариантов обеда из двух блюд', 'First courses 2, mains 5. Lunch options from two dishes', '10', '7', '25', ('2 · 5.', '2 · 5.')),
+  Q('Число 3-значных кодов из цифр', 'The number of 3-digit codes of digits', '1000', '30', '100', ('10³.', '10³.')),
+  Q('Принцип умножения применяют, когда выбор', 'The multiplication principle is used when a choice is', ('состоит из шагов', 'made of steps'), ('делится на два набора', 'split into two sets'), ('случаен', 'random'), ('Шаг за шагом.', 'Step by step.')),
+  Q('|A ∪ B| =', '|A ∪ B| =', '|A| + |B| − |A ∩ B|', '|A| + |B|', '|A| · |B|', ('Вычитаем пересечение.', 'Subtract the overlap.')),
+  Q('Дорог A→B 4, B→C 3, путей A→C', 'Roads A→B 4, B→C 3, routes A→C', '12', '7', '1', ('4 · 3.', '4 · 3.')),
+  Q('Пароль длиннее — вариантов', 'A longer password gives', ('больше', 'more options'), ('меньше', 'fewer options'), ('столько же', 'the same'), ('Каждая позиция умножает.', 'Each position multiplies.')),
+  Q('Трёхзначных чисел из разных цифр 1–9', 'Three-digit numbers of distinct digits 1–9', '504', '729', '27', ('9·8·7.', '9·8·7.')),
+  Q('Правило суммы без пересечения: 5 + 7 =', 'The sum rule without overlap: 5 + 7 =', '12', '35', '2', ('Складываем.', 'Add.'))],
+ src=[('Wikipedia: Rule of product', 'https://en.wikipedia.org/wiki/Rule_of_product'), ('Wikipedia: Rule of sum', 'https://en.wikipedia.org/wiki/Rule_of_sum'), ('Wikipedia: Inclusion–exclusion principle', 'https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle'), ('OpenStax: Introductory Statistics 2e', 'https://openstax.org/details/books/introductory-statistics-2e')],
+ note=('Меню и числа в задачах придуманы для атласа.', 'The menu and numbers in the exercises are invented for the atlas.'))

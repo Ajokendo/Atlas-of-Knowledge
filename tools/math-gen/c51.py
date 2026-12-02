@@ -1,51 +1,51 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Основное тождество', 'The basic identity'),
- [('r', 'a', 'Угол, °', 'Angle, °', 0, 360, 5, 40)],
- [('sin²α', 'sin²α'), ('cos²α', 'cos²α'), ('Сумма', 'The sum')],
- 'Для любого угла квадраты координат точки на единичной окружности в сумме дают 1 — это теорема Пифагора для радиуса, равного 1.', 'For any angle the squares of the coordinates of a point on the unit circle add to 1 — the Pythagorean theorem for a radius equal to 1.', ('Квадраты синуса и косинуса', 'Squares of sine and cosine'),
- r'''const a=deg(v.a),s2=Math.pow(Math.sin(a),2),c2=Math.pow(Math.cos(a),2);let g=R(60,40,480*s2+0.01,40,COL.a,COL.ink,1.5,2)+R(60+480*s2,40,480*c2+0.01,40,COL.b,COL.ink,1.5,2)+TX(60+240*s2,66,"sin²",COL.bg,14,"middle",700)+TX(60+480*s2+240*c2,66,"cos²",COL.bg,14,"middle",700)+R(60,100,480,24,"none",COL.ink,2,2)+TX(300,150,fnum(s2,3)+" + "+fnum(c2,3)+" = 1",COL.ink,22,"middle",700);
- return {svg:g,st:[fnum(s2,4),fnum(c2,4),fnum(s2+c2,4)],fb:U("Полоса всегда заполнена целиком: часть синуса и часть косинуса дополняют друг друга до 1.","The bar is always filled: the sine part and the cosine part complete each other to 1.")}''', '0 0 600 170')
+m1 = M(('Площадь прямоугольниками', 'Area by rectangles'),
+ [('r', 'n', 'Число прямоугольников', 'Number of rectangles', 1, 60, 1, 6)],
+ [('Сумма прямоугольников', 'Rectangle sum'), ('Точная площадь', 'Exact area'), ('Ошибка', 'Error')],
+ 'Площадь под графиком f(x) = x² на [0; 3] приближают суммой узких прямоугольников. Чем их больше, тем точнее; предел суммы — определённый интеграл.', 'The area under f(x) = x² on [0; 3] is approximated by a sum of thin rectangles. The more of them, the better; the limit of the sum is the definite integral.', ('Приближение площади', 'Approximating an area'),
+ r'''const f=x=>x*x,n=v.n,w=3/n;const G=Gr({x0:0,x1:3.2,y0:0,y1:10,L:80,T:10,W:470,H:210});let g=G.grid(0.5,2),s=0;for(let i=0;i<n;i++){const xm=(i+0.5)*w,h=f(xm);s+=h*w;g+=R(G.X(i*w),G.Y(h),G.X(w)-G.X(0),G.Y(0)-G.Y(h),COL.a,COL.bg,0.5,0)}g+=G.fn(f,COL.ink,3,0,3);
+ return {svg:g,st:[fnum(s,4),"9",fnum(Math.abs(9-s),4)],fb:U("Ошибка быстро падает при росте числа прямоугольников.","The error drops quickly as the number of rectangles grows.")}''', '0 0 600 250')
 
-m2 = M(('Формулы сложения', 'Addition formulas'),
- [('r', 'a', 'Угол α, °', 'Angle α, °', 0, 180, 5, 50), ('r', 'b', 'Угол β, °', 'Angle β, °', 0, 180, 5, 25)],
- [('sin(α + β) напрямую', 'sin(α + β) directly'), ('sin α cos β + cos α sin β', 'sin α cos β + cos α sin β'), ('cos(α + β) = cos α cos β − sin α sin β', 'cos(α + β) = cos α cos β − sin α sin β')],
- 'Синус суммы нельзя заменить суммой синусов. Правильная формула — перекрёстная. Проверьте равенство на любых углах.', 'The sine of a sum cannot be replaced by the sum of sines. The right formula is cross-wise. Check the equality at any angles.', ('Угол α + β на единичной окружности', 'The angle α + β on the unit circle'),
- r'''const a=deg(v.a),b=deg(v.b),R0=85,cx=300,cy=110;let g=L(cx-110,cy,cx+110,cy,COL.mut,1.5)+L(cx,cy-100,cx,cy+100,COL.mut,1.5)+C(cx,cy,R0,"none",COL.ink,2.5);
- [[a,COL.a],[a+b,COL.b]].forEach(p=>g+=L(cx,cy,cx+R0*Math.cos(p[0]),cy-R0*Math.sin(p[0]),p[1],3)+C(cx+R0*Math.cos(p[0]),cy-R0*Math.sin(p[0]),6,p[1]));
- const d=Math.sin(a+b),f=Math.sin(a)*Math.cos(b)+Math.cos(a)*Math.sin(b),dc=Math.cos(a+b),fc=Math.cos(a)*Math.cos(b)-Math.sin(a)*Math.sin(b);
- return {svg:g,st:[fnum(d,5),fnum(f,5),fnum(dc,5)+" = "+fnum(fc,5)],fb:U("Сумма sin α + sin β = "+fnum(Math.sin(a)+Math.sin(b),4)+" не равна sin(α + β) = "+fnum(d,4)+".","The sum sin α + sin β = "+fnum(Math.sin(a)+Math.sin(b),4)+" does not equal sin(α + β) = "+fnum(d,4)+".")}''', '0 0 600 225')
+m2 = M(('Формула Ньютона — Лейбница', 'The Newton–Leibniz formula'),
+ [('r', 'a', 'Нижний предел a', 'Lower limit a', 0, 3, 0.5, 0.5), ('r', 'b', 'Верхний предел b', 'Upper limit b', 0.5, 4, 0.5, 2.5)],
+ [('F(b) − F(a)', 'F(b) − F(a)'), ('Площадь прямоугольниками (500)', 'Area by 500 rectangles'), ('Формула', 'Formula')],
+ 'Для f(x) = x² первообразная F(x) = x³/3. Определённый интеграл ∫ₐᵇ f dx = F(b) − F(a) — площадь под графиком между a и b, без суммирования.', 'For f(x) = x² the antiderivative is F(x) = x³/3. The definite integral ∫ₐᵇ f dx = F(b) − F(a) is the area under the graph between a and b, without summation.', ('Заштрихованная площадь', 'The shaded area'),
+ r'''const a=Math.min(v.a,v.b),b=Math.max(v.a,v.b),f=x=>x*x,F=x=>x*x*x/3;const G=Gr({x0:0,x1:4,y0:0,y1:16,L:80,T:10,W:470,H:210});let g=G.grid(1,4),N=500,s=0,w=(b-a)/N;for(let i=0;i<N;i++){const x=a+(i+0.5)*w;s+=f(x)*w}
+ const pts=[[a,0]];for(let i=0;i<=40;i++){const x=a+(b-a)*i/40;pts.push([x,f(x)])}pts.push([b,0]);g+='<polygon points="'+pts.map(p=>G.X(p[0])+","+G.Y(p[1])).join(" ")+'" fill="'+COL.a+'" opacity="0.45"/>'+G.fn(f,COL.ink,3,0,4);
+ return {svg:g,st:[fnum(F(b)-F(a),4),fnum(s,4),"["+fnum(b,1)+"³ − "+fnum(a,1)+"³]/3"],fb:U("Площадь, найденная суммой прямоугольников, совпадает с F(b) − F(a).","The area found by summing rectangles equals F(b) − F(a).")}''', '0 0 600 250')
 
-m3 = M(('Двойной угол', 'The double angle'),
- [('r', 'a', 'Угол α, °', 'Angle α, °', 0, 180, 5, 35)],
- [('sin 2α', 'sin 2α'), ('2·sin α·cos α', '2·sin α·cos α'), ('cos 2α = cos²α − sin²α', 'cos 2α = cos²α − sin²α')],
- 'Формулы двойного угла — частный случай формул сложения при β = α: sin 2α = 2 sin α cos α; cos 2α = cos²α − sin²α.', 'The double-angle formulas are the special case of addition formulas at β = α: sin 2α = 2 sin α cos α; cos 2α = cos²α − sin²α.', ('Графики sin 2x и 2 sin x cos x', 'Graphs of sin 2x and 2 sin x cos x'),
- r'''const a=deg(v.a),G=Gr({x0:0,x1:Math.PI*2,y0:-1.3,y1:1.3,L:80,T:10,W:460,H:210});let g=G.grid(Math.PI/2,0.5,false)+G.fn(x=>Math.sin(2*x),COL.a,5,0,Math.PI*2)+G.fn(x=>2*Math.sin(x)*Math.cos(x),COL.b,2,0,Math.PI*2,true)+G.pt(a,Math.sin(2*a),COL.c,8);
- return {svg:g,st:[fnum(Math.sin(2*a),5),fnum(2*Math.sin(a)*Math.cos(a),5),fnum(Math.cos(2*a),4)+" = "+fnum(Math.pow(Math.cos(a),2)-Math.pow(Math.sin(a),2),4)],fb:U("Графики совпадают — это тождество, а не уравнение.","The graphs coincide — it is an identity, not an equation.")}''', '0 0 600 250')
+m3 = M(('Площадь между кривыми', 'Area between curves'),
+ [('r', 'k', 'Коэффициент k у прямой y = kx', 'Slope k of the line y = kx', 1, 4, 0.5, 2)],
+ [('Точки пересечения', 'Intersections'), ('Интеграл разности', 'Integral of the difference'), ('Формула', 'Formula')],
+ 'Площадь фигуры между параболой y = x² и прямой y = kx — интеграл от верхней функции минус нижней: ∫₀ᵏ (kx − x²) dx = k³/6.', 'The area of the figure between the parabola y = x² and the line y = kx is the integral of the upper function minus the lower: ∫₀ᵏ (kx − x²) dx = k³/6.', ('Область между параболой и прямой', 'The region between a parabola and a line'),
+ r'''const G=Gr({x0:-0.5,x1:4.5,y0:-1,y1:17,L:80,T:10,W:470,H:210});let g=G.grid(1,4);const pts=[];for(let i=0;i<=40;i++){const x=v.k*i/40;pts.push([x,v.k*x])}for(let i=40;i>=0;i--){const x=v.k*i/40;pts.push([x,x*x])}
+ g+='<polygon points="'+pts.map(p=>G.X(p[0])+","+G.Y(p[1])).join(" ")+'" fill="'+COL.a+'" opacity="0.45"/>'+G.fn(x=>x*x,COL.ink,3,-0.5,4.5)+G.fn(x=>v.k*x,COL.b,3,-0.5,4.5);
+ return {svg:g,st:["x = 0 и x = "+v.k,fnum(Math.pow(v.k,3)/6,4),"k³/6"],fb:U("Верхняя функция минус нижняя: kx − x² ≥ 0 на [0; k].","Upper function minus lower: kx − x² ≥ 0 on [0; k].")}''', '0 0 600 250')
 
-chapter('51', '51-trig-identities.html', 'VII', ('Формулы тригонометрии', 'Trigonometric identities'),
- ('Основное тождество, формулы сложения и двойного угла: откуда они берутся и как ими пользоваться.', 'The basic identity, addition and double-angle formulas: where they come from and how to use them.'),
- ('Зная, что sin 30° = 1/2 и cos 30° = √3/2, можно ли без калькулятора найти sin 60°?', 'Knowing that sin 30° = 1/2 and cos 30° = √3/2, can we find sin 60° without a calculator?'),
- ('Разгадка: √3/2', 'The answer: √3/2'),
- ('Да, по формуле двойного угла: sin 60° = sin(2 · 30°) = 2 · sin 30° · cos 30° = 2 · (1/2) · (√3/2) = √3/2 ≈ 0,866. Тригонометрические формулы связывают значения функций в разных точках, поэтому из небольшого набора известных значений получают много новых.', 'Yes, by the double-angle formula: sin 60° = sin(2 · 30°) = 2 · sin 30° · cos 30° = 2 · (1/2) · (√3/2) = √3/2 ≈ 0.866. Trigonometric formulas link values of the functions at different points, so from a small set of known values we get many new ones.'),
- [S('basic', 'Основное тождество', 'The basic identity', ('<strong>sin²α + cos²α = 1</strong> — следствие теоремы Пифагора на единичной окружности. Из него находят одну функцию по другой: если sin α = 0,6 и α острый, то cos α = √(1 − 0,36) = 0,8. Также tan α = sin α / cos α и 1 + tan²α = 1/cos²α.', '<strong>sin²α + cos²α = 1</strong> is a consequence of the Pythagorean theorem on the unit circle. It gives one function from another: if sin α = 0.6 and α is acute then cos α = √(1 − 0.36) = 0.8. Also tan α = sin α / cos α and 1 + tan²α = 1/cos²α.'),
-    ('sin²α + cos²α = 1', '', 'sin²α + cos²α = 1'), m1),
-  S('add', 'Формулы сложения', 'Addition formulas', ('<strong>sin(α ± β) = sin α cos β ± cos α sin β</strong>; <strong>cos(α ± β) = cos α cos β ∓ sin α sin β</strong>. Они позволяют вычислять, например, sin 75° = sin(45° + 30°). Ошибка «sin(α + β) = sin α + sin β» — самая частая: формулы сложения не линейны.', '<strong>sin(α ± β) = sin α cos β ± cos α sin β</strong>; <strong>cos(α ± β) = cos α cos β ∓ sin α sin β</strong>. They let us compute, for example, sin 75° = sin(45° + 30°). The mistake “sin(α + β) = sin α + sin β” is the most common: the addition formulas are not linear.'),
-    ('sin(α + β) = sin α cos β + cos α sin β', '', 'sin(α + β) = sin α cos β + cos α sin β'), m2),
-  S('dbl', 'Двойной угол', 'The double angle', ('Положив β = α, получаем <strong>sin 2α = 2 sin α cos α</strong> и <strong>cos 2α = cos²α − sin²α = 2cos²α − 1 = 1 − 2sin²α</strong>. Из последней формулы выражают квадраты: sin²α = (1 − cos 2α)/2, cos²α = (1 + cos 2α)/2.', 'Putting β = α we get <strong>sin 2α = 2 sin α cos α</strong> and <strong>cos 2α = cos²α − sin²α = 2cos²α − 1 = 1 − 2sin²α</strong>. From the last formula we express squares: sin²α = (1 − cos 2α)/2, cos²α = (1 + cos 2α)/2.'),
-    ('sin 2α = 2 sin α cos α', '', 'sin 2α = 2 sin α cos α'), m3)],
- [TK(('Основное тождество', 'The basic identity'), ('sin α = 3/5, α острый. Найдите cos α и tan α.', 'sin α = 3/5, α acute. Find cos α and tan α.'), '', 'cos α = √(1 − 9/25) = 4/5; tan α = 3/4.', ('4/5 и 3/4.', '4/5 and 3/4.')),
-  TK(('Сложение', 'Addition'), ('Найдите sin 75° = sin(45° + 30°).', 'Find sin 75° = sin(45° + 30°).'), '', '(√2/2)(√3/2) + (√2/2)(1/2) = √2(√3 + 1)/4 ≈ 0,966.', '≈ 0,966.'),
-  TK(('Двойной угол', 'Double angle'), ('cos α = 0,6, sin α = 0,8. Найдите sin 2α.', 'cos α = 0.6, sin α = 0.8. Find sin 2α.'), '', '2 · 0,8 · 0,6 = 0,96.', '0,96.'),
-  TK(('Упростить', 'Simplify'), ('Упростите 2 sin 15° cos 15°.', 'Simplify 2 sin 15° cos 15°.'), '', '= sin 30° = 1/2.', '1/2.'),
-  TK(('Косинус двойного угла', 'Double-angle cosine'), ('Найдите cos 2α при cos α = 1/2.', 'Find cos 2α when cos α = 1/2.'), '2cos²α − 1', '2 · 1/4 − 1 = −1/2.', '−1/2.')],
- [Q('sin²α + cos²α =', 'sin²α + cos²α =', '1', 'sin 2α', '2', ('Основное тождество.', 'The basic identity.')),
-  Q('sin 2α =', 'sin 2α =', '2 sin α cos α', '2 sin α', 'sin²α', ('Формула двойного угла.', 'The double-angle formula.')),
-  Q('Верно ли sin(α + β) = sin α + sin β?', 'Is sin(α + β) = sin α + sin β true?', ('нет', 'no'), ('да', 'yes'), ('при любом α', 'for any α'), ('Нужна перекрёстная формула.', 'The cross-wise formula is needed.')),
-  Q('cos 2α =', 'cos 2α =', 'cos²α − sin²α', 'cos²α + sin²α', '2 cos α', ('Формула двойного угла.', 'The double-angle formula.')),
-  Q('tan α =', 'tan α =', 'sin α / cos α', 'cos α / sin α', 'sin α · cos α', ('Определение тангенса.', 'The definition of tangent.')),
-  Q('sin 90° · cos 0° =', 'sin 90° · cos 0° =', '1', '0', '2', ('1 · 1.', '1 · 1.')),
-  Q('sin α = 0,6, α острый. cos α =', 'sin α = 0.6, α acute. cos α =', '0,8', '0,4', '1', ('√(1 − 0,36).', '√(1 − 0.36).')),
-  Q('Тождество — это равенство, верное', 'An identity is an equality that holds', ('при всех допустимых значениях', 'for all admissible values'), ('при одном значении', 'for one value'), ('при двух значениях', 'for two values'), ('Определение.', 'The definition.'))],
- src=[('Wikipedia: List of trigonometric identities', 'https://en.wikipedia.org/wiki/List_of_trigonometric_identities'), ('Wikipedia: Pythagorean trigonometric identity', 'https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity')])
+chapter('51', '51-definite-integral.html', 'VII', ('Определённый интеграл', 'The definite integral'),
+ ('Площадь под графиком как предел суммы и формула Ньютона — Лейбница.', 'The area under a graph as the limit of a sum and the Newton–Leibniz formula.'),
+ ('Как найти площадь участка с криволинейной границей, если у вас только линейка и формулы для прямоугольников?', 'How can we find the area of a plot with a curved boundary if we have only a ruler and formulas for rectangles?'),
+ ('Разгадка: нарезать на узкие полоски', 'The answer: cut into thin strips'),
+ ('Нарежем участок на узкие вертикальные полоски и каждую заменим прямоугольником. Чем уже полоски, тем меньше ошибка; предел суммы их площадей и есть площадь участка — определённый интеграл. Удивительный факт: считать суммы не нужно — достаточно первообразной, потому что площадь = F(b) − F(a). Так связаны два мира: накопление (интеграл) и скорость изменения (производная).', 'Cut the plot into thin vertical strips and replace each by a rectangle. The thinner the strips, the smaller the error; the limit of the sum of their areas is the area of the plot — the definite integral. A surprising fact: no sums need to be computed — an antiderivative is enough, because area = F(b) − F(a). This connects two worlds: accumulation (the integral) and the rate of change (the derivative).'),
+ [S('sum', 'Интеграл как предел суммы', 'The integral as a limit of sums', ('Разобьём [a; b] на n частей шириной Δx и составим сумму f(xᵢ)·Δx. Предел этой суммы при n → ∞ — <strong>определённый интеграл ∫ₐᵇ f(x) dx</strong>. Для f ≥ 0 он равен площади под графиком. Для f &lt; 0 вклад отрицателен.', 'Split [a; b] into n parts of width Δx and form the sum f(xᵢ)·Δx. The limit of this sum as n → ∞ is the <strong>definite integral ∫ₐᵇ f(x) dx</strong>. For f ≥ 0 it equals the area under the graph. For f &lt; 0 the contribution is negative.'),
+    ('∫ₐᵇ f dx = lim Σ f(xᵢ)Δx', '', '∫ₐᵇ f dx = lim Σ f(xᵢ)Δx'), m1),
+  S('nl', 'Формула Ньютона — Лейбница', 'The Newton–Leibniz formula', ('Если F — первообразная f на [a; b], то <strong>∫ₐᵇ f(x) dx = F(b) − F(a)</strong>. Пример: ∫₀³ x² dx = 3³/3 − 0 = 9. Свойства: ∫ₐᵇ = −∫ᵦₐ; ∫ₐᵇ + ∫ᵦᶜ = ∫ₐᶜ; ∫ (f + g) = ∫ f + ∫ g.', 'If F is an antiderivative of f on [a; b] then <strong>∫ₐᵇ f(x) dx = F(b) − F(a)</strong>. Example: ∫₀³ x² dx = 3³/3 − 0 = 9. Properties: ∫ₐᵇ = −∫ᵦₐ; ∫ₐᵇ + ∫ᵦᶜ = ∫ₐᶜ; ∫ (f + g) = ∫ f + ∫ g.'),
+    ('∫ₐᵇ f dx = F(b) − F(a)', '', '∫ₐᵇ f dx = F(b) − F(a)'), m2),
+  S('app', 'Площади и приложения', 'Areas and applications', ('Площадь между кривыми: S = ∫ₐᵇ (верхняя − нижняя) dx. Интеграл скорости даёт пройденный путь, интеграл мощности — работу, интеграл плотности — массу. Если подынтегральная функция меняет знак, площадь считают по частям.', 'The area between curves: S = ∫ₐᵇ (upper − lower) dx. The integral of speed gives the distance travelled, of power the work, of density the mass. If the integrand changes sign the area is computed in pieces.'),
+    ('S = ∫ (верх − низ) dx', '', 'S = ∫ (upper − lower) dx'), m3)],
+ [TK(('Простой интеграл', 'A simple integral'), ('Вычислите ∫₀² 3x² dx.', 'Compute ∫₀² 3x² dx.'), 'F = x³', '8 − 0 = 8.', '8.'),
+  TK(('Площадь', 'Area'), ('Площадь под y = x на [0; 4].', 'Area under y = x on [0; 4].'), 'F = x²/2', '16/2 = 8.', '8.'),
+  TK(('Между кривыми', 'Between curves'), ('Площадь между y = x и y = x² на [0; 1].', 'Area between y = x and y = x² on [0; 1].'), '', '∫(x − x²)dx = 1/2 − 1/3 = 1/6.', '1/6.'),
+  TK(('Путь', 'Distance'), ('v(t) = 2t м/с. Путь за первые 5 с.', 'v(t) = 2t m/s. Distance in the first 5 s.'), '', '∫₀⁵ 2t dt = 25 м.', '25 м.'),
+  TK(('Знак', 'Sign'), ('Вычислите ∫₀^(2π) sin x dx.', 'Compute ∫₀^(2π) sin x dx.'), 'F = −cos x', '−cos 2π + cos 0 = 0: верхняя и нижняя половины сокращаются.', '0.')],
+ [Q('∫ₐᵇ f dx = ', '∫ₐᵇ f dx = ', 'F(b) − F(a)', 'F(a) − F(b)', 'F(b) + F(a)', ('Ньютон — Лейбниц.', 'Newton–Leibniz.')),
+  Q('∫₀³ x² dx =', '∫₀³ x² dx =', '9', '27', '3', ('27/3.', '27/3.')),
+  Q('Для f ≥ 0 интеграл равен', 'For f ≥ 0 the integral equals', ('площади под графиком', 'the area under the graph'), ('наклону', 'the slope'), ('значению f(a)', 'the value f(a)'), ('Геометрический смысл.', 'The geometric meaning.')),
+  Q('Интеграл скорости по времени даёт', 'The integral of speed over time gives', ('путь', 'distance'), ('ускорение', 'acceleration'), ('массу', 'mass'), ('Накопление.', 'Accumulation.')),
+  Q('∫ₐᵃ f dx =', '∫ₐᵃ f dx =', '0', '1', 'f(a)', ('Нулевая ширина.', 'Zero width.')),
+  Q('При перестановке пределов интеграл', 'When the limits are swapped the integral', ('меняет знак', 'changes sign'), ('не меняется', 'does not change'), ('удваивается', 'doubles'), ('∫ₐᵇ = −∫ᵦₐ.', '∫ₐᵇ = −∫ᵦₐ.')),
+  Q('Площадь между кривыми — это интеграл', 'The area between curves is the integral of', ('верхняя − нижняя', 'upper − lower'), ('нижняя − верхняя', 'lower − upper'), ('сумма', 'the sum'), ('Должно быть неотрицательно.', 'It must be non-negative.')),
+  Q('Предел сумм прямоугольников при n → ∞ — это', 'The limit of rectangle sums as n → ∞ is', ('определённый интеграл', 'the definite integral'), ('производная', 'the derivative'), ('константа C', 'the constant C'), ('Определение.', 'The definition.'))],
+ src=[('Wikipedia: Integral', 'https://en.wikipedia.org/wiki/Integral'), ('Wikipedia: Fundamental theorem of calculus', 'https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus'), ('OpenStax: Calculus Volume 1', 'https://openstax.org/details/books/calculus-volume-1')])

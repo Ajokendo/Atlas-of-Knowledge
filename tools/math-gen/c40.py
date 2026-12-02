@@ -1,52 +1,50 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Прямая y = kx + b', 'The line y = kx + b'),
- [('r', 'k', 'Наклон k', 'Slope k', -4, 4, 0.5, 1.5), ('r', 'b', 'Сдвиг b', 'Intercept b', -6, 6, 1, 2)],
- [('Формула', 'Formula'), ('Пересечение с осью y', 'Meets the y-axis'), ('Пересечение с осью x', 'Meets the x-axis')],
- 'k — на сколько растёт y при увеличении x на 1; b — значение при x = 0. Если k &gt; 0, функция возрастает, если k &lt; 0 — убывает.', 'k is how much y grows when x increases by 1; b is the value at x = 0. If k &gt; 0 the function increases, if k &lt; 0 it decreases.', ('График линейной функции', 'The graph of a linear function'),
- r'''const G=Gr({x0:-8,x1:8,y0:-8,y1:8,L:100,T:10,W:400,H:210});let g=G.grid(2,2)+G.fn(x=>v.k*x+v.b,COL.a,3.5)+G.pt(0,v.b,COL.b,7);if(v.k!==0)g+=G.pt(-v.b/v.k,0,COL.c,7);
- g+=G.seg(0,v.b,1,v.b,COL.mut,1.5)+G.seg(1,v.b,1,v.b+v.k,COL.mut,1.5);
- return {svg:g,st:["y = "+fnum(v.k,1)+"x "+(v.b<0?"− "+(-v.b):"+ "+v.b),"(0; "+v.b+")",v.k===0?U("не пересекает (или совпадает)","no crossing (or coincides)"):"("+fnum(-v.b/v.k,2)+"; 0)"],fb:v.k>0?U("k > 0: график идёт вверх.","k > 0: the graph goes up."):v.k<0?U("k < 0: график идёт вниз.","k < 0: the graph goes down."):U("k = 0: горизонтальная прямая.","k = 0: a horizontal line.")}''', '0 0 600 250')
+m1 = M(('Синус: амплитуда, период, сдвиг', 'Sine: amplitude, period, shift'),
+ [('r', 'A', 'Амплитуда A', 'Amplitude A', 0.5, 4, 0.5, 2), ('r', 'B', 'Частота B', 'Frequency B', 0.5, 3, 0.5, 1), ('r', 'c', 'Сдвиг вправо c', 'Shift right c', -3, 3, 0.5, 0), ('r', 'd', 'Сдвиг вверх d', 'Shift up d', -3, 3, 0.5, 0)],
+ [('Формула', 'Formula'), ('Период 2π/B', 'Period 2π/B'), ('Наибольшее и наименьшее', 'Maximum and minimum')],
+ 'В y = A·sin(B(x − c)) + d амплитуда A — высота «волны», период T = 2π/B — длина одного колебания, c и d — сдвиги.', 'In y = A·sin(B(x − c)) + d the amplitude A is the height of the “wave”, the period T = 2π/B is the length of one oscillation, c and d are shifts.', ('График синусоиды', 'A sinusoid'),
+ r'''const G=Gr({x0:-7,x1:7,y0:-7,y1:7,L:80,T:10,W:460,H:210});let g=G.grid(Math.PI/2,1,false);
+ g+=G.fn(x=>v.A*Math.sin(v.B*(x-v.c))+v.d,COL.a,3.5);const T=2*Math.PI/v.B;return {svg:g,st:["y = "+(v.A===1?"":v.A+"·")+"sin("+(v.B===1?"":v.B)+(v.c===0?"x":"(x "+(v.c<0?"+ "+(-v.c):"− "+v.c)+")")+")"+(v.d===0?"":(v.d<0?" − "+(-v.d):" + "+v.d)),fnum(T,3)+" ≈ "+fnum(T/Math.PI,2)+"π",fnum(v.d+v.A,1)+" и "+fnum(v.d-v.A,1)],fb:U("Чем больше B, тем чаще колебания (период короче).","The larger B, the more frequent the oscillations (a shorter period).")}''', '0 0 600 250')
 
-m2 = M(('Два тарифа', 'Two tariffs'),
- [('r', 'fa', 'Тариф A: плата за вход', 'Tariff A: fixed fee', 0, 300, 10, 200), ('r', 'ra', 'Тариф A: за км', 'Tariff A: per km', 5, 50, 1, 10), ('r', 'fb', 'Тариф B: плата за вход', 'Tariff B: fixed fee', 0, 300, 10, 50), ('r', 'rb', 'Тариф B: за км', 'Tariff B: per km', 5, 50, 1, 20)],
- [('Тариф A', 'Tariff A'), ('Тариф B', 'Tariff B'), ('Где тарифы равны', 'Where the tariffs are equal')],
- 'Графики двух линейных функций пересекаются там, где цены равны. До этой точки выгоден один тариф, после — другой.', 'The graphs of two linear functions meet where the prices are equal. Before this point one tariff is cheaper, after it the other.', ('Стоимость поездки в зависимости от расстояния (условные тарифы)', 'Trip cost depending on distance (illustrative tariffs)'),
- r'''const G=Gr({x0:0,x1:30,y0:0,y1:1000,L:80,T:10,W:460,H:210});let g=G.grid(5,200)+G.fn(x=>v.fa+v.ra*x,COL.a,3)+G.fn(x=>v.fb+v.rb*x,COL.b,3);
- let st3;if(v.ra===v.rb){st3=v.fa===v.fb?U("тарифы совпадают","tariffs coincide"):U("никогда","never")}else{const x=(v.fb-v.fa)/(v.ra-v.rb);if(x>0&&x<=30){g+=G.pt(x,v.fa+v.ra*x,COL.c,8);st3=fnum(x,1)+" км, "+fnum(v.fa+v.ra*x,0)+" сомов"}else st3=U("в диапазоне 0–30 км нет","not within 0–30 km")}
- return {svg:g,st:[v.fa+" + "+v.ra+"·x",v.fb+" + "+v.rb+"·x",st3],fb:U("Выгоднее тот тариф, чей график ниже.","The cheaper tariff is the one whose graph is lower.")}''', '0 0 600 250')
+m2 = M(('Синус, косинус, тангенс', 'Sine, cosine, tangent'),
+ [('s', 'f', 'Функция', 'Function', ['sin x', 'cos x', 'tan x'], ['sin x', 'cos x', 'tan x'], 0), ('r', 'x', 'Угол x (рад)', 'Angle x (rad)', -6.2, 6.2, 0.1, 1)],
+ [('Значение', 'Value'), ('Период', 'Period'), ('Область значений', 'Range')],
+ 'Синус и косинус — волны с периодом 2π и значениями от −1 до 1; тангенс — с периодом π, не определён в точках π/2 + πk.', 'Sine and cosine are waves with period 2π and values between −1 and 1; tangent has period π and has no value at π/2 + πk.', ('Графики тригонометрических функций', 'Graphs of trigonometric functions'),
+ r'''const F=[Math.sin,Math.cos,Math.tan][v.f],G=Gr({x0:-7,x1:7,y0:-3,y1:3,L:80,T:10,W:460,H:210});let g=G.grid(1,1)+G.fn(F,COL.a,3.5,-7,7);const y=F(v.x);if(isFinite(y)&&Math.abs(y)<3)g+=G.seg(v.x,0,v.x,y,COL.mut,1.5)+G.pt(v.x,y,COL.b,8);
+ return {svg:g,st:[Math.abs(y)>1e3?U("не определено","undefined"):fnum(y,4),["2π ≈ 6,28","2π ≈ 6,28","π ≈ 3,14"][v.f],["[−1; 1]","[−1; 1]",U("все числа","all numbers")][v.f]],fb:U("Чётность: cos x чётна (симметрична относительно оси y), sin x и tan x нечётны.","Parity: cos x is even (symmetric about the y-axis); sin x and tan x are odd.")}''', '0 0 600 250')
 
-m3 = M(('Обратная пропорциональность', 'Inverse proportion'),
- [('r', 'k', 'Постоянная k', 'The constant k', -12, 12, 1, 6), ('r', 'x', 'Точка x', 'Point x', -6, 6, 0.5, 2)],
- [('Формула', 'Formula'), ('y в точке x', 'y at the point x'), ('Произведение x·y', 'Product x·y')],
- 'В обратной пропорциональности y = k/x произведение x·y всегда равно k. График — гипербола из двух ветвей.', 'In inverse proportion y = k/x the product x·y is always k. The graph is a hyperbola with two branches.', ('Гипербола', 'The hyperbola'),
- r'''const G=Gr({x0:-8,x1:8,y0:-8,y1:8,L:100,T:10,W:400,H:210});let g=G.grid(2,2);if(v.k!==0){g+=G.fn(x=>v.k/x,COL.a,3.5,-8,-0.05)+G.fn(x=>v.k/x,COL.a,3.5,0.05,8);if(v.x!==0){const y=v.k/v.x;g+=G.seg(v.x,0,v.x,y,COL.mut,1.5)+G.seg(0,y,v.x,y,COL.mut,1.5)+G.pt(v.x,y,COL.b,7)}}
- return {svg:g,st:["y = "+v.k+"/x",v.x===0?U("не определено","undefined"):fnum(v.k/v.x,3),v.x===0?"—":fnum(v.x*(v.k/v.x),2)],fb:v.k>0?U("k > 0: ветви в I и III четвертях.","k > 0: the branches lie in quadrants I and III."):v.k<0?U("k < 0: ветви во II и IV четвертях.","k < 0: the branches lie in quadrants II and IV."):U("k = 0: функция y = 0 (кроме x = 0).","k = 0: the function y = 0 (except x = 0).")}''', '0 0 600 250')
+m3 = M(('Сезонные колебания (условная модель)', 'Seasonal oscillations (an illustrative model)'),
+ [('r', 'mean', 'Средняя температура, °C', 'Mean temperature, °C', -5, 20, 1, 8), ('r', 'amp', 'Размах колебаний, °C', 'Amplitude, °C', 2, 20, 1, 14), ('r', 'mo', 'Месяц', 'Month', 1, 12, 1, 7)],
+ [('Температура в выбранном месяце', 'Temperature in the chosen month'), ('Самый тёплый месяц', 'The warmest month'), ('Самый холодный месяц', 'The coldest month')],
+ 'Периодические процессы описывают синусоидой: T(m) = среднее + амплитуда · sin(2π(m − 4)/12). Параметры условные, это не данные наблюдений.', 'Periodic processes are described by a sinusoid: T(m) = mean + amplitude · sin(2π(m − 4)/12). The parameters are illustrative, not observations.', ('Годовой ход температуры (условная модель)', 'The annual course of temperature (illustrative model)'),
+ r'''const T=m=>v.mean+v.amp*Math.sin(2*Math.PI*(m-4)/12),G=Gr({x0:1,x1:13,y0:-30,y1:40,L:80,T:10,W:460,H:210});let g=G.grid(1,10)+G.fn(T,COL.b,3,1,13);for(let m=1;m<=12;m++)g+=G.pt(m,T(m),m===v.mo?COL.a:COL.b,m===v.mo?8:4);
+ return {svg:g,st:[fnum(T(v.mo),1)+" °C",U("июль (7)","July (7)")+": "+fnum(v.mean+v.amp,1)+" °C",U("январь (1)","January (1)")+": "+fnum(v.mean-v.amp,1)+" °C"],fb:U("Период — 12 месяцев; амплитуда — половина разности лета и зимы.","The period is 12 months; the amplitude is half the difference between summer and winter.")}''', '0 0 600 250')
 
-chapter('40', '40-linear-inverse.html', 'VI', ('Линейная функция и обратная пропорциональность', 'The linear function and inverse proportion'),
- ('Две простейшие функции: прямая y = kx + b и гипербола y = k/x.', 'The two simplest functions: the line y = kx + b and the hyperbola y = k/x.'),
- ('Две мастерские шьют шапки. Первая берёт 200 сомов за настройку станка и 10 сомов за шапку, вторая — 50 сомов за настройку и 20 сомов за шапку.\n\nПри каком количестве шапок цены равны?', 'Two workshops sew hats. The first charges 200 som for setting up and 10 som per hat, the second 50 som for setting up and 20 som per hat.\n\nFor how many hats are the prices equal?'),
- ('Разгадка: при 15 шапках', 'The answer: at 15 hats'),
- ('Стоимости: 200 + 10x и 50 + 20x. Приравняем: 200 + 10x = 50 + 20x, откуда 10x = 150 и x = 15. При 15 шапках в обеих мастерских цена одна и та же — 350 сомов. Меньше 15 шапок выгоднее вторая мастерская, больше — первая. На графике это точка пересечения двух прямых.', 'The costs are 200 + 10x and 50 + 20x. Equating: 200 + 10x = 50 + 20x, so 10x = 150 and x = 15. For 15 hats both workshops charge the same — 350 som. For fewer than 15 hats the second workshop is cheaper, for more — the first. On a graph it is the intersection of two lines.'),
- [S('lin', 'Линейная функция', 'The linear function', ('<strong>Линейная функция</strong> y = kx + b. Её график — прямая. <strong>k</strong> — угловой коэффициент (наклон): при k &gt; 0 функция возрастает, при k &lt; 0 убывает. <strong>b</strong> — ордината пересечения с осью y. Прямые с равными k параллельны. Нуль функции x = −b/k.', 'The <strong>linear function</strong> y = kx + b. Its graph is a straight line. <strong>k</strong> is the slope: for k &gt; 0 the function increases, for k &lt; 0 it decreases. <strong>b</strong> is the y-intercept. Lines with equal k are parallel. The zero of the function is x = −b/k.'),
-    ('y = kx + b;  x₀ = −b/k', '', 'y = kx + b;  x₀ = −b/k'), m1),
-  S('two', 'Два графика', 'Two graphs', ('Чтобы найти, где две функции равны, приравнивают их формулы или находят точку пересечения графиков. Если один график лежит ниже другого — для таких x значение первой функции меньше. Так сравнивают тарифы, планы, зарплаты.', 'To find where two functions are equal we equate their formulas or find the intersection of their graphs. If one graph lies lower than another — for such x the first function’s value is smaller. This is how tariffs, plans and salaries are compared.'),
-    ('f(x) = g(x)', 'точка пересечения', 'the intersection point'), m2),
-  S('inv', 'Обратная пропорциональность', 'Inverse proportion', ('Функция y = k/x (k ≠ 0, x ≠ 0). Чем больше x, тем меньше |y|, а произведение xy остаётся равным k. График — <strong>гипербола</strong>, она не пересекает оси, но неограниченно приближается к ним (оси — <em>асимптоты</em>). Пример: время в пути на один путь при разных скоростях.', 'The function y = k/x (k ≠ 0, x ≠ 0). As x grows |y| shrinks while the product xy stays equal to k. The graph is a <strong>hyperbola</strong>; it never crosses the axes but approaches them without limit (the axes are <em>asymptotes</em>). Example: travel time over one distance at different speeds.'),
-    ('x·y = k', '', 'x·y = k'), m3)],
- [TK(('Угловой коэффициент', 'Slope'), ('Найдите k для прямой, проходящей через (0; 1) и (2; 7).', 'Find k for the line through (0; 1) and (2; 7).'), '(7 − 1) : (2 − 0)', 'k = 3, значит y = 3x + 1.', ('k = 3.', 'k = 3.')),
-  TK(('Нуль', 'Zero'), ('Найдите нуль функции y = −2x + 6.', 'Find the zero of y = −2x + 6.'), '', '−2x + 6 = 0, x = 3.', 'x = 3.'),
-  TK(('Параллельные', 'Parallel'), ('Параллельна ли y = 3x + 1 прямой y = 3x − 5?', 'Is y = 3x + 1 parallel to y = 3x − 5?'), '', 'Угловые коэффициенты равны (3) — параллельны.', ('Да.', 'Yes.')),
-  TK(('Равные цены', 'Equal prices'), ('При каком x равны 100 + 5x и 20 + 15x?', 'For which x are 100 + 5x and 20 + 15x equal?'), '', '80 = 10x, x = 8.', 'x = 8.'),
-  TK(('Гипербола', 'Hyperbola'), ('y = 12/x. Найдите y при x = 4 и x при y = 3.', 'y = 12/x. Find y at x = 4 and x at y = 3.'), '', 'y = 12 : 4 = 3; x = 12 : 3 = 4.', ('3 и 4.', '3 and 4.'))],
- [Q('У y = 2x − 3 наклон равен', 'The slope of y = 2x − 3 is', '2', '−3', '3', ('Коэффициент при x.', 'The coefficient of x.')),
-  Q('Прямая y = x + 5 пересекает ось y в точке', 'The line y = x + 5 meets the y-axis at', '(0; 5)', '(5; 0)', '(−5; 0)', ('При x = 0 y = 5.', 'At x = 0, y = 5.')),
-  Q('Функция y = −3x + 1', 'The function y = −3x + 1', ('убывает', 'is decreasing'), ('возрастает', 'is increasing'), ('постоянна', 'is constant'), ('k = −3 < 0.', 'k = −3 < 0.')),
-  Q('Нуль функции y = 4x − 8', 'The zero of y = 4x − 8', '2', '−2', '8', ('4x = 8.', '4x = 8.')),
-  Q('График y = 5/x', 'The graph of y = 5/x', ('гипербола', 'a hyperbola'), ('прямая', 'a line'), ('парабола', 'a parabola'), ('Обратная пропорциональность.', 'Inverse proportion.')),
-  Q('Для y = 6/x произведение x·y', 'For y = 6/x the product x·y', 'всегда 6', 'меняется', 'всегда 1', ('x · (6/x) = 6.', 'x · (6/x) = 6.')),
-  Q('Прямые y = 2x и y = 2x + 7', 'The lines y = 2x and y = 2x + 7', ('параллельны', 'are parallel'), ('пересекаются', 'intersect'), ('совпадают', 'coincide'), ('Равные k.', 'Equal k.')),
-  Q('Ось x для гиперболы y = k/x — это', 'For the hyperbola y = k/x the x-axis is', ('асимптота', 'an asymptote'), ('касательная', 'a tangent'), ('ось симметрии', 'an axis of symmetry'), ('Ветви приближаются, но не касаются.', 'The branches approach but never touch it.'))],
- src=[('Wikipedia: Linear function', 'https://en.wikipedia.org/wiki/Linear_function'), ('Wikipedia: Hyperbola', 'https://en.wikipedia.org/wiki/Hyperbola')],
- note=('Мастерские и тарифы в примерах придуманы.', 'The workshops and tariffs in the examples are made up.'))
+chapter('40', '40-trig-functions.html', 'VI', ('Тригонометрические функции и графики', 'Trigonometric functions and graphs'),
+ ('Как выглядят синус, косинус и тангенс как функции и почему ими описывают всё, что повторяется: волны, колебания, времена года.', 'What sine, cosine and tangent look like as functions and why they describe everything that repeats: waves, oscillations, seasons.'),
+ ('Весной, летом, осенью, зимой температура воздуха в горной долине идёт «волной»: тёплые месяцы сменяются холодными и снова тёплыми.\n\nКакая функция подходит для такой повторяющейся зависимости?', 'Through spring, summer, autumn and winter the air temperature in a mountain valley goes in a “wave”: warm months give way to cold and then warm again.\n\nWhich function suits such a repeating dependence?'),
+ ('Разгадка: синусоида', 'The answer: a sinusoid'),
+ ('Годовой ход температуры повторяется каждые 12 месяцев — такие зависимости называют периодическими. Простейшая периодическая функция — синус. Модель T(m) = среднее + амплитуда · sin(2π(m − 4)/12) описывает «волну» с периодом 12 месяцев; подбирая среднее и амплитуду, её можно приблизить к реальному климату. Числа в модели условные.', 'The annual course of temperature repeats every 12 months — such dependences are called periodic. The simplest periodic function is the sine. The model T(m) = mean + amplitude · sin(2π(m − 4)/12) describes a “wave” with period 12 months; by choosing the mean and amplitude it can be fitted to a real climate. The numbers in the model are illustrative.'),
+ [S('sin', 'Синусоида', 'The sinusoid', ('График <strong>y = sin x</strong> — волна с периодом 2π, значения от −1 до 1. <strong>y = A·sin(B(x − c)) + d</strong>: A — амплитуда, период T = 2π/B, c — сдвиг по x, d — по y. Нули синуса: x = πk; максимумы в π/2 + 2πk.', 'The graph of <strong>y = sin x</strong> is a wave with period 2π and values between −1 and 1. <strong>y = A·sin(B(x − c)) + d</strong>: A is the amplitude, the period T = 2π/B, c is the x-shift, d the y-shift. The zeros of sine: x = πk; maxima at π/2 + 2πk.'),
+    ('T = 2π/B', '', 'T = 2π/B'), m1),
+  S('three', 'Косинус и тангенс', 'Cosine and tangent', ('<strong>y = cos x</strong> — тот же график, сдвинутый на π/2 влево: cos x = sin(x + π/2). <strong>y = tan x = sin x / cos x</strong> имеет период π и не определён там, где cos x = 0: x = π/2 + πk (вертикальные асимптоты). Чётность: cos x — чётная функция, sin x и tan x — нечётные.', '<strong>y = cos x</strong> is the same graph shifted π/2 to the left: cos x = sin(x + π/2). <strong>y = tan x = sin x / cos x</strong> has period π and is undefined where cos x = 0: x = π/2 + πk (vertical asymptotes). Parity: cos x is an even function, sin x and tan x are odd.'),
+    ('tan x = sin x / cos x', '', 'tan x = sin x / cos x'), m2),
+  S('use', 'Применение', 'Applications', ('Синусоиды описывают звуковые и световые волны, переменный ток, приливы, колебания маятника, смену времён года. Любой периодический сигнал можно составить из синусоид (идея разложения Фурье).', 'Sinusoids describe sound and light waves, alternating current, tides, a pendulum’s swing and the change of seasons. Any periodic signal can be built from sinusoids (the idea of the Fourier decomposition).'),
+    ('T(m) = a + A·sin(2π(m − m₀)/12)', '', 'T(m) = a + A·sin(2π(m − m₀)/12)'), m3)],
+ [TK(('Период', 'Period'), ('Найдите период y = sin 2x.', 'Find the period of y = sin 2x.'), 'T = 2π/B', 'B = 2, T = π.', 'π.'),
+  TK(('Амплитуда', 'Amplitude'), ('Какая амплитуда у y = 3 sin x + 1? Каков диапазон?', 'What is the amplitude of y = 3 sin x + 1? What is the range?'), '', 'A = 3; значения от 1 − 3 = −2 до 1 + 3 = 4.', ('3; [−2; 4].', '3; [−2; 4].')),
+  TK(('Значение', 'Value'), ('Найдите cos π и sin(π/2).', 'Find cos π and sin(π/2).'), '', '−1 и 1.', '−1; 1.'),
+  TK(('Нули', 'Zeros'), ('В каких точках sin x = 0 на [0; 2π]?', 'Where is sin x = 0 on [0; 2π]?'), '', 'x = 0, π, 2π.', '0, π, 2π.'),
+  TK(('Тангенс', 'Tangent'), ('Найдите tan(π/4).', 'Find tan(π/4).'), 'sin/cos', '(√2/2)/(√2/2) = 1.', '1.')],
+ [Q('Период y = sin x', 'The period of y = sin x', '2π', 'π', '1', ('Полный оборот.', 'A full turn.')),
+  Q('Наибольшее значение cos x', 'The greatest value of cos x', '1', 'π', '2', ('Диапазон [−1; 1].', 'Range [−1; 1].')),
+  Q('Период y = tan x', 'The period of y = tan x', 'π', '2π', 'π/2', ('tan(x + π) = tan x.', 'tan(x + π) = tan x.')),
+  Q('Чётная функция', 'The even function', 'cos x', 'sin x', 'tan x', ('cos(−x) = cos x.', 'cos(−x) = cos x.')),
+  Q('Амплитуда y = −4 sin x', 'The amplitude of y = −4 sin x', '4', '−4', '1', ('Амплитуда положительна: |A|.', 'The amplitude is positive: |A|.')),
+  Q('Тангенс не определён при', 'Tangent is undefined at', 'x = π/2', 'x = 0', 'x = π', ('cos(π/2) = 0.', 'cos(π/2) = 0.')),
+  Q('Период y = sin(x/2)', 'The period of y = sin(x/2)', '4π', 'π', '2π', ('2π : ½.', '2π : ½.')),
+  Q('y = sin x + 2 — это сдвиг', 'y = sin x + 2 is a shift', ('вверх на 2', 'up by 2'), ('вправо на 2', 'right by 2'), ('вниз на 2', 'down by 2'), ('К значению прибавили 2.', '2 was added to the value.'))],
+ src=[('Wikipedia: Trigonometric functions', 'https://en.wikipedia.org/wiki/Trigonometric_functions'), ('Wikipedia: Sine wave', 'https://en.wikipedia.org/wiki/Sine_wave')],
+ note=('Климатическая модель условная; параметры не отражают данных наблюдений.', 'The climate model is illustrative; its parameters do not reflect observations.'))

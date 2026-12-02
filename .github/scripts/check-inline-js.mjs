@@ -15,6 +15,10 @@ const files = [
   ...readdirSync("math/chapters")
     .filter((name) => name.endsWith(".html"))
     .map((name) => "math/chapters/" + name),
+  "geometry/index.html",
+  ...readdirSync("geometry/chapters")
+    .filter((name) => name.endsWith(".html"))
+    .map((name) => "geometry/chapters/" + name),
 ];
 
 let checked = 0;

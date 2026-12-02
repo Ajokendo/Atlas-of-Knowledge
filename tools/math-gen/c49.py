@@ -1,52 +1,50 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Единичная окружность', 'The unit circle'),
- [('r', 'a', 'Угол, °', 'Angle, °', 0, 360, 5, 50)],
- [('В радианах', 'In radians'), ('cos α (абсцисса)', 'cos α (abscissa)'), ('sin α (ордината)', 'sin α (ordinate)')],
- 'Угол α откладываем от оси x против часовой стрелки. Точка на единичной окружности имеет координаты (cos α; sin α).', 'The angle α is measured from the x-axis counter-clockwise. The point on the unit circle has coordinates (cos α; sin α).', ('Единичная окружность и точка на ней', 'The unit circle and a point on it'),
- r'''const a=deg(v.a),R0=85,cx=300,cy=105;const px=cx+R0*Math.cos(a),py=cy-R0*Math.sin(a);let g=L(cx-110,cy,cx+110,cy,COL.mut,1.5)+L(cx,cy-100,cx,cy+100,COL.mut,1.5)+C(cx,cy,R0,"none",COL.ink,2.5)+arcA(cx,cy,24,0,a,COL.a,5)+L(cx,cy,px,py,COL.a,3)+L(px,py,px,cy,COL.c,2.5)+L(cx,cy,px,cy,COL.b,2.5)+C(px,py,7,COL.a);
- g+=TX(cx+36,cy-8,v.a+"°",COL.a,13,"start",700)+TX(px+(px>cx?12:-12),py+(py<cy?-8:16),"("+fnum(Math.cos(a),2)+"; "+fnum(Math.sin(a),2)+")",COL.ink,12,px>cx?"start":"end",600);
- const rad=v.a/180;return {svg:g,st:[fnum(rad,3)+"π ≈ "+fnum(rad*Math.PI,3),fnum(Math.cos(a),4),fnum(Math.sin(a),4)],fb:U("Радиан — угол, для которого длина дуги равна радиусу: 1 рад ≈ 57,3°.","A radian is the angle for which the arc length equals the radius: 1 rad ≈ 57.3°.")}''', '0 0 600 215')
+m1 = M(('Возрастание и убывание', 'Increase and decrease'),
+ [('r', 'x', 'Точка x', 'Point x', -3, 3, 0.1, -2)],
+ [('f(x) = x³ − 3x', 'f(x) = x³ − 3x'), ('f′(x) = 3x² − 3', 'f′(x) = 3x² − 3'), ('Вывод', 'Conclusion')],
+ 'Знак производной определяет поведение функции: f′ &gt; 0 — возрастает (зелёное), f′ &lt; 0 — убывает (красное).', 'The sign of the derivative determines the behaviour: f′ &gt; 0 — increases, f′ &lt; 0 — decreases.', ('Участки монотонности', 'Intervals of monotonicity'),
+ r'''const f=x=>x*x*x-3*x,d=x=>3*x*x-3;const G=Gr({x0:-3,x1:3,y0:-6,y1:6,L:80,T:10,W:470,H:210});let g=G.grid(1,2)+G.fn(f,COL.mut,2,-3,3,true);[[-3,-1,COL.a],[-1,1,COL.c],[1,3,COL.a]].forEach(p=>g+=G.fn(f,p[2],4,p[0],p[1]));g+=G.pt(v.x,f(v.x),COL.b,8);const dv=d(v.x);
+ return {svg:g,st:[fnum(f(v.x),3),fnum(dv,3),dv>0.001?U("возрастает","increasing"):dv<-0.001?U("убывает","decreasing"):U("стационарная точка","a stationary point")],fb:U("Границы участков — точки, где f′ = 0: x = −1 и x = 1.","The boundaries of the intervals are where f′ = 0: x = −1 and x = 1.")}''', '0 0 600 250')
 
-m2 = M(('Длина дуги и радианы', 'Arc length and radians'),
- [('r', 'r', 'Радиус', 'Radius', 1, 10, 1, 5), ('r', 'ph', 'Угол в радианах', 'Angle in radians', 0.2, 6.2, 0.1, 1.5)],
- [('Длина дуги s = r·φ', 'Arc length s = r·φ'), ('Угол в градусах', 'Angle in degrees'), ('Доля окружности', 'Part of the circle')],
- 'Если угол измерять в радианах, длина дуги равна произведению радиуса на угол: s = r·φ. Это и есть смысл радиана.', 'If the angle is measured in radians the arc length is the radius times the angle: s = r·φ. This is the meaning of a radian.', ('Дуга и сектор', 'An arc and a sector'),
- r'''const R0=85,cx=300,cy=105,a=v.ph;let g=C(cx,cy,R0,COL.bg,COL.line,2)+'<path d="M'+cx+" "+cy+" L"+(cx+R0)+" "+cy+" A"+R0+" "+R0+" 0 "+(a>Math.PI?1:0)+" 0 "+(cx+R0*Math.cos(a)).toFixed(1)+" "+(cy-R0*Math.sin(a)).toFixed(1)+' Z" fill="#f4dfd8" stroke="'+COL.a+'" stroke-width="3"/>';
- g+=TX(cx+30,cy-8,fnum(a,1)+" рад",COL.a,13,"start",700);return {svg:g,st:[fnum(v.r*a,2),fnum(a*180/Math.PI,1)+"°",fnum(a/(2*Math.PI)*100,1)+" %"],fb:U("1 рад: дуга равна радиусу = "+v.r+"; весь круг = 2π ≈ 6,28 рад.","1 rad: the arc equals the radius = "+v.r+"; the whole circle = 2π ≈ 6.28 rad.")}''', '0 0 600 215')
+m2 = M(('Максимум и минимум', 'Maximum and minimum'),
+ [('r', 'c', 'Параметр c', 'Parameter c', -1, 3, 0.25, 1)],
+ [('Значение в x = −1', 'Value at x = −1'), ('Значение в x = 1', 'Value at x = 1'), ('Вывод', 'Conclusion')],
+ 'Точка, где f′ меняет знак с плюса на минус, — локальный максимум; с минуса на плюс — минимум. Параметр c поднимает весь график.', 'A point where f′ changes sign from plus to minus is a local maximum; from minus to plus — a minimum. The parameter c lifts the whole graph.', ('Экстремумы x³ − 3x + c', 'Extrema of x³ − 3x + c'),
+ r'''const f=x=>x*x*x-3*x+v.c;const G=Gr({x0:-3,x1:3,y0:-6,y1:8,L:80,T:10,W:470,H:210});let g=G.grid(1,2)+G.fn(f,COL.a,3.5,-3,3)+G.pt(-1,f(-1),COL.c,8)+G.pt(1,f(1),COL.b,8)+G.txt(-1,f(-1)+0.8,"max",COL.c)+G.txt(1,f(1)-0.9,"min",COL.b);
+ return {svg:g,st:[fnum(f(-1),3)+" (max)",fnum(f(1),3)+" (min)",f(-1)>0&&f(1)<0?U("три корня","three roots"):U("меньше трёх корней","fewer than three roots")],fb:U("Локальный максимум и минимум делят график на три участка монотонности.","The local maximum and minimum divide the graph into three monotone pieces.")}''', '0 0 600 250')
 
-m3 = M(('Точные значения', 'Exact values'),
- [('s', 'k', 'Угол', 'Angle', ['0°', '30°', '45°', '60°', '90°', '120°', '135°', '150°', '180°'], ['0°', '30°', '45°', '60°', '90°', '120°', '135°', '150°', '180°'], 1)],
- [('Радианы', 'Radians'), ('sin', 'sin'), ('cos', 'cos')],
- 'Для углов 30°, 45°, 60° значения синуса и косинуса записывают точно: ½, √2/2, √3/2. Остальные получают симметрией.', 'For 30°, 45°, 60° the sine and cosine are written exactly: ½, √2/2, √3/2. The rest follow by symmetry.', ('Точка на единичной окружности', 'A point on the unit circle'),
- r'''const A=[0,30,45,60,90,120,135,150,180][v.k],rd=["0","π/6","π/4","π/3","π/2","2π/3","3π/4","5π/6","π"][v.k],sn=["0","1/2","√2/2","√3/2","1","√3/2","√2/2","1/2","0"][v.k],cs=["1","√3/2","√2/2","1/2","0","−1/2","−√2/2","−√3/2","−1"][v.k],a=deg(A),R0=85,cx=300,cy=105;
- let g=L(cx-110,cy,cx+110,cy,COL.mut,1.5)+L(cx,cy-100,cx,cy+100,COL.mut,1.5)+C(cx,cy,R0,"none",COL.ink,2.5)+L(cx,cy,cx+R0*Math.cos(a),cy-R0*Math.sin(a),COL.a,3)+C(cx+R0*Math.cos(a),cy-R0*Math.sin(a),7,COL.a);
- return {svg:g,st:[rd,sn,cs],fb:U("Проверка: sin² + cos² = 1.","Check: sin² + cos² = 1.")}''', '0 0 600 215')
+m3 = M(('Задача на наибольшее значение', 'An optimisation problem'),
+ [('r', 'x', 'Ширина x, м', 'Width x, m', 1, 49, 1, 10)],
+ [('Площадь S = x(50 − x)', 'Area S = x(50 − x)'), ('S′ = 50 − 2x', 'S′ = 50 − 2x'), ('Наибольшая при', 'Maximum at')],
+ 'Из 100 м забора нужно огородить прямоугольник наибольшей площади. Стороны x и 50 − x, площадь S = x(50 − x). Максимум там, где S′ = 0.', 'With 100 m of fence we want the rectangle of greatest area. The sides are x and 50 − x, area S = x(50 − x). The maximum is where S′ = 0.', ('Площадь как функция ширины', 'Area as a function of width'),
+ r'''const S=x=>x*(50-x);const G=Gr({x0:0,x1:50,y0:0,y1:700,L:80,T:10,W:470,H:210});let g=G.grid(10,100)+G.fn(S,COL.a,3.5,0,50)+G.seg(25,0,25,625,COL.c,2,true)+G.pt(v.x,S(v.x),COL.b,8)+G.pt(25,625,COL.c,6);
+ return {svg:g,st:[S(v.x)+" м²",fnum(50-2*v.x,0),"x = 25 м → 625 м²"],fb:U("Максимум — квадрат 25 × 25 м: S′ меняет знак с плюса на минус.","The maximum is the 25 × 25 m square: S′ changes sign from plus to minus.")}''', '0 0 600 250')
 
-chapter('49', '49-radians-unit-circle.html', 'VII', ('Радианы и единичная окружность', 'Radians and the unit circle'),
- ('Новый способ измерять углы и новое определение синуса и косинуса — для любых углов, не только острых.', 'A new way to measure angles and a new definition of sine and cosine — for any angles, not only acute ones.'),
- ('Колесо арбы радиусом 0,5 м повернулось на угол 2 радиана.\n\nНа какое расстояние откатилась арба?', 'A cart wheel of radius 0.5 m turned through 2 radians.\n\nHow far did the cart roll?'),
- ('Разгадка: 1 метр', 'The answer: 1 metre'),
- ('Если угол измерен в радианах, то длина дуги s = r · φ = 0,5 · 2 = 1 м. Радиан удобен именно этим: он связывает угол и длину без лишних множителей. Полный оборот — это 2π радиан ≈ 6,28, значит, 360° = 2π рад, 180° = π рад.', 'If the angle is measured in radians, the arc length s = r · φ = 0.5 · 2 = 1 m. The radian is convenient exactly for this: it links angle and length without extra factors. A full turn is 2π radians ≈ 6.28, so 360° = 2π rad, 180° = π rad.'),
- [S('rad', 'Радианная мера', 'Radian measure', ('<strong>1 радиан</strong> — центральный угол, длина дуги которого равна радиусу. Перевод: 180° = π рад, поэтому α° = α · π / 180 рад, а φ рад = φ · 180 / π °. Например, 90° = π/2, 60° = π/3, 45° = π/4, 30° = π/6.', 'A <strong>radian</strong> is the central angle whose arc equals the radius. Conversion: 180° = π rad so α° = α · π / 180 rad and φ rad = φ · 180 / π °. For example 90° = π/2, 60° = π/3, 45° = π/4, 30° = π/6.'),
-    ('s = r·φ,  180° = π', '', 's = r·φ,  180° = π'), m2),
-  S('uc', 'Единичная окружность', 'The unit circle', ('Окружность радиуса 1 с центром в начале координат — <strong>единичная</strong>. Для угла α (откладывают от оси x против часовой стрелки) точка окружности имеет координаты <strong>(cos α; sin α)</strong>. Так определяют синус и косинус для любого угла, в том числе тупого и отрицательного. Всегда sin²α + cos²α = 1.', 'The circle of radius 1 centred at the origin is the <strong>unit circle</strong>. For an angle α (measured from the x-axis counter-clockwise) the point of the circle has coordinates <strong>(cos α; sin α)</strong>. This defines sine and cosine for any angle, including obtuse and negative ones. Always sin²α + cos²α = 1.'),
-    ('(cos α; sin α)', '', '(cos α; sin α)'), m1),
-  S('ex', 'Точные значения', 'Exact values', ('Значения для 0°, 30°, 45°, 60°, 90° полезно знать: sin = 0, ½, √2/2, √3/2, 1, а cos идут в обратном порядке. Для углов в других четвертях используют симметрию: sin(180° − α) = sin α, cos(180° − α) = −cos α.', 'It is worth knowing the values for 0°, 30°, 45°, 60°, 90°: sin = 0, ½, √2/2, √3/2, 1 and cos goes in reverse order. For angles in other quadrants we use symmetry: sin(180° − α) = sin α, cos(180° − α) = −cos α.'),
-    ('sin(π − α) = sin α', '', 'sin(π − α) = sin α'), m3)],
- [TK(('В радианы', 'To radians'), ('Переведите 120° в радианы.', 'Convert 120° to radians.'), '120 · π / 180', '2π/3.', '2π/3.'),
-  TK(('В градусы', 'To degrees'), ('Переведите 3π/4 в градусы.', 'Convert 3π/4 to degrees.'), '3 · 180 / 4', '135°.', '135°.'),
-  TK(('Длина дуги', 'Arc length'), ('Радиус 6, угол 1,5 рад. Длина дуги?', 'Radius 6, angle 1.5 rad. The arc length?'), 's = rφ', '6 · 1,5 = 9.', '9.'),
-  TK(('Координаты', 'Coordinates'), ('Найдите координаты точки на единичной окружности при угле 90°.', 'Find the coordinates of the point on the unit circle at 90°.'), '', '(cos 90°; sin 90°) = (0; 1).', '(0; 1).'),
-  TK(('Симметрия', 'Symmetry'), ('Найдите sin 150°.', 'Find sin 150°.'), '150° = 180° − 30°', 'sin 150° = sin 30° = 1/2.', '1/2.')],
- [Q('π радиан это', 'π radians is', '180°', '90°', '360°', ('Полуоборот.', 'A half turn.')),
-  Q('90° в радианах', '90° in radians', 'π/2', 'π', 'π/4', ('180° : 2.', '180° : 2.')),
-  Q('Единичная окружность имеет радиус', 'The unit circle has radius', '1', '2', 'π', ('По названию.', 'By name.')),
-  Q('Точка при угле 0°', 'The point at angle 0°', '(1; 0)', '(0; 1)', '(0; 0)', ('cos 0 = 1, sin 0 = 0.', 'cos 0 = 1, sin 0 = 0.')),
-  Q('sin 90° =', 'sin 90° =', '1', '0', '−1', ('Верхняя точка окружности.', 'The top point of the circle.')),
-  Q('cos 180° =', 'cos 180° =', '−1', '1', '0', ('Левая точка окружности.', 'The left point of the circle.')),
-  Q('sin²α + cos²α =', 'sin²α + cos²α =', '1', '0', '2', ('Радиус окружности равен 1.', 'The radius of the circle is 1.')),
-  Q('Длина дуги при φ = 2π, r = 1', 'Arc length at φ = 2π, r = 1', '2π', 'π', '1', ('Вся окружность.', 'The whole circle.'))],
- src=[('Wikipedia: Radian', 'https://en.wikipedia.org/wiki/Radian'), ('Wikipedia: Unit circle', 'https://en.wikipedia.org/wiki/Unit_circle')],
- note=('Арба и размеры колеса в загадке условные.', 'The cart and wheel size in the puzzle are illustrative.'))
+chapter('49', '49-derivative-applications.html', 'VII', ('Применения производной', 'Applications of the derivative'),
+ ('Где функция растёт, где у неё максимум и минимум, как решать задачи «как сделать лучше всего».', 'Where a function grows, where it has a maximum and minimum, and how to solve “how to do it best” problems.'),
+ ('Фермеру нужно огородить забором длиной 100 м прямоугольный загон для овец, прижав его к реке: у реки забор не нужен. Какие размеры выбрать, чтобы загон был как можно больше?', 'A farmer wants a rectangular sheep pen fenced with 100 m of fence, with one side along a river where no fence is needed. What dimensions give the largest pen?'),
+ ('Разгадка: 25 м в глубину и 50 м вдоль реки', 'The answer: 25 m deep and 50 m along the river'),
+ ('Пусть две стороны забора, перпендикулярные реке, равны x, тогда третья сторона 100 − 2x, площадь S = x(100 − 2x) = 100x − 2x². Производная S′ = 100 − 4x равна нулю при x = 25. Тогда вдоль реки 50 м, а S = 1250 м². S′ положительна до 25 и отрицательна после, значит, это максимум. (Сюжет и числа придуманы для учебной задачи.)', 'Let the two fence sides perpendicular to the river be x; the third is 100 − 2x and the area S = x(100 − 2x) = 100x − 2x². The derivative S′ = 100 − 4x is zero at x = 25. Then the side along the river is 50 m and S = 1250 m². S′ is positive before 25 and negative after, so this is a maximum. (The story and numbers are invented for the exercise.)'),
+ [S('mono', 'Монотонность', 'Monotonicity', ('Если f′(x) &gt; 0 на промежутке, функция там возрастает; если f′(x) &lt; 0 — убывает. Чтобы найти промежутки, решают f′ = 0 и смотрят знаки между корнями. Для f = x³ − 3x: f′ = 3(x − 1)(x + 1), промежутки возрастания (−∞; −1) и (1; +∞).', 'If f′(x) &gt; 0 on an interval the function increases there; if f′(x) &lt; 0 it decreases. To find the intervals solve f′ = 0 and check signs between the roots. For f = x³ − 3x: f′ = 3(x − 1)(x + 1), increasing on (−∞; −1) and (1; +∞).'),
+    ('f′ > 0 ⇒ возрастает', '', 'f′ > 0 ⇒ increases'), m1),
+  S('ext', 'Экстремумы', 'Extrema', ('Точки, где f′ = 0 или не существует, — «подозрительные» (критические). Если f′ меняет знак с + на −, это локальный максимум; с − на + — минимум. Если знак не меняется (как у x³ в нуле), экстремума нет.', 'Points where f′ = 0 or does not exist are “suspects” (critical points). If f′ changes sign from + to − it is a local maximum; from − to + a minimum. If the sign does not change (like x³ at zero) there is no extremum.'),
+    ('f′ = 0 — критическая точка', '', 'f′ = 0 — critical point'), m2),
+  S('opt', 'Наибольшее и наименьшее значения', 'Greatest and least values', ('На отрезке [a; b] наибольшее и наименьшее значения непрерывной функции достигаются либо в критических точках, либо на концах. Задача на оптимизацию: записать величину как функцию одной переменной, найти f′ = 0, проверить концы и смысл ответа.', 'On a segment [a; b] the greatest and least values of a continuous function are reached either at critical points or at the endpoints. An optimisation problem: write the quantity as a function of one variable, find f′ = 0, check the endpoints and the sense of the answer.'),
+    ('max/min — в критических точках или на концах', '', 'max/min — at critical points or endpoints'), m3)],
+ [TK(('Монотонность', 'Monotonicity'), ('Найдите промежутки возрастания f = x² − 4x.', 'Find the intervals of increase of f = x² − 4x.'), '', 'f′ = 2x − 4 > 0 при x > 2.', '(2; +∞).'),
+  TK(('Минимум', 'Minimum'), ('Найдите точку минимума x² − 4x.', 'Find the minimum point of x² − 4x.'), '', 'f′ = 0 при x = 2, знак − → +. Минимум в x = 2, f(2) = −4.', ('x = 2, f = −4.', 'x = 2, f = −4.')),
+  TK(('На отрезке', 'On a segment'), ('Наибольшее значение x³ − 3x на [0; 2].', 'The greatest value of x³ − 3x on [0; 2].'), 'f′ = 0 при x = 1', 'f(0) = 0, f(1) = −2, f(2) = 2. Наибольшее — 2.', '2.'),
+  TK(('Оптимизация', 'Optimisation'), ('Сумма двух чисел 10. Какое наибольшее произведение?', 'The sum of two numbers is 10. What is the greatest product?'), 'P = x(10 − x)', 'P′ = 10 − 2x = 0, x = 5, P = 25.', '25.'),
+  TK(('Нет экстремума', 'No extremum'), ('Есть ли экстремум у x³ в нуле?', 'Does x³ have an extremum at zero?'), '', 'f′ = 3x² ≥ 0 — знак не меняется, экстремума нет.', ('Нет.', 'No.'))],
+ [Q('Если f′ > 0, функция', 'If f′ > 0 the function', ('возрастает', 'increases'), ('убывает', 'decreases'), ('постоянна', 'is constant'), ('Положительная скорость роста.', 'A positive rate of growth.')),
+  Q('Точка максимума — где f′ меняет знак', 'A maximum point is where f′ changes sign', ('с + на −', 'from + to −'), ('с − на +', 'from − to +'), ('не меняет', 'does not change'), ('Рост сменяется спадом.', 'Growth turns into decline.')),
+  Q('Критические точки — это где', 'Critical points are where', ('f′ = 0 или не существует', 'f′ = 0 or does not exist'), ('f = 0', 'f = 0'), ('f′ > 0', 'f′ > 0'), ('Определение.', 'The definition.')),
+  Q('Наибольшее значение на отрезке может быть', 'The greatest value on a segment may be', ('на конце отрезка', 'at an endpoint'), ('только внутри', 'only inside'), ('нигде', 'nowhere'), ('Проверяют концы.', 'The endpoints are checked.')),
+  Q('x² − 4x имеет минимум в', 'x² − 4x has a minimum at', 'x = 2', 'x = 4', 'x = 0', ('2x − 4 = 0.', '2x − 4 = 0.')),
+  Q('У x³ в нуле', 'For x³ at zero', ('экстремума нет', 'there is no extremum'), ('максимум', 'a maximum'), ('минимум', 'a minimum'), ('Знак f′ не меняется.', 'The sign of f′ does not change.')),
+  Q('Для x(10 − x) наибольшее значение при', 'For x(10 − x) the greatest value is at', 'x = 5', 'x = 10', 'x = 0', ('10 − 2x = 0.', '10 − 2x = 0.')),
+  Q('Первый шаг оптимизационной задачи', 'The first step of an optimisation problem', ('записать величину функцией одной переменной', 'write the quantity as a function of one variable'), ('найти f(0)', 'find f(0)'), ('нарисовать окружность', 'draw a circle'), ('Нужна функция.', 'A function is needed.'))],
+ src=[('Wikipedia: Maxima and minima', 'https://en.wikipedia.org/wiki/Maximum_and_minimum'), ('Wikipedia: Mathematical optimization', 'https://en.wikipedia.org/wiki/Mathematical_optimization'), ('OpenStax: Calculus Volume 1', 'https://openstax.org/details/books/calculus-volume-1')],
+ note=('Сюжеты про загон и забор придуманы для задач.', 'The pen and fence stories are invented for the exercises.'))

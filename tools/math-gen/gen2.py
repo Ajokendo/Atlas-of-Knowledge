@@ -15,12 +15,10 @@ BLK = {
  'II':  (('ОСНОВЫ · 1–6 КЛАССЫ', 'BASICS · GRADES 1–6'), ('prealgebra-2e', 'Prealgebra 2e')),
  'III': (('ОСНОВЫ · 5–6 КЛАССЫ', 'BASICS · GRADES 5–6'), ('prealgebra-2e', 'Prealgebra 2e')),
  'IV':  (('ОСНОВЫ · 6–7 КЛАССЫ', 'BASICS · GRADES 6–7'), ('elementary-algebra-2e', 'Elementary Algebra 2e')),
- 'V':   (('ОСНОВЫ / УГЛУБЛЁННО · 7–9 КЛАССЫ', 'BASICS / ADVANCED · GRADES 7–9'), None),
- 'VI':  (('ОСНОВЫ / УГЛУБЛЁННО · 8–10 КЛАССЫ', 'BASICS / ADVANCED · GRADES 8–10'), ('intermediate-algebra-2e', 'Intermediate Algebra 2e')),
- 'VII': (('УГЛУБЛЁННО · 9–11 КЛАССЫ', 'ADVANCED · GRADES 9–11'), ('algebra-and-trigonometry-2e', 'Algebra and Trigonometry 2e')),
- 'VIII':(('УГЛУБЛЁННО · 10–12 КЛАССЫ', 'ADVANCED · GRADES 10–12'), ('calculus-volume-1', 'Calculus Volume 1')),
- 'IX':  (('УГЛУБЛЁННО · 10–12 КЛАССЫ', 'ADVANCED · GRADES 10–12'), None),
- 'X':   (('ОСНОВЫ / УГЛУБЛЁННО · 7–12 КЛАССЫ', 'BASICS / ADVANCED · GRADES 7–12'), ('introductory-statistics-2e', 'Introductory Statistics 2e')),
+ 'V':   (('ОСНОВЫ / УГЛУБЛЁННО · 8–10 КЛАССЫ', 'BASICS / ADVANCED · GRADES 8–10'), ('intermediate-algebra-2e', 'Intermediate Algebra 2e')),
+ 'VI':  (('УГЛУБЛЁННО · 9–11 КЛАССЫ', 'ADVANCED · GRADES 9–11'), ('algebra-and-trigonometry-2e', 'Algebra and Trigonometry 2e')),
+ 'VII': (('УГЛУБЛЁННО · 10–12 КЛАССЫ', 'ADVANCED · GRADES 10–12'), ('calculus-volume-1', 'Calculus Volume 1')),
+ 'VIII':(('ОСНОВЫ / УГЛУБЛЁННО · 7–12 КЛАССЫ', 'BASICS / ADVANCED · GRADES 7–12'), ('introductory-statistics-2e', 'Introductory Statistics 2e')),
 }
 
 def M(title, ctrls, st, cap_ru, cap_en, label, js, vb='0 0 600 250'):

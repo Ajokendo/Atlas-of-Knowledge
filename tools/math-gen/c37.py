@@ -1,55 +1,52 @@
 # -*- coding: utf-8 -*-
 from gen2 import *
 
-m1 = M(('Синус, косинус, тангенс', 'Sine, cosine, tangent'),
- [('r', 'al', 'Угол α, °', 'Angle α, °', 5, 85, 1, 37), ('r', 'c', 'Гипотенуза', 'Hypotenuse', 5, 20, 1, 10)],
- [('sin α = противолежащий : гипотенуза', 'sin α = opposite : hypotenuse'), ('cos α = прилежащий : гипотенуза', 'cos α = adjacent : hypotenuse'), ('tan α = противолежащий : прилежащий', 'tan α = opposite : adjacent')],
- 'Отношения сторон прямоугольного треугольника зависят только от угла, а не от размеров. Поэтому для угла придумали таблицы и кнопки калькулятора.', 'The ratios of sides of a right triangle depend only on the angle, not on the size. That is why angles got tables and calculator keys.', ('Прямоугольный треугольник с углом α', 'A right triangle with angle α'),
- r'''const a=deg(v.al),c=v.c,ad=c*Math.cos(a),op=c*Math.sin(a);const F=fitPts([[0,0],[ad,0],[ad,op]],130,15,340,180);
- let g=poly(F,"#f4dfd8",COL.ink,3)+poly([[F[1][0]-13,F[1][1]],[F[1][0]-13,F[1][1]-13],[F[1][0],F[1][1]-13]],"none",COL.ink,1.5)+arcA(F[0][0],F[0][1],34,0,a,COL.a,5)+TX(F[0][0]+50,F[0][1]-10,v.al+"°",COL.a,14,"start",700);
- g+=TX((F[0][0]+F[1][0])/2,F[0][1]+17,U("прилежащий ","adjacent ")+fnum(ad,2),COL.b,13,"middle",600)+TX(F[1][0]+8,(F[1][1]+F[2][1])/2,U("противолежащий ","opposite ")+fnum(op,2),COL.c,13,"start",600)+TX((F[0][0]+F[2][0])/2-10,(F[0][1]+F[2][1])/2-8,fnum(c,0),COL.ink,13,"end",600);
- return {svg:g,st:[fnum(Math.sin(a),4),fnum(Math.cos(a),4),fnum(Math.tan(a),4)],fb:U("Измените гипотенузу — отношения не изменятся: они зависят только от угла.","Change the hypotenuse — the ratios do not change: they depend only on the angle.")}''', '0 0 600 215')
+m1 = M(('Арифметическая прогрессия', 'Arithmetic progression'),
+ [('r', 'a1', 'Первый член a₁', 'First term a₁', -10, 20, 1, 3), ('r', 'd', 'Разность d', 'Difference d', -5, 8, 1, 4), ('r', 'n', 'Номер члена n', 'Term number n', 1, 15, 1, 10)],
+ [('n-й член aₙ = a₁ + (n − 1)d', 'nth term aₙ = a₁ + (n − 1)d'), ('Первые 6 членов', 'The first 6 terms'), ('Тип', 'Type')],
+ 'В арифметической прогрессии каждый следующий член больше предыдущего на одно и то же число d.', 'In an arithmetic progression each term is greater than the previous one by the same number d.', ('Члены прогрессии', 'The terms of the progression'),
+ r'''const an=v.a1+(v.n-1)*v.d;const G=Gr({x0:0,x1:16,y0:-20,y1:80,L:80,T:10,W:460,H:210});let g=G.grid(2,20);for(let k=1;k<=15;k++)g+=G.pt(k,v.a1+(k-1)*v.d,k===v.n?COL.a:COL.b,k===v.n?8:4);g+=G.seg(1,v.a1,15,v.a1+14*v.d,COL.mut,1);
+ const first=[0,1,2,3,4,5].map(i=>v.a1+i*v.d).join(", ");return {svg:g,st:[v.a1+" + "+(v.n-1)+"·"+v.d+" = "+an,first+", …",v.d>0?U("возрастающая","increasing"):v.d<0?U("убывающая","decreasing"):U("постоянная","constant")],fb:U("Точки лежат на одной прямой: линейная зависимость от номера.","The points lie on one line: a linear dependence on the number.")}''', '0 0 600 250')
 
-m2 = M(('Решение прямоугольного треугольника', 'Solving a right triangle'),
- [('r', 'c', 'Гипотенуза', 'Hypotenuse', 5, 30, 1, 20), ('r', 'al', 'Угол α, °', 'Angle α, °', 10, 80, 1, 30)],
- [('Катет напротив α = c·sin α', 'Leg opposite α = c·sin α'), ('Катет рядом с α = c·cos α', 'Leg adjacent to α = c·cos α'), ('Второй угол', 'The other angle')],
- 'Зная гипотенузу и острый угол, находим оба катета и второй угол — «решаем» треугольник.', 'Knowing the hypotenuse and an acute angle we find both legs and the other angle — we “solve” the triangle.', ('Решённый треугольник', 'A solved triangle'),
- r'''const a=deg(v.al),ad=v.c*Math.cos(a),op=v.c*Math.sin(a);const F=fitPts([[0,0],[ad,0],[ad,op]],130,15,340,180);
- let g=poly(F,"#f4dfd8",COL.ink,3)+arcA(F[0][0],F[0][1],34,0,a,COL.a,5)+arcA(F[2][0],F[2][1],34,deg(270)-0,deg(270)+deg(90-v.al)*0+0,COL.b,0)+TX(F[0][0]+50,F[0][1]-10,v.al+"°",COL.a,14,"start",700)+TX(F[2][0]-10,F[2][1]+36,(90-v.al)+"°",COL.b,14,"end",700);
- g+=TX((F[0][0]+F[1][0])/2,F[0][1]+17,fnum(ad,2),COL.b,14,"middle",700)+TX(F[1][0]+8,(F[1][1]+F[2][1])/2,fnum(op,2),COL.c,14,"start",700);
- return {svg:g,st:[fnum(op,2),fnum(ad,2),(90-v.al)+"°"],fb:U("Проверка по Пифагору: "+fnum(op*op+ad*ad,1)+" = "+v.c+"² = "+v.c*v.c+".","Pythagoras check: "+fnum(op*op+ad*ad,1)+" = "+v.c+"² = "+v.c*v.c+".")}''', '0 0 600 215')
+m2 = M(('Сумма n членов', 'The sum of n terms'),
+ [('r', 'a1', 'Первый член', 'First term', 1, 10, 1, 1), ('r', 'd', 'Разность', 'Difference', 1, 6, 1, 1), ('r', 'n', 'Число членов', 'Number of terms', 2, 20, 1, 10)],
+ [('Формула', 'Formula'), ('Сумма', 'The sum'), ('Проверка сложением', 'Check by adding')],
+ 'Складываем ряд сам с собой в обратном порядке: все пары дают одинаковую сумму a₁ + aₙ, пар n, а сумма вдвое меньше.', 'We add the series to itself reversed: all pairs give the same sum a₁ + aₙ, there are n pairs and the sum is half.', ('Прямая и обратная записи', 'Forward and reversed lists'),
+ r'''const a=[];for(let i=0;i<v.n;i++)a.push(v.a1+i*v.d);const an=a[v.n-1],S=(v.a1+an)*v.n/2;const w=Math.min(36,520/v.n);let g="";
+ a.forEach((x,i)=>{g+=R(40+i*w,40,w-3,34,COL.bg,COL.line,1.5,3)+TX(40+i*w+w/2-1,62,x,COL.ink,Math.min(13,w/2.4),"middle",600)+R(40+i*w,90,w-3,34,"#fdf0c8",COL.line,1.5,3)+TX(40+i*w+w/2-1,112,a[v.n-1-i],COL.ink,Math.min(13,w/2.4),"middle",600)+TX(40+i*w+w/2-1,150,v.a1+an,COL.a,Math.min(12,w/2.6),"middle",700)});
+ g+=TX(300,190,"2S = "+v.n+" · "+(v.a1+an)+" = "+v.n*(v.a1+an),COL.ink,18,"middle",700);
+ return {svg:g,st:["S = (a₁ + aₙ)·n / 2",String(S),a.reduce((x,y)=>x+y,0)+""],fb:U("Одна и та же сумма a₁ + aₙ = "+(v.a1+an)+" в каждой из "+v.n+" пар.","The same sum a₁ + aₙ = "+(v.a1+an)+" in each of the "+v.n+" pairs.")}''', '0 0 600 205')
 
-m3 = M(('Высота по углу подъёма', 'Height from the angle of elevation'),
- [('r', 'd', 'Расстояние до основания, м', 'Distance to the base, m', 10, 200, 5, 80), ('r', 'al', 'Угол подъёма, °', 'Angle of elevation, °', 5, 75, 1, 30), ('r', 'e', 'Высота глаза, м', 'Eye height, m', 1, 2, 0.1, 1.6)],
- [('Высота над глазом d·tan α', 'Height above the eye d·tan α'), ('Полная высота', 'Total height'), ('Прямая до вершины', 'Straight line to the top')],
- 'Смотрим на вершину под углом α с расстояния d. Тогда высота над уровнем глаз равна d · tan α.', 'We look at the top at angle α from distance d. Then the height above eye level is d · tan α.', ('Измерение высоты угломером', 'Measuring height with a protractor'),
- r'''const a=deg(v.al),hh=v.d*Math.tan(a),tot=hh+v.e,sc=Math.min(500/v.d,170/tot*0.9),ox=50,oy=185,X=t=>ox+t*sc,Y=t=>oy-t*sc;
- let g=L(30,oy,570,oy,COL.ink,3)+R(X(v.d)-8,Y(tot),16,tot*sc,COL.c,COL.ink,1.5,2)+L(X(0),Y(v.e),X(v.d),Y(v.e),COL.mut,1.5)+L(X(0),Y(v.e),X(v.d),Y(tot),COL.a,3)+L(X(0),oy,X(0),Y(v.e),COL.b,5)+C(X(0),Y(v.e)-4,5,COL.b)+arcA(X(0),Y(v.e),44,0,a,COL.a,5)+TX(X(0)+56,Y(v.e)-6,v.al+"°",COL.a,14,"start",700)+TX(X(v.d/2),oy+17,v.d+" м",COL.mut,13);
- return {svg:g,st:[fnum(hh,1)+" м",fnum(tot,1)+" м",fnum(v.d/Math.cos(a),1)+" м"],fb:U("Чем дальше от основания, тем меньше нужен угол для той же высоты.","The farther from the base, the smaller the angle needed for the same height.")}''', '0 0 600 215')
+m3 = M(('Кресла в амфитеатре', 'Seats in an amphitheatre'),
+ [('r', 'r1', 'Мест в первом ряду', 'Seats in the first row', 5, 30, 1, 12), ('r', 'd', 'Прибавка в каждом ряду', 'Extra seats per row', 1, 4, 1, 2), ('r', 'n', 'Число рядов', 'Number of rows', 3, 25, 1, 15)],
+ [('Мест в последнем ряду', 'Seats in the last row'), ('Всего мест', 'Total seats'), ('Средняя вместимость ряда', 'Average per row')],
+ 'Каждый следующий ряд длиннее предыдущего на d мест — арифметическая прогрессия. Всего мест — сумма всех рядов.', 'Each next row is d seats longer than the previous one — an arithmetic progression. The total is the sum of all rows.', ('Ряды амфитеатра (условный пример)', 'Rows of an amphitheatre (illustrative example)'),
+ r'''const last=v.r1+(v.n-1)*v.d,tot=(v.r1+last)*v.n/2;let g="";const mx=last;for(let i=0;i<v.n;i++){const w=(v.r1+i*v.d)/mx*480,hh=Math.min(10,190/v.n);g+=R(300-w/2,12+i*(hh+1.5),w,hh,i%2?COL.b:COL.a,"none",0,2)}
+ return {svg:g,st:[last,tot,fnum(tot/v.n,1)],fb:U("Сумма = (первый + последний) · число рядов : 2 = ("+v.r1+" + "+last+") · "+v.n+" : 2.","Sum = (first + last) · number of rows : 2 = ("+v.r1+" + "+last+") · "+v.n+" : 2.")}''', '0 0 600 250')
 
-chapter('37', '37-right-triangle-trig.html', 'V', ('Тригонометрия в прямоугольном треугольнике', 'Trigonometry in a right triangle'),
- ('Что такое синус, косинус и тангенс острого угла и как они помогают решать треугольники и измерять высоты.', 'What the sine, cosine and tangent of an acute angle are and how they help to solve triangles and measure heights.'),
- ('Геодезист стоит в 100 м от подножия башни и видит её вершину под углом 30° к горизонту.\n\nКак найти высоту башни, не поднимаясь на неё? (tan 30° ≈ 0,577)', 'A surveyor stands 100 m from the foot of a tower and sees its top at 30° above the horizon.\n\nHow can the height of the tower be found without climbing it? (tan 30° ≈ 0.577)'),
- ('Разгадка: около 58 м', 'The answer: about 58 m'),
- ('Расстояние до башни — прилежащий катет, высота — противолежащий. Тангенс угла — их отношение: tan 30° = h : 100. Значит, h = 100 · 0,577 ≈ 57,7 м (плюс высота глаза геодезиста, если нужна полная высота). Так измеряют горы и здания — по одному расстоянию и одному углу.', 'The distance to the tower is the adjacent leg, the height is the opposite one. The tangent of the angle is their ratio: tan 30° = h : 100. So h = 100 · 0.577 ≈ 57.7 m (plus the surveyor’s eye height if the total height is needed). This is how mountains and buildings are measured — from one distance and one angle.'),
- [S('def', 'Синус, косинус, тангенс', 'Sine, cosine, tangent', ('Для острого угла α прямоугольного треугольника: <strong>sin α</strong> = противолежащий катет : гипотенуза; <strong>cos α</strong> = прилежащий катет : гипотенуза; <strong>tan α</strong> = противолежащий : прилежащий. Эти отношения не зависят от размеров треугольника, только от угла. Основное тождество: sin²α + cos²α = 1 (это теорема Пифагора).', 'For an acute angle α of a right triangle: <strong>sin α</strong> = opposite leg : hypotenuse; <strong>cos α</strong> = adjacent leg : hypotenuse; <strong>tan α</strong> = opposite : adjacent. These ratios do not depend on the size of the triangle, only on the angle. The basic identity: sin²α + cos²α = 1 (this is the Pythagorean theorem).'),
-    ('sin²α + cos²α = 1', 'tan α = sin α / cos α', 'tan α = sin α / cos α'), m1),
-  S('solve', 'Решение прямоугольных треугольников', 'Solving right triangles', ('Решить треугольник — найти все его стороны и углы. По гипотенузе c и углу α: противолежащий катет a = c · sin α, прилежащий b = c · cos α, второй угол 90° − α. Запомните значения для 30°, 45°, 60°: sin = ½, √2/2, √3/2.', 'To solve a triangle is to find all its sides and angles. From hypotenuse c and angle α: the opposite leg a = c · sin α, the adjacent leg b = c · cos α, the other angle 90° − α. Remember the values for 30°, 45°, 60°: sin = ½, √2/2, √3/2.'),
-    ('a = c·sin α,  b = c·cos α', '', 'a = c·sin α,  b = c·cos α'), m2),
-  S('elev', 'Угол подъёма', 'The angle of elevation', ('<strong>Угол подъёма</strong> — угол между горизонтом и направлением на предмет. Если расстояние до основания d, то высота над уровнем глаз h = d · tan α. Угол находят угломером, или телефоном с датчиками, а тангенс — по таблице или калькулятору.', 'The <strong>angle of elevation</strong> is the angle between the horizon and the direction to an object. If the distance to the base is d, the height above eye level is h = d · tan α. The angle is found with a protractor or a phone’s sensors, the tangent from a table or calculator.'),
-    ('h = d · tan α', '', 'h = d · tan α'), m3)],
- [TK(('Синус', 'Sine'), ('Катет 3, гипотенуза 5. Найдите sin и cos угла, противолежащего катету 3.', 'Leg 3, hypotenuse 5. Find sin and cos of the angle opposite the leg 3.'), '', 'sin = 3/5 = 0,6; cos = 4/5 = 0,8 (второй катет 4).', ('0,6 и 0,8.', '0.6 and 0.8.')),
-  TK(('Катет', 'A leg'), ('Гипотенуза 20, угол 30°. Катет против угла?', 'Hypotenuse 20, angle 30°. The leg opposite the angle?'), 'sin 30° = 0,5', '20 · 0,5 = 10.', '10.'),
-  TK(('Тангенс', 'Tangent'), ('Катеты 5 и 5. Найдите угол.', 'Legs 5 and 5. Find the angle.'), 'tan α = 1', 'α = 45°.', '45°.'),
-  TK(('Высота', 'Height'), ('Расстояние до дерева 40 м, угол подъёма 45°. Высота над уровнем глаз?', 'Distance to a tree 40 m, angle of elevation 45°. Height above eye level?'), 'tan 45° = 1', '40 · 1 = 40.', '40 м.'),
-  TK(('Тождество', 'Identity'), ('sin α = 0,6. Найдите cos α (α острый).', 'sin α = 0.6. Find cos α (α acute).'), 'cos² = 1 − 0,36', 'cos² = 0,64, cos = 0,8.', '0,8.')],
- [Q('sin α =', 'sin α =', ('противолежащий : гипотенуза', 'opposite : hypotenuse'), ('прилежащий : гипотенуза', 'adjacent : hypotenuse'), ('противолежащий : прилежащий', 'opposite : adjacent'), ('Определение.', 'The definition.')),
-  Q('tan α =', 'tan α =', ('sin α : cos α', 'sin α : cos α'), ('cos α : sin α', 'cos α : sin α'), ('sin α · cos α', 'sin α · cos α'), ('Отношение катетов.', 'The ratio of legs.')),
-  Q('sin 30° =', 'sin 30° =', '1/2', '√3/2', '1', ('Значение для 30°.', 'The value for 30°.')),
-  Q('sin²α + cos²α =', 'sin²α + cos²α =', '1', '0', '2', ('Тождество.', 'The identity.')),
-  Q('Угол 45° — катеты', 'At 45° the legs are', ('равны', 'equal'), ('1 и 2', '1 and 2'), ('3 и 4', '3 and 4'), ('tan 45° = 1.', 'tan 45° = 1.')),
-  Q('Чему равен cos 60°?', 'What is cos 60°?', '1/2', '√3/2', '0', ('cos 60° = sin 30°.', 'cos 60° = sin 30°.')),
-  Q('Острые углы прямоугольного: 35° и', 'Acute angles of a right triangle: 35° and', '55°', '45°', '65°', ('90° − 35°.', '90° − 35°.')),
-  Q('Угол подъёма измеряют от', 'The angle of elevation is measured from', ('горизонта', 'the horizon'), ('вертикали', 'the vertical'), ('земли вниз', 'the ground downwards'), ('Между горизонтом и направлением взгляда.', 'Between the horizon and the line of sight.'))],
- src=[('Wikipedia: Trigonometric functions', 'https://en.wikipedia.org/wiki/Trigonometric_functions'), ('Wikipedia: Solution of triangles', 'https://en.wikipedia.org/wiki/Solution_of_triangles')],
- note=('Башня и расстояния в загадке условные.', 'The tower and distances in the puzzle are illustrative.'))
+chapter('37', '37-arithmetic-progression.html', 'V', ('Последовательности и арифметическая прогрессия', 'Sequences and arithmetic progression'),
+ ('Что такое числовая последовательность, как найти любой член арифметической прогрессии и как быстро сложить сто чисел подряд.', 'What a number sequence is, how to find any term of an arithmetic progression and how to add a hundred consecutive numbers quickly.'),
+ ('Говорят, школьнику Карлу Гауссу учитель велел сложить все числа от 1 до 100, надеясь, что тот надолго занят. Мальчик ответил почти сразу.\n\nКак он посчитал?', 'The story goes that a teacher told the schoolboy Carl Gauss to add all numbers from 1 to 100, hoping to keep him busy for long. The boy answered almost at once.\n\nHow did he count?'),
+ ('Разгадка: 5 050', 'The answer: 5,050'),
+ ('Он заметил, что 1 + 100 = 101, 2 + 99 = 101, 3 + 98 = 101 и так далее: таких пар 50. Значит, сумма равна 50 · 101 = 5 050. Это формула суммы арифметической прогрессии: S = (a₁ + aₙ) · n / 2 = (1 + 100) · 100 / 2 = 5 050.', 'He noticed that 1 + 100 = 101, 2 + 99 = 101, 3 + 98 = 101 and so on: there are 50 such pairs. So the sum is 50 · 101 = 5,050. This is the formula for the sum of an arithmetic progression: S = (a₁ + aₙ) · n / 2 = (1 + 100) · 100 / 2 = 5,050.'),
+ [S('def', 'Последовательность и прогрессия', 'Sequences and progressions', ('<strong>Числовая последовательность</strong> — числа, пронумерованные натуральными числами: a₁, a₂, a₃, … <strong>Арифметическая прогрессия</strong> — последовательность, в которой каждый член получается из предыдущего прибавлением одного и того же числа <em>d</em> (разности): aₙ = a₁ + (n − 1)d. Точки (n; aₙ) лежат на одной прямой.', 'A <strong>number sequence</strong> is numbers labelled by naturals: a₁, a₂, a₃, … An <strong>arithmetic progression</strong> is a sequence in which each term is got from the previous one by adding the same number <em>d</em> (the difference): aₙ = a₁ + (n − 1)d. The points (n; aₙ) lie on one line.'),
+    ('aₙ = a₁ + (n − 1)d', '', 'aₙ = a₁ + (n − 1)d'), m1),
+  S('sum', 'Сумма членов', 'The sum of terms', ('Сумма первых n членов <strong>S = (a₁ + aₙ)·n / 2</strong> или <strong>S = (2a₁ + (n − 1)d)·n / 2</strong>. Идея Гаусса: пары «первый + последний», «второй + предпоследний» дают одну и ту же сумму. Среднее арифметическое двух соседних членов равно члену между ними.', 'The sum of the first n terms <strong>S = (a₁ + aₙ)·n / 2</strong> or <strong>S = (2a₁ + (n − 1)d)·n / 2</strong>. Gauss’s idea: the pairs “first + last”, “second + second last” give the same sum. The arithmetic mean of two neighbouring terms equals the term between them.'),
+    ('S = (a₁ + aₙ)·n/2', '', 'S = (a₁ + aₙ)·n/2'), m2),
+  S('use', 'Применение', 'Applications', ('Арифметические прогрессии описывают равномерный рост: ряды в амфитеатре, ступени лестницы, равные ежемесячные взносы. Решая задачи, определяют, что известно: a₁, d, n, aₙ или S, и выбирают формулу.', 'Arithmetic progressions describe steady growth: rows in an amphitheatre, stair steps, equal monthly payments. In problems we determine what is known: a₁, d, n, aₙ or S, and choose a formula.'),
+    ('1 + 2 + … + n = n(n + 1)/2', '', '1 + 2 + … + n = n(n + 1)/2'), m3)],
+ [TK(('Член', 'A term'), ('a₁ = 5, d = 3. Найдите a₁₀.', 'a₁ = 5, d = 3. Find a₁₀.'), '', 'a₁₀ = 5 + 9 · 3 = 32.', '32.'),
+  TK(('Разность', 'Difference'), ('В прогрессии a₁ = 2, a₅ = 18. Найдите d.', 'In a progression a₁ = 2, a₅ = 18. Find d.'), '18 = 2 + 4d', 'd = 4.', 'd = 4.'),
+  TK(('Сумма', 'Sum'), ('Найдите сумму 1 + 2 + … + 100.', 'Find the sum 1 + 2 + … + 100.'), '', '101 · 50 = 5 050.', '5 050.'),
+  TK(('Сумма n членов', 'Sum of n terms'), ('a₁ = 4, d = 2. Сумма первых 10 членов?', 'a₁ = 4, d = 2. The sum of the first 10 terms?'), 'a₁₀ = 22', '(4 + 22) · 10 / 2 = 130.', '130.'),
+  TK(('Задача', 'A problem'), ('В первом ряду 10 мест, в каждом следующем на 2 больше. Сколько мест в 8 рядах?', 'The first row has 10 seats, each next has 2 more. How many seats in 8 rows?'), 'a₈ = 24', '(10 + 24) · 8 / 2 = 136.', '136.')],
+ [Q('Разность прогрессии 3, 7, 11, …', 'The difference of the progression 3, 7, 11, …', '4', '3', '7', ('7 − 3.', '7 − 3.')),
+  Q('a₁ = 1, d = 2. a₅ =', 'a₁ = 1, d = 2. a₅ =', '9', '10', '5', ('1 + 4 · 2.', '1 + 4 · 2.')),
+  Q('Сумма 1 + 2 + … + 10', 'The sum 1 + 2 + … + 10', '55', '50', '100', ('11 · 5.', '11 · 5.')),
+  Q('Точки (n; aₙ) арифметической прогрессии лежат на', 'The points (n; aₙ) of an arithmetic progression lie on', ('прямой', 'a line'), ('параболе', 'a parabola'), ('окружности', 'a circle'), ('aₙ линейна по n.', 'aₙ is linear in n.')),
+  Q('В арифметической прогрессии со 2, 5, 8 следующий член', 'In the arithmetic progression 2, 5, 8 the next term is', '11', '10', '14', ('8 + 3.', '8 + 3.')),
+  Q('Формула суммы', 'The sum formula', ('(a₁ + aₙ)·n/2', '(a₁ + aₙ)·n/2'), ('a₁·n', 'a₁·n'), ('aₙ·n', 'aₙ·n'), ('Идея Гаусса.', 'Gauss’s idea.')),
+  Q('Прогрессия 10, 7, 4, …', 'The progression 10, 7, 4, …', ('убывающая', 'is decreasing'), ('возрастающая', 'is increasing'), ('постоянная', 'is constant'), ('d = −3.', 'd = −3.')),
+  Q('Среднее двух соседних членов равно', 'The mean of two neighbouring terms equals', ('члену между ними', 'the term between them'), ('разности', 'the difference'), ('первому члену', 'the first term'), ('Свойство прогрессии.', 'A property of progressions.'))],
+ src=[('Wikipedia: Arithmetic progression', 'https://en.wikipedia.org/wiki/Arithmetic_progression'), ('Wikipedia: Carl Friedrich Gauss', 'https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss')],
+ note=('Рассказ о Гауссе — известная легенда; её подробности могут быть неточны. Амфитеатр придуман.', 'The Gauss story is a well-known legend; its details may be inaccurate. The amphitheatre is invented.'))
