@@ -177,7 +177,6 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/anser-indicus.jpg` | Anser indicus | NejibAhmed | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bar_headed_Goose.jpg | photographed in Assam, India |
 | `biology/images/species/falco-cherrug.jpg` | Falco cherrug | Bohuš Číčel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Falco_cherrug_1_(Bohu%C5%A1_%C4%8C%C3%AD%C4%8Del).jpg | photographed in the Czech Republic |
 | `biology/images/species/tadorna-ferruginea.jpg` | Tadorna ferruginea | Jean Jacques Godon | CC BY 4.0 | https://www.inaturalist.org/observations/293581670 | Ak-Suu, Issyk-Kul Region, Kyrgyzstan (iNaturalist) |
-| `biology/images/species/oxyura-leucocephala.jpg` | Oxyura leucocephala | Ferran Pestaña | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Oxyura_leucocephala,_Clot-de-Galvany,_Alicante_7.jpg | photographed in Spain |
 | `biology/images/species/haliaeetus-albicilla.jpg` | Haliaeetus albicilla | Griha Hasanov | CC BY 4.0 | https://www.inaturalist.org/observations/149978149 | Alamedin District, Kyrgyzstan (iNaturalist) |
 | `biology/images/species/podiceps-cristatus.jpg` | Podiceps cristatus | Дмитрий Выдраганов (dunpil) | CC BY 4.0 | https://www.inaturalist.org/observations/121552719 | Бишкек, 09.06.2022; кадр обрезан (02.12.2026) |
 | `biology/images/species/varanus-griseus.jpg` | Varanus griseus | Alexander A. Fomichev | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Varanus_griseus_caspius_Kattakum.jpg | photographed in Uzbekistan |
@@ -303,3 +302,10 @@ The former “rights authority / licence decision pending” wording is supersed
 | `biology/images/species/tetraogallus-himalayensis.jpg` | Himalayan snowcock | opisska | CC BY 4.0 | https://www.inaturalist.org/observations/74408741 |
 | `biology/images/species/juniperus-seravschanica.jpg` | Zeravshan juniper (NC) | kocar | CC BY-NC 4.0 | https://www.inaturalist.org/observations/370406521 |
 | `biology/images/species/lynx-lynx.jpg` | Eurasian lynx (NC) | andrey19780619 | CC BY-NC 4.0 | https://www.inaturalist.org/observations/263053291 |
+
+
+## Ещё кыргызстанские фото iNaturalist (02.12.2026; CC BY-NC — только некоммерческое использование; убрать, если Атлас станет коммерческим)
+
+| Файл | Что | Автор (iNaturalist) | Лицензия | Источник |
+|---|---|---|---|---|
+| `biology/images/species/oxyura-leucocephala.jpg` | White-headed duck | grishahasanov | CC BY 4.0 | https://www.inaturalist.org/observations/159222563 |
