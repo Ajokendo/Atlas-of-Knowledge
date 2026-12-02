@@ -34,3 +34,12 @@
 | 10 | `geometry/images/photos/mt-hood-reflection.jpg` | A mountain and its reflection | Ethan Conley | CC0 | https://commons.wikimedia.org/wiki/File:Mt_Hood_Symmetry_(180395227).jpeg |
 | 11 | `geometry/images/photos/honeycomb.jpg` | A honeycomb | Richard Bartz, Munich Makro Freak & Beemaster Hubert Seibring | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Apis_mellifera_carnica_worker_honeycomb_3.jpg |
 | 26 | `geometry/images/photos/satellite-dish.jpg` | A parabolic dish antenna | Richard Bartz, Munich aka Makro Freak | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg |
+
+
+## Ещё фото (02.12.2026)
+
+| Глава | Файл | Что | Автор | Лицензия | Страница |
+|---|---|---|---|---|---|
+| 17 | `geometry/images/photos/gps-receiver.jpg` | A satellite navigation receiver | Lomrjyo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Garmin_GPSMAP_65s.jpg |
+| 17 | `geometry/images/photos/chessboard-garden.jpg` | A large garden chessboard | Peter Broster | CC0 | https://commons.wikimedia.org/wiki/File:Chessboard_Portmeirion.jpg |
+| 27 | `geometry/images/photos/old-globe.jpg` | An old globe (about 1860) | C. Abel-Klinger (Нюрнберг / Nuremberg) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Globe,_terrestrial_(AM_1991.234-1).jpg |

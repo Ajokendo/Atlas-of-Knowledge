@@ -43,3 +43,4 @@
 | 26 | `astronomy/images/photos/gagarin.jpg` | Yuri Gagarin | Arto Jousi / Finnish Museum of Photography | public domain | https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961)_-_Restoration.jpg |
 | 26 | `astronomy/images/photos/apollo-11.jpg` | Buzz Aldrin on the Moon, Apollo 11 | Neil Armstrong / NASA | public domain | https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg |
 | 26 | `astronomy/images/photos/iss-dragon.jpg` | A Dragon spacecraft at the ISS | NASA | public domain | https://commons.wikimedia.org/wiki/File:SpaceX_CRS-16_Dragon_approaches_the_ISS_(2).jpg |
+| 25 | `astronomy/images/photos/assy-turgen.jpg` | The Assy-Turgen Observatory under the Milky Way | Astrobond | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Assy-Turgen_Observatory_under_the_Milky_Way.jpg |
