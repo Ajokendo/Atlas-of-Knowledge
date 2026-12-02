@@ -331,3 +331,25 @@ Corrections in `periodic-table.html`:
 - Zr: updated 91.224 to 91.222, reflecting the 2024 CIAAW revision (91.222(3)).
 
 Gd and Lu already display values rounded consistently with the 2024 revisions (157.249(2) → 157.25; 174.96669(5) → 174.97). Other decimal values remain rounded teaching-display values and do not reproduce all uncertainty digits or footnote qualifiers. The page note distinguishes natural-variation intervals from square-bracketed isotope mass numbers. This targeted reconciliation does not claim an isotope-by-isotope audit of every radioactive element's longest-lived nuclide.
+
+
+## Фото глав химии (02.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px.
+
+| Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|
+| `chemistry/images/photos/litmus.jpg` | Litmus paper | Chemicalinterest | Public domain | https://commons.wikimedia.org/wiki/File:Litmus_paper.JPG |
+| `chemistry/images/photos/soda-vinegar.jpg` | Baking soda and vinegar | katerha | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Baking_soda_and_vinegar.jpg |
+| `chemistry/images/photos/noble-gases.jpg` | Noble gases in discharge tubes | Alchemist-hp (www.pse-mendelejew.de) | CC BY-SA 2.0 de | https://commons.wikimedia.org/wiki/File:Edelgase_in_Entladungsroehren.jpg |
+| `chemistry/images/photos/neon-tube.jpg` | Neon in a discharge tube | Pslawinski | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:NeTube.jpg |
+| `chemistry/images/photos/diamond-graphite.jpg` | Diamond and graphite | Itub | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Diamond_and_graphite.jpg |
+| `chemistry/images/photos/rock-salt.jpg` | Rock salt | James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_7_(32588167134).jpg |
+| `chemistry/images/photos/sulfur.jpg` | Native sulfur | James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Native_sulfur_(Vodinskoe_Deposit%3B_quarry_near_Samara,_Russia)_9.jpg |
+| `chemistry/images/photos/gold.jpg` | Gold nugget | James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Gold_nugget_(placer_gold)_1_(17001285916).jpg |
+| `chemistry/images/photos/magnesium.jpg` | Burning magnesium | Capt. John Yossarian | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Magnesium_ribbon_burning.jpg |
+| `chemistry/images/photos/thermite.jpg` | Thermite reaction | Nikthestunned | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:ThermiteReaction.jpg |
+| `chemistry/images/photos/rust.jpg` | Rust on iron | Laitr Keiows | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Rust_on_iron.jpg |
+| `chemistry/images/photos/sodium-acetate.jpg` | Sodium acetate crystals | Milos Aleksandric | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kristali_Natrijum-_acetata.jpg |
+| `chemistry/images/photos/crude-oil.jpg` | Crude oil | Glasbruch2007 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Crude_oil.JPG |
+| `chemistry/images/photos/vitamin-c.jpg` | Vitamin C tablets | Mx. Granger | CC0 | https://commons.wikimedia.org/wiki/File:Vitamin_C_supplements_2.jpg |
+| `chemistry/images/photos/balance.jpg` | Laboratory balance | Karelj | Public domain | https://commons.wikimedia.org/wiki/File:Balance_Scaltec.jpg |
