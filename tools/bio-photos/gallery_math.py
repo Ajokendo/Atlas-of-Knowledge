@@ -37,6 +37,22 @@ D = [
 (113,66,'grain-silos','Зернохранилища-цилиндры','Cylindrical grain silos','Объём цилиндра — площадь основания, умноженная на высоту','The volume of a cylinder is base area times height','Leaflet','CC BY-SA 3.0','Ralls Texas Grain Silos 2010.jpg'),
 (114,67,'sailboat','Парусная лодка','A sailboat','Ветер и течение — векторы: их складывают по правилу параллелограмма','Wind and current are vectors, added by the parallelogram rule','Ahunt','CC0','Hunter 29.5 sailboat Wind Lass 0970.jpg'),
 (115,70,'combination-lock','Кодовый замок','A combination lock','Сколько комбинаций у замка? Считают правилом умножения','How many combinations does the lock have? Use the multiplication rule','Thegreenj','CC BY-SA 3.0','Masterpadlock.jpg'),
+(200,7,'vegetable-stall','Овощной прилавок на рынке','A vegetable stall at a market','Цена за килограмм и общая стоимость: задачи на покупки решают на рынке каждый день','Price per kilogram and the total cost: shopping problems are solved at a market every day','David Wright','CC BY-SA 2.0','Vegetable Stall, Brigg Market - geograph.org.uk - 1725905.jpg'),
+(201,15,'eggs-six','Шесть яиц в упаковке','Six eggs in a pack','Яйца в упаковке делятся на равные группы: 6 делится на 2 и на 3','Eggs in a pack split into equal groups: 6 is divisible by 2 and by 3','Evan-Amos','Public domain','6-Pack-Chicken-Eggs.jpg'),
+(202,16,'measuring-cup','Мерный стакан','A measuring cup','Деления на стакане — доли: половина, треть, четверть','The marks on the cup are fractions: a half, a third, a quarter','Wikimedia Commons','Public domain','Simple Measuring Cup.jpg'),
+(203,18,'kitchen-scale','Кухонные весы','A kitchen scale','Весы показывают десятичные дроби: 250,5 г','The scale shows decimals: 250.5 g','Ser Amantio di Nicolao','CC BY-SA 4.0','Escali digital kitchen scale.jpg'),
+(204,22,'frozen-thermometer','Уличный термометр на морозе','An outdoor thermometer in frost','Температура ниже нуля — отрицательные числа','A temperature below zero is a negative number','August Geyler','CC BY-SA 4.0','Eingefrorenes Außenthermometer.jpg'),
+(205,22,'elevator-negative-floors','Кнопки лифта с этажами ниже нуля','Elevator buttons with floors below zero','Подземные этажи нумеруют отрицательными числами','Underground floors are numbered with negative numbers','Tony Webster','CC BY 2.0','Elevator Negative Floor Numbers in Ireland (16785350923).jpg'),
+(206,25,'balance-scale','Чашечные весы с гирями','A balance scale with weights','Уравнение — как равновесие: что сделали с одной чашей, делают и с другой','An equation is like a balance: whatever is done to one pan is done to the other','Wellcome Collection','CC BY 4.0','Folding balance and weights, with case. Wellcome L0012712.jpg'),
+(207,29,'railway-tracks','Железнодорожные пути','Railway tracks','Рельсы — параллельные прямые: они не пересекаются','Rails are parallel lines: they never meet','Silvio Tanaka','CC BY 2.0','Sao Paulo Railway.jpg'),
+(208,42,'fountain-arc','Струя фонтана','A fountain jet','Вода летит по параболе — графику квадратичной функции','The water follows a parabola, the graph of a quadratic function','Luk','CC BY-SA 3.0','Fontaine de l\'Etang de l\'Olivier Istres arc en ciel.jpg'),
+(209,50,'sine-oscilloscope','Синусоида на экране осциллографа','A sine wave on an oscilloscope screen','Колебания описывает синус: график функции y = sin x','Oscillations are described by the sine: the graph of y = sin x','Pittigrilli','CC BY-SA 4.0','Sine wave 10 kHz displayed on analog oscilloscope.jpg'),
+(210,53,'bacteria-colony','Колонии микробов на чашке Петри','Microbial colonies on a Petri dish','Колония делится и растёт: число клеток растёт по показательному закону','A colony divides and grows: the number of cells follows an exponential law','ArmanTaev','CC0','Microbial Christmas tree.jpg'),
+(211,54,'seismograph','Сейсмограф','A seismograph','Силу землетрясений выражают логарифмической шкалой','The strength of earthquakes is expressed on a logarithmic scale','Wikimedia Commons','CC BY-SA 3.0','Kinemetrics seismograph.jpg'),
+(212,62,'sulaiman-too-mosque','Мечеть на горе Сулайман-Тоо, Ош','The mosque on Sulaiman-Too mountain, Osh','Стены, крыша и пол здания — плоскости; их пересечения — прямые','Walls, roof and floor of a building are planes; their intersections are lines','Radosław Botev','CC BY 3.0 PL','Sulaiman-Too Mosque Osh Kyrgyzstan (1).jpg'),
+(213,68,'compass-rose','Роза ветров на тротуаре','A compass rose on the pavement','Стороны света задают направления — как векторы','The cardinal directions give directions — like vectors','Artaxerxes','CC BY-SA 3.0','Compass rose Langdon Street downtown Montpelier VT August 2016.jpg'),
+(214,69,'kg-license-plate','Номерной знак Кыргызстана','A Kyrgyz licence plate','Сколько номеров можно составить из цифр и букв? Считают правилом умножения','How many plates can be made from digits and letters? Use the multiplication rule','Dickelbers','CC BY 4.0','License plate Kyrgyzstan 02.jpg'),
+(215,72,'roulette','Колесо рулетки','A roulette wheel','Каждый бросок независим от предыдущих: прошлые результаты не меняют шансы','Each spin is independent: past results do not change the odds','Håkan Dahlström','CC BY 2.0','Roulette wheel (5276348473).jpg'),
 ]
 CSS = ('<style>.sp-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}'
        '.sp-card{margin:0;background:#fff;border:1px solid #deded9;min-width:0}.sp-card img{display:block;width:100%;height:170px;object-fit:cover}'
@@ -46,7 +62,7 @@ E_ = lambda s: html.escape(s, quote=False)
 cards = {}; reg = []
 os.makedirs(ROOT + 'images/photos', exist_ok=True)
 for k, ch, slug, ru, en, nr, ne, au, lic, fn in D:
-    p = (SRC % k) if k<100 else '/mnt/user-data/uploads/Downloads/atlas_mt2_%d.img' % (k-100)
+    p = (SRC % k) if k<100 else ('/mnt/user-data/uploads/Downloads/atlas_mt2_%d.img' % (k-100) if k<200 else '/mnt/user-data/uploads/Downloads/atlas_mt3_%d.img' % (k-200))
     if not os.path.exists(p):
         print('нет файла', k, slug); continue
     im = Image.open(p).convert('RGB'); im.thumbnail((1400, 1400))
