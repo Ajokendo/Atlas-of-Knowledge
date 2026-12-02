@@ -1134,7 +1134,7 @@ if (fs.existsSync(generatedDir)) {
         }
       }
     }
-    const photoSvg = /^(?:fauna-.*-habitats|fauna-talas-besh-tash|fauna-jalalabad-western-tien-shan|fauna-mammals-habitat-reconstruction|fauna-invertebrates|zoology-adaptation|zoology-vertebrates)\.svg$/.test(name);
+    const photoSvg = /^(?:fauna-.*-habitats|fauna-talas-besh-tash|fauna-jalalabad-western-tien-shan|fauna-mammals-habitat-reconstruction|fauna-invertebrates|fauna-habitats|biology-cover|ecology-web|zoology-adaptation|zoology-vertebrates)\.svg$/.test(name);
     const embeddedJpegOnly = photoSvg && !/<script\b|<foreignObject\b/i.test(source) &&
       !/\b(?:href|xlink:href)\s*=\s*["'](?!data:image\/jpeg;base64,)(?:https?:|\/\/|data:)/i.test(source);
     if (!embeddedJpegOnly && (/<script\b|<foreignObject\b|<image\b/i.test(source) ||
@@ -1146,7 +1146,7 @@ if (fs.existsSync(generatedDir)) {
 
 // Keep known bilingual-label and diagram-specific corrections from regressing.
 const requiredBilingualLabels = {
-  "ecology-web.svg": ["Shows the main", "interaction types, not", "a complete species list"],
+  "ecology-web.svg": ["Main types of links", "not a complete species list"],
   "ecology-cycles.svg": ["y=\"850\"", "y=\"875\"", "Simplified models: real cycles include additional reservoirs, pathways and microbial processes."],
   "botany-anatomy.svg": ["Palisade mesophyll", "Spongy mesophyll"],
   "botany-transport.svg": ["Flower and growing organs"],

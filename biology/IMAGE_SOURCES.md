@@ -321,3 +321,5 @@ Despite its name, this folder holds original SVG diagrams and the 15 documentary
 
 ## Фото внутри схем-SVG (02.12.2026)
 Рисованные звери в схемах `zoology-vertebrates`, `zoology-adaptation`, `fauna-invertebrates` и `fauna-*-habitats` заменены настоящими фото из реестра выше (встроены в SVG как base64, авторы и лицензии указаны в строке «Фото:» внизу каждой схемы). Генераторы: `tools/bio-svg/photo_cards.py`, `tools/bio-svg/habitats_photos.py`. Дополнительно использованы файлы из разделов выше: `species/salmo-trutta.jpg` (США, public domain), `photos/ecology-issyk-kul.jpg`, `photos/zoology-agama.jpg`.
+
+Фото-мозаики вместо рисунков (02.12.2026, `tools/bio-svg/mosaics.py`): `biology-cover.svg`, `fauna-birds-habitats.svg`, `fauna-habitats.svg`, `ecology-web.svg` — все фото из реестра выше, подпись автора и лицензии внизу каждой схемы.
