@@ -251,7 +251,7 @@
 
 **Иллюстрация 4.8-A — Эоловые формы рельефа / Aeolian Landforms.**
 
-![Схема бархана, продольной и поперечной дюн, дефляционной котловины и лёссового покрова с направлением ветра. / Diagram of barchan, longitudinal and transverse dunes, deflation hollow and loess cover with wind direction.](../assets/04-8-A-aeolian-landforms-bilingual.svg)
+![Песчаные дюны пустыни Намиб, созданные ветром. / Wind-built sand dunes in the Namib desert.](../assets/04-8-A-aeolian-landforms-bilingual.svg)
 
 *Форма дюн зависит от режима ветра, доступности песка и растительности. / Dune form depends on wind regime, sand supply and vegetation.*
 
@@ -482,7 +482,7 @@ DEM используют для расчёта уклонов, экспозиц�
 
 **Иллюстрация 4.15-A — Изменение рельефа человеком / Human Modification of Relief.**
 
-![Примеры карьера, дорожной выемки, плотины, террасирования и городской застройки. / Examples of quarry, road cut, dam, terracing and urban development.](../assets/04-15-A-human-modification-bilingual.svg)
+![Карьер рудника Кумтор, террасы на склонах и плотина Токтогульской ГЭС. / Kumtor open pit, terraced slopes and the Toktogul dam.](../assets/04-15-A-human-modification-bilingual.svg)
 
 *Последствия для стока и эрозии зависят от масштаба работ, проекта и местных условий. / Effects on runoff and erosion depend on scale, design and local conditions.*
 
@@ -707,7 +707,7 @@ Typical landforms include dunes, barchans, longitudinal and transverse sand ridg
 
 **Illustration 4.8-A — Aeolian Landforms.**
 
-![Diagram of barchan, longitudinal and transverse dunes, deflation hollow and loess cover with wind direction. / Схема бархана, продольной и поперечной дюн, дефляционной котловины и лёссового покрова с направлением ветра.](../assets/04-8-A-aeolian-landforms-bilingual.svg)
+![Песчаные дюны пустыни Намиб, созданные ветром. / Wind-built sand dunes in the Namib desert.](../assets/04-8-A-aeolian-landforms-bilingual.svg)
 
 *Dune form depends on wind regime, sand supply and vegetation. / Форма дюн зависит от режима ветра, доступности песка и растительности.*
 
@@ -909,7 +909,7 @@ Human activity also changes relief. Quarries, embankments, dams, slope terraces,
 
 **Illustration 4.15-A — Human Modification of Relief.**
 
-![Examples of quarry, road cut, dam, terracing and urban development. / Примеры карьера, дорожной выемки, плотины, террасирования и городской застройки.](../assets/04-15-A-human-modification-bilingual.svg)
+![Карьер рудника Кумтор, террасы на склонах и плотина Токтогульской ГЭС. / Kumtor open pit, terraced slopes and the Toktogul dam.](../assets/04-15-A-human-modification-bilingual.svg)
 
 *Effects on runoff and erosion depend on scale, design and local conditions. / Последствия для стока и эрозии зависят от масштаба работ, проекта и местных условий.*
 

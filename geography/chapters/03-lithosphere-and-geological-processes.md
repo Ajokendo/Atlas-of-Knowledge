@@ -393,7 +393,7 @@ A seismogram shows ground motion over time as recorded by a particular instrumen
 
 **Иллюстрация 3.8-A — Складки и разломы / Folds and Faults.**
 
-![Схематическое сравнение антиклинали, синклинали, сброса, взброса и сдвигового разлома. / Schematic comparison of anticline, syncline, normal, reverse and strike-slip faults.](../assets/03-8-A-folds-faults-bilingual.svg)
+![Складки пород у мыса Хартленд и разлом Сан-Андреас с воздуха. / Folded rock layers at Hartland Point and the San Andreas fault from the air.](../assets/03-8-A-folds-faults-bilingual.svg)
 
 *Условные разрезы; направление перемещения показано стрелками и не задаёт универсальную геометрию разломов. / Conceptual sections; arrows indicate movement and do not imply universal fault geometry.*
 **EN:** Compare an anticline, syncline, normal fault, reverse/thrust fault and strike-slip fault using clearly labelled geological cross-sections.
@@ -568,7 +568,7 @@ This is a relative sequence, not a set of calendar dates. Numerical ages require
 
 **Иллюстрация 3.12-A — Геологические опасности / Geological Hazards.**
 
-![Четыре панели: землетрясение, оползень, сель и обвал; указаны примеры мер снижения риска. / Four panels: earthquake, landslide, debris flow and rockfall, with examples of risk-reduction measures.](../assets/03-12-A-geological-hazards-bilingual.svg)
+![Разлом, на котором возникают землетрясения, и извержение Этны из космоса. / A fault where earthquakes occur and the Etna eruption from space.](../assets/03-12-A-geological-hazards-bilingual.svg)
 
 *Схема показывает типы процессов и общие меры снижения риска, но не предсказывает точное место и время события. / The diagram shows process types and general risk reduction, not the precise location or timing of an event.*
 **EN:** Four panels showing an earthquake, landslide, debris flow and rockfall, with key triggering factors and practical risk-reduction measures.
@@ -1081,7 +1081,7 @@ On a schematic geological cross-section, identify:
 
 **Illustration 3.8-A — Folds and Faults.**
 
-![Schematic comparison of anticline, syncline, normal, reverse and strike-slip faults. / Схематическое сравнение антиклинали, синклинали, сброса, взброса и сдвигового разлома.](../assets/03-8-A-folds-faults-bilingual.svg)
+![Складки пород у мыса Хартленд и разлом Сан-Андреас с воздуха. / Folded rock layers at Hartland Point and the San Andreas fault from the air.](../assets/03-8-A-folds-faults-bilingual.svg)
 
 *Conceptual sections; arrows indicate movement and do not imply universal fault geometry. / Условные разрезы; направление перемещения показано стрелками и не задаёт универсальную геометрию разломов.*
 
@@ -1126,7 +1126,7 @@ The main eons are Hadean (гадей), Archean (архей), Proterozoic (про
 
 **Illustration 3.12-A — Geological Hazards.**
 
-![Four panels: earthquake, landslide, debris flow and rockfall, with examples of risk-reduction measures. / Четыре панели: землетрясение, оползень, сель и обвал; указаны примеры мер снижения риска.](../assets/03-12-A-geological-hazards-bilingual.svg)
+![Разлом, на котором возникают землетрясения, и извержение Этны из космоса. / A fault where earthquakes occur and the Etna eruption from space.](../assets/03-12-A-geological-hazards-bilingual.svg)
 
 *The diagram shows process types and general risk reduction, not the precise location or timing of an event. / Схема показывает типы процессов и общие меры снижения риска, но не предсказывает точное место и время события.*
 
