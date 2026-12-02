@@ -21,6 +21,22 @@ D = [
 (12,64,'giza-pyramids','Пирамиды в Гизе','The Pyramids of Giza','Правильные четырёхугольные пирамиды: основание — квадрат','Regular square pyramids: the base is a square','Ricardo Liberato','CC BY-SA 2.0','All Gizah Pyramids.jpg'),
 (13,65,'burana-tower','Башня Бурана','The Burana Tower','Круглая башня похожа на усечённый конус и цилиндр','The round tower resembles a truncated cone and a cylinder','Ondřej Žváček','CC BY 2.5','Burana.JPG'),
 (14,71,'dice','Игральные кости','Dice','Каждая грань выпадает с вероятностью 1/6 — если кубик честный','Each face comes up with probability 1/6 — if the die is fair','Schlurcher','CC BY 4.0','Spielwürfel.jpg'),
+(100,3,'abacus','Счёты (абак)','An abacus','Бусины на спицах показывают разряды: единицы, десятки, сотни','Beads on rods show the places: ones, tens, hundreds','Dietmar Rabich','CC BY-SA 4.0','Lübeck, Wissenschaftspfad, Abakus -- 2017 -- 0372.jpg'),
+(101,10,'tape-measure','Рулетка','A tape measure','Длину измеряют в сантиметрах и метрах: сравнивают с единицей','Length is measured in centimetres and metres by comparing with a unit','Pastorius','CC BY 3.0','Plastic tape measure.jpg'),
+(102,14,'fern-leaf','Лист папоротника','A fern leaf','Каждая часть листа повторяет форму целого — закономерность в природе','Each part of the leaf repeats the shape of the whole — a pattern in nature','Jan Willem Doornenbal','CC BY 2.0','Part of a leaf of a fern - Flickr - mededeler.jpg'),
+(103,20,'sale-sign','Табличка со скидкой','A sale sign','Скидка выражается в процентах: «−50 %» значит половину цены','A discount is given in percent: “−50%” means half the price','Martin Abegglen','CC BY-SA 2.0','Sale sign.jpg'),
+(104,21,'speedometer','Спидометр','A speedometer','Скорость — путь за единицу времени, км/ч','Speed is distance per unit of time, km/h','Bluescan','Public domain','Speedometer (kmh).JPG'),
+(105,30,'truss-bridge','Железный ферменный мост','An iron truss bridge','Жёсткость моста даёт треугольник: его форма не «складывается»','The triangle gives the bridge its rigidity: its shape cannot collapse','Daniel Schwen','CC BY-SA 3.0','Chesterville iron truss bridge.jpg'),
+(106,33,'tunduk','Тюндюк — купол юрты','The tunduk, the crown of a yurt','Круг, радиусы и дуги: купол юрты — готовая окружность с лучами-уыками','A circle with radii and arcs: the yurt’s crown is a ready-made circle with its rays of poles','Ada Awa','CC BY-SA 2.0','Түндүк.jpg'),
+(107,34,'terrace-fields','Террасные поля','Terraced fields','Площадь участка находят, разбивая его на простые фигуры','The area of a plot is found by splitting it into simple shapes','Jialiang Gao','CC BY-SA 3.0','Terrace field yunnan china denoised.jpg'),
+(108,35,'matryoshka','Матрёшки','Matryoshka dolls','Подобные фигуры: форма та же, размеры разные','Similar figures: the same shape, different sizes','Fanghong','CC BY-SA 3.0','Russian-Matroshka no bg.jpg'),
+(109,37,'theodolite','Теодолит','A theodolite','Угол на вершину и расстояние дают высоту — через тангенс','The angle to the top and the distance give the height, through the tangent','Fst76','CC BY-SA 3.0','Askania Sekunden-Theodolit TU e 400.jpg'),
+(110,43,'satellite-dish','Параболическая антенна','A parabolic satellite dish','Парабола собирает лучи в одной точке — фокусе','A parabola gathers rays at a single point — the focus','Ildar Sagdejev','CC BY-SA 4.0','2008-07-25 Satellite dish at NCCU.jpg'),
+(111,47,'spiral-stairs','Лестница','A staircase','Ступени равномерно растут вверх — арифметическая прогрессия','The steps rise evenly — an arithmetic progression','J. Lunau','CC BY 3.0','Klausenturm Treppenhaus.jpg'),
+(112,48,'origami','Оригами из сложенной бумаги','Folded-paper origami','Каждое сложение удваивает число слоёв — геометрическая прогрессия','Each fold doubles the number of layers — a geometric progression','Angie','CC BY 2.0','Origami ball.jpg'),
+(113,66,'grain-silos','Зернохранилища-цилиндры','Cylindrical grain silos','Объём цилиндра — площадь основания, умноженная на высоту','The volume of a cylinder is base area times height','Leaflet','CC BY-SA 3.0','Ralls Texas Grain Silos 2010.jpg'),
+(114,67,'sailboat','Парусная лодка','A sailboat','Ветер и течение — векторы: их складывают по правилу параллелограмма','Wind and current are vectors, added by the parallelogram rule','Ahunt','CC0','Hunter 29.5 sailboat Wind Lass 0970.jpg'),
+(115,70,'combination-lock','Кодовый замок','A combination lock','Сколько комбинаций у замка? Считают правилом умножения','How many combinations does the lock have? Use the multiplication rule','Thegreenj','CC BY-SA 3.0','Masterpadlock.jpg'),
 ]
 CSS = ('<style>.sp-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}'
        '.sp-card{margin:0;background:#fff;border:1px solid #deded9;min-width:0}.sp-card img{display:block;width:100%;height:170px;object-fit:cover}'
@@ -30,7 +46,7 @@ E_ = lambda s: html.escape(s, quote=False)
 cards = {}; reg = []
 os.makedirs(ROOT + 'images/photos', exist_ok=True)
 for k, ch, slug, ru, en, nr, ne, au, lic, fn in D:
-    p = SRC % k
+    p = (SRC % k) if k<100 else '/mnt/user-data/uploads/Downloads/atlas_mt2_%d.img' % (k-100)
     if not os.path.exists(p):
         print('нет файла', k, slug); continue
     im = Image.open(p).convert('RGB'); im.thumbnail((1400, 1400))
@@ -57,4 +73,4 @@ for ch, L in sorted(cards.items()):
     open(p, 'w', encoding='utf-8').write(t[:k] + sec + t[k:]); print('галерея', ch, len(L))
 if reg:
     open(ROOT + 'IMAGE_SOURCES.md', 'a', encoding='utf-8').write(
-        '\n\n## Фото глав математики (02.12.2026)\nWikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 1, 4, 11, 12, 65.\n\n| Глава | Файл | Что | Автор | Лицензия | Источник |\n|---|---|---|---|---|---|\n' + '\n'.join(reg) + '\n')
+        '\n\n## Фото глав математики (02.12.2026)\nWikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Кыргызстанские кадры: гл. 1, 4, 11, 12, 33, 65.\n\n| Глава | Файл | Что | Автор | Лицензия | Источник |\n|---|---|---|---|---|---|\n' + '\n'.join(reg) + '\n')
