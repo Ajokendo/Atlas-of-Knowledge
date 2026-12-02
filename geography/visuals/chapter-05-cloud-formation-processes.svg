@@ -46,7 +46,7 @@
 <ellipse class="cloud" cx="365" cy="500" rx="68" ry="21"></ellipse><circle class="cloud" cx="325" cy="496" r="22"></circle><circle class="cloud" cx="365" cy="478" r="28"></circle><circle class="cloud" cx="405" cy="496" r="22"></circle>
 <text x="90" y="700" class="small">Холодный воздух подталкивает тёплый вверх</text>
 <!-- orographic -->
-<text x="640" y="450" class="h" textLength="554.0" lengthAdjust="spacingAndGlyphs">4. Орографический подъём / Orographic lifting</text>
+<text x="640" y="450" class="h" textLength="514.4" lengthAdjust="spacingAndGlyphs" data-fit="1">4. Орографический подъём / Orographic lifting</text>
 <path class="ground" d="M645 665 L760 665 L900 520 L1035 665 L1135 665"></path>
 <path class="up" d="M735 620 Q790 565 835 520"></path>
 <path d="M850 520 Q900 485 950 520" fill="none" stroke="#1677b8" stroke-width="6"></path>

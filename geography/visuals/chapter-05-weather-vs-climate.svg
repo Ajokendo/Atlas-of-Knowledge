@@ -22,7 +22,7 @@
 <text x="65" y="485" class="note">Быстрые изменения в конкретном месте и времени</text>
 <!-- climate panel -->
 <text x="645" y="118" class="h">КЛИМАТ / CLIMATE</text>
-<text x="645" y="148" class="sub" textLength="549.0" lengthAdjust="spacingAndGlyphs">Каковы типичные условия и разброс? / What is typical, and how much does it vary?</text>
+<text x="645" y="148" class="sub" textLength="509.4" lengthAdjust="spacingAndGlyphs" data-fit="1">Каковы типичные условия и разброс? / What is typical, and how much does it vary?</text>
 <line class="grid" x1="675" y1="220" x2="1125" y2="220"></line><line class="grid" x1="675" y1="290" x2="1125" y2="290"></line><line class="grid" x1="675" y1="360" x2="1125" y2="360"></line>
 <line class="axis" x1="675" y1="185" x2="675" y2="420"></line><line class="axis" x1="675" y1="420" x2="1125" y2="420"></line>
 <path class="band" d="M690 265 L745 250 L800 240 L855 220 L910 205 L965 215 L1020 235 L1075 250 L1110 260 L1110 335 L1075 325 L1020 315 L965 305 L910 295 L855 300 L800 315 L745 325 L690 330 Z"></path>

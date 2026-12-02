@@ -30,9 +30,9 @@
 </g>
 <rect x="675" y="555" width="465" height="125" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"></rect>
 <text x="700" y="585" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#0c4a6e">Механические слои / Mechanical layers</text>
-<text x="700" y="615" font-family="Arial,sans-serif" font-size="17" fill="#0c4a6e">Литосфера / Lithosphere: кора + жёсткая верхняя мантия</text>
+<text x="700" y="615" font-family="Arial,sans-serif" font-size="17" fill="#0c4a6e" textLength="429.8" lengthAdjust="spacingAndGlyphs" data-fit="1">Литосфера / Lithosphere: кора + жёсткая верхняя мантия</text>
 <text x="700" y="638" font-family="Arial,sans-serif" font-size="16" fill="#0c4a6e">crust + rigid uppermost mantle</text>
-<text x="700" y="660" font-family="Arial,sans-serif" font-size="17" fill="#0c4a6e">Астеносфера / Asthenosphere: пластичная верхняя мантия</text>
+<text x="700" y="660" font-family="Arial,sans-serif" font-size="17" fill="#0c4a6e" textLength="429.8" lengthAdjust="spacingAndGlyphs" data-fit="1">Астеносфера / Asthenosphere: пластичная верхняя мантия</text>
 <text x="600" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#475569">Схема не в масштабе; химические слои и механические слои — разные классификации.</text>
 <text x="600" y="744" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#475569">Not to scale; compositional layers and mechanical layers are different classifications.</text>
 </svg>

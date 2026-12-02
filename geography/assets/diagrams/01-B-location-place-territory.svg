@@ -7,7 +7,7 @@
 <text x="450" y="70" font-size="42" font-weight="700">Absolute and relative location</text>
 <text x="450" y="118" font-size="38" font-weight="700" textLength="888.0" lengthAdjust="spacingAndGlyphs">Абсолютное и относительное местоположение</text>
 <rect x="65" y="165" width="770" height="520" rx="28" fill="#edf5fa" stroke="#3979a8" stroke-width="5"></rect>
-<text x="450" y="225" font-size="38" font-weight="700" fill="#174e78">Absolute location / Абсолютное положение</text>
+<text x="450" y="225" font-size="38" font-weight="700" fill="#174e78" textLength="750.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Absolute location / Абсолютное положение</text>
 <g stroke="#bfd0dd" stroke-width="3">
 <path d="M170 285V590 M270 285V590 M370 285V590 M470 285V590 M570 285V590 M670 285V590 M770 285V590"></path>
 <path d="M145 310H790 M145 390H790 M145 470H790 M145 550H790"></path>
@@ -17,7 +17,7 @@
 <text x="470" y="535" font-size="34" font-weight="700">Point / Точка</text>
 <text x="450" y="625" font-size="32">Latitude φ and longitude λ / Широта φ и долгота λ</text>
 <rect x="65" y="730" width="770" height="640" rx="28" fill="#f0f6ef" stroke="#56874b" stroke-width="5"></rect>
-<text x="450" y="790" font-size="38" font-weight="700" fill="#386432">Relative location / Относительное положение</text>
+<text x="450" y="790" font-size="38" font-weight="700" fill="#386432" textLength="750.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Relative location / Относительное положение</text>
 <path d="M140 900C270 830 340 1040 465 970S660 860 770 945" fill="none" stroke="#4b9cc8" stroke-width="34" stroke-linecap="round"></path>
 <path d="M130 1120L760 850" fill="none" stroke="#9b815e" stroke-width="24" stroke-linecap="round"></path>
 <path d="M130 1120L760 850" fill="none" stroke="#f8f2e8" stroke-width="4" stroke-dasharray="18 16"></path>

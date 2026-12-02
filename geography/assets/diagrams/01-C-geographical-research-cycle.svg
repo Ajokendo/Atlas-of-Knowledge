@@ -15,23 +15,23 @@
 <path d="M450 1055V1085 M430 1070L450 1095L470 1070"></path>
 </g>
 <rect x="100" y="195" width="700" height="120" rx="24" fill="#dcecf8" stroke="#3979a8" stroke-width="4"></rect>
-<text x="450" y="245" font-size="38" font-weight="700">1. Ask a question / 1. Поставить вопрос</text>
-<text x="450" y="290" font-size="30" textLength="888.0" lengthAdjust="spacingAndGlyphs">Define what needs to be understood / Определить, что нужно выяснить</text>
+<text x="450" y="245" font-size="38" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1">1. Ask a question / 1. Поставить вопрос</text>
+<text x="450" y="290" font-size="25.4" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 25.4px;">Define what needs to be understood / Определить, что нужно выяснить</text>
 <rect x="100" y="380" width="700" height="120" rx="24" fill="#d9eef0" stroke="#278c96" stroke-width="4"></rect>
-<text x="450" y="430" font-size="38" font-weight="700">2. Collect evidence / 2. Собрать данные</text>
-<text x="450" y="475" font-size="30" textLength="888.0" lengthAdjust="spacingAndGlyphs">Observe, measure and find sources / Наблюдать, измерять, искать источники</text>
+<text x="450" y="430" font-size="38" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1">2. Collect evidence / 2. Собрать данные</text>
+<text x="450" y="475" font-size="25.4" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 25.4px;">Observe, measure and find sources / Наблюдать, измерять, искать источники</text>
 <rect x="100" y="565" width="700" height="120" rx="24" fill="#e1eedc" stroke="#56874b" stroke-width="4"></rect>
-<text x="450" y="615" font-size="38" font-weight="700">3. Validate data / 3. Проверить данные</text>
-<text x="450" y="660" font-size="30" textLength="888.0" lengthAdjust="spacingAndGlyphs">Check date, method, units and quality / Проверить дату, метод, единицы и качество</text>
+<text x="450" y="615" font-size="38" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1">3. Validate data / 3. Проверить данные</text>
+<text x="450" y="660" font-size="25.4" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 25.4px;">Check date, method, units and quality / Проверить дату, метод, единицы и качество</text>
 <rect x="100" y="750" width="700" height="120" rx="24" fill="#f6eadb" stroke="#a66b35" stroke-width="4"></rect>
-<text x="450" y="800" font-size="38" font-weight="700" textLength="888.0" lengthAdjust="spacingAndGlyphs">4. Analyse space / 4. Анализировать пространство</text>
-<text x="450" y="845" font-size="30" textLength="888.0" lengthAdjust="spacingAndGlyphs">Find patterns and relationships / Выявить закономерности и связи</text>
+<text x="450" y="800" font-size="32.2" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 32.2px;">4. Analyse space / 4. Анализировать пространство</text>
+<text x="450" y="845" font-size="25.4" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 25.4px;">Find patterns and relationships / Выявить закономерности и связи</text>
 <rect x="100" y="935" width="700" height="120" rx="24" fill="#eee8f7" stroke="#8064a5" stroke-width="4"></rect>
-<text x="450" y="985" font-size="38" font-weight="700" textLength="888.0" lengthAdjust="spacingAndGlyphs">5. Map results / 5. Показать результаты на карте</text>
-<text x="450" y="1030" font-size="30" textLength="888.0" lengthAdjust="spacingAndGlyphs">Choose a suitable visual form / Выбрать подходящий способ представления</text>
+<text x="450" y="985" font-size="32.2" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 32.2px;">5. Map results / 5. Показать результаты на карте</text>
+<text x="450" y="1030" font-size="25.4" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 25.4px;">Choose a suitable visual form / Выбрать подходящий способ представления</text>
 <rect x="100" y="1120" width="700" height="120" rx="24" fill="#f8e6e2" stroke="#b45a43" stroke-width="4"></rect>
 <text x="450" y="1170" font-size="36" font-weight="700">6. Interpret and communicate</text>
-<text x="450" y="1215" font-size="34" font-weight="700">6. Интерпретировать и сообщить выводы</text>
+<text x="450" y="1215" font-size="34" font-weight="700" textLength="680.6" lengthAdjust="spacingAndGlyphs" data-fit="1">6. Интерпретировать и сообщить выводы</text>
 <path d="M800 1180H850V255H810" fill="none" stroke="#3979a8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
 <path d="M825 235L800 255L825 275" fill="none" stroke="#3979a8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
 <text x="450" y="1335" font-size="30" fill="#425466">Review the question and repeat if needed</text>

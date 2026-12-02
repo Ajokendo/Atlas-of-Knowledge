@@ -12,7 +12,7 @@
 <rect x="125" y="390" width="320" height="65" rx="12" fill="#dce8d2" stroke="#68835d" stroke-width="2"></rect><text x="285" y="430" text-anchor="middle" class="t">Поверхность / Surface</text>
 <text x="315" y="510" text-anchor="middle" class="s">Оптика • мультиспектральные камеры • тепловые ИК-сенсоры</text><text x="315" y="538" text-anchor="middle" class="s">Optical • multispectral • thermal infrared</text>
 <text x="885" y="150" text-anchor="middle" class="h">Активные сенсоры / Active</text>
-<rect x="810" y="195" width="150" height="65" rx="12" fill="#dce7ef" stroke="#477b96" stroke-width="2"></rect><text x="885" y="235" text-anchor="middle" class="t">Радар / Radar</text>
+<rect x="810" y="195" width="150" height="65" rx="12" fill="#dce7ef" stroke="#477b96" stroke-width="2"></rect><text x="885" y="235" text-anchor="middle" class="t" textLength="133.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Радар / Radar</text>
 <path d="M885 265 L885 390" class="rad"></path><path d="M925 390 L925 270" class="rad"></path>
 <rect x="770" y="390" width="320" height="65" rx="12" fill="#dce8d2" stroke="#68835d" stroke-width="2"></rect><text x="930" y="430" text-anchor="middle" class="t">Поверхность / Surface</text>
 <text x="885" y="510" text-anchor="middle" class="s">SAR • LiDAR • лазерная альтиметрия</text><text x="885" y="538" text-anchor="middle" class="s">SAR • LiDAR • laser altimetry</text>

@@ -14,14 +14,14 @@
 <path d="M350 350 V700 M455 350 V700 M550 350 V700 M1200 350 V700" class="axis" stroke-dasharray="8 7"></path>
 <text x="55" y="355" class="b">Внутренние воды / Internal waters</text>
 <text x="350" y="320" class="n">Исходная линия / Baseline</text>
-<text x="360" y="455" class="n">Территориальное море</text><text x="360" y="485" class="n">Territorial sea ≤12 nm</text>
+<text x="360" y="455" class="n">Территориальное море</text><text x="360" y="485" class="n" font-size="10.0" style="font-size: 10px;" textLength="86.6" lengthAdjust="spacingAndGlyphs" data-fit="1">Territorial sea ≤12 nm</text>
 <text x="470" y="535" class="n">Прилежащая зона</text><text x="470" y="565" class="n">Contiguous zone ≤24 nm</text>
-<text x="750" y="465" class="b">ИЭЗ / EEZ</text><text x="750" y="500" class="s">До 200 nm от исходной линии / Up to 200 nm from baseline</text>
-<text x="1210" y="360" class="b">Открытое море / High seas</text>
+<text x="750" y="465" class="b">ИЭЗ / EEZ</text><text x="750" y="500" class="s" font-size="18.1" style="font-size: 18.1px;" textLength="439.8" lengthAdjust="spacingAndGlyphs" data-fit="1">До 200 nm от исходной линии / Up to 200 nm from baseline</text>
+<text x="1210" y="360" class="b" font-size="15.3" style="font-size: 15.3px;" textLength="183.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Открытое море / High seas</text>
 <path d="M350 620 Q500 620 650 645 T950 680 T1200 690 L1350 690" fill="none" stroke="#8b725c" stroke-width="18"></path>
 <path d="M350 620 Q500 620 650 645 T950 680 T1200 690" fill="none" stroke="#c59a68" stroke-width="12"></path>
 <text x="590" y="655" class="n">Континентальный шельф — дно и недра / Continental shelf — seabed and subsoil</text>
 <text x="1080" y="730" class="n">Район / The Area</text>
-<text x="55" y="735" class="n" textLength="1339.0" lengthAdjust="spacingAndGlyphs">Шельф обычно не заканчивается автоматически на 200 nm; внешняя граница определяется ст. 76. / Shelf does not automatically end at 200 nm; its outer limit follows Art. 76.</text>
+<text x="55" y="735" class="n" textLength="1011.9" lengthAdjust="spacingAndGlyphs" font-size="15.0" style="font-size: 15px;" data-fit="1">Шельф обычно не заканчивается автоматически на 200 nm; внешняя граница определяется ст. 76. / Shelf does not automatically end at 200 nm; its outer limit follows Art. 76.</text>
 <text x="55" y="770" class="n" textLength="1339.0" lengthAdjust="spacingAndGlyphs">Прилежащая зона 12–24 nm перекрывается с ИЭЗ; режим водной толщи и дна различается. / Contiguous zone (12–24 nm) overlaps the EEZ; water-column and seabed regimes differ.</text>
 </svg>

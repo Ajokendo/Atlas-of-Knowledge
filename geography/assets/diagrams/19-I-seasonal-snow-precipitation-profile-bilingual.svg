@@ -29,35 +29,35 @@ text{font-family:Arial,sans-serif;fill:#243447}
 </g>
 <path d="M330 245 L330 300 M370 245 L370 300 M410 245 L410 300" stroke="#5d9fc2" stroke-width="5" stroke-linecap="round"></path>
 <path d="M310 285 l-12 18 m52 -18 l-12 18 m52 -18 l-12 18" stroke="#5d9fc2" stroke-width="3" fill="none"></path>
-<text x="250" y="155" class="lab">Наветренный склон / Windward slope</text>
+<text x="250" y="155" class="lab" textLength="335.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Наветренный склон / Windward slope</text>
 <text x="960" y="170" class="lab">Подветренная сторона / Leeward side</text>
 <path d="M1070 190 Q1150 210 1230 245" stroke="#b08b61" stroke-width="4" stroke-dasharray="10 9" fill="none"></path>
-<text x="1080" y="270" class="sm">Возможная дождевая тень / Possible rain shadow</text>
+<text x="1080" y="270" class="sm" textLength="365.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Возможная дождевая тень / Possible rain shadow</text>
 <text x="90" y="465" class="sm">Долина / Valley</text>
 <text x="500" y="300" class="sm">Снег на высоте / Snow at elevation</text>
 <text x="595" y="160" class="sm">Ледниковая зона / Glacial zone</text>
-<text x="1270" y="410" class="sm">Сухая долина / Drier valley</text>
+<text x="1270" y="410" class="sm" textLength="176.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Сухая долина / Drier valley</text>
 <!-- qualitative relationship cards -->
 <rect x="45" y="545" width="440" height="200" fill="#fff0e8" class="box"></rect>
 <text x="75" y="585" class="lab">Температура / Temperature</text>
 <path d="M95 675 L415 615" class="line" stroke="#c65d42"></path>
-<text x="95" y="710" class="sm">Обычно снижается с высотой / Generally decreases with elevation</text>
+<text x="95" y="710" class="sm" font-size="14.0" style="font-size: 14px;" textLength="380.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Обычно снижается с высотой / Generally decreases with elevation</text>
 <rect x="530" y="545" width="440" height="200" fill="#edf5fa" class="box"></rect>
 <text x="560" y="585" class="lab">Осадки / Precipitation</text>
 <path d="M575 675 Q680 600 765 620 T925 670" class="line" stroke="#4d9abf"></path>
-<text x="560" y="710" class="sm">Зависят от экспозиции и циркуляции / Depend on aspect and circulation</text>
+<text x="560" y="710" class="sm" font-size="13.5" style="font-size: 13.5px;" textLength="400.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Зависят от экспозиции и циркуляции / Depend on aspect and circulation</text>
 <rect x="1015" y="545" width="440" height="200" fill="#eef3f8" class="box"></rect>
-<text x="1045" y="585" class="lab" textLength="449.0" lengthAdjust="spacingAndGlyphs">Длительность снега / Snow-cover duration</text>
+<text x="1045" y="585" class="lab" textLength="400.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Длительность снега / Snow-cover duration</text>
 <path d="M1060 680 Q1180 675 1260 625 T1410 590" class="line" stroke="#6b829a"></path>
-<text x="1045" y="710" class="sm" textLength="449.0" lengthAdjust="spacingAndGlyphs">Обычно возрастает с высотой / Generally increases with elevation</text>
+<text x="1045" y="710" class="sm" textLength="400.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Обычно возрастает с высотой / Generally increases with elevation</text>
 <!-- seasonal strip -->
 <text x="55" y="790" class="lab">Сезонный цикл / Seasonal cycle</text>
 <rect x="55" y="815" width="325" height="55" rx="12" fill="#e5eef7" stroke="#7c9eb4" stroke-width="2"></rect>
 <rect x="405" y="815" width="325" height="55" rx="12" fill="#e7f1df" stroke="#7c9b6a" stroke-width="2"></rect>
 <rect x="755" y="815" width="325" height="55" rx="12" fill="#e5f4f8" stroke="#6aa7c3" stroke-width="2"></rect>
 <rect x="1105" y="815" width="340" height="55" rx="12" fill="#f0edf5" stroke="#9683aa" stroke-width="2"></rect>
-<text x="217" y="850" text-anchor="middle" class="sm">Зима: накопление / Winter: accumulation</text>
-<text x="567" y="850" text-anchor="middle" class="sm">Весна: снеготаяние / Spring: snowmelt</text>
-<text x="917" y="850" text-anchor="middle" class="sm">Лето: ледниковый сток / Summer: glacier runoff</text>
+<text x="217" y="850" text-anchor="middle" class="sm" textLength="306.5" lengthAdjust="spacingAndGlyphs" data-fit="1">Зима: накопление / Winter: accumulation</text>
+<text x="567" y="850" text-anchor="middle" class="sm" textLength="295.5" lengthAdjust="spacingAndGlyphs" data-fit="1">Весна: снеготаяние / Spring: snowmelt</text>
+<text x="917" y="850" text-anchor="middle" class="sm" textLength="307.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Лето: ледниковый сток / Summer: glacier runoff</text>
 <text x="1275" y="850" text-anchor="middle" class="sm">Осень: охлаждение / Autumn: cooling</text>
 </svg>

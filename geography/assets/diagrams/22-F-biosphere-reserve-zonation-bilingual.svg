@@ -4,9 +4,9 @@
 <text x="115" y="222" class="s">Сообщества, устойчивое природопользование и местная экономика / Communities, sustainable resource use and local economy</text>
 <rect x="250" y="270" width="900" height="315" rx="24" fill="#e5edf2" stroke="#64869b" stroke-width="4"></rect>
 <text x="285" y="315" class="t">Буферная зона / Buffer zone</text>
-<text x="285" y="347" class="s">Совместимые виды деятельности, исследования, образование / Compatible activities, research, education</text>
+<text x="285" y="347" class="s" textLength="852.7" lengthAdjust="spacingAndGlyphs" data-fit="1">Совместимые виды деятельности, исследования, образование / Compatible activities, research, education</text>
 <rect x="480" y="390" width="440" height="155" rx="22" fill="#dcebd9" stroke="#527c55" stroke-width="4"></rect>
 <text x="700" y="445" text-anchor="middle" class="t">Ядро / Core area</text>
-<text x="700" y="482" text-anchor="middle" class="s">Долгосрочная охрана биоразнообразия / Long-term biodiversity conservation</text>
+<text x="700" y="482" text-anchor="middle" class="s" font-size="13.3" textLength="421.9" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 13.3px;">Долгосрочная охрана биоразнообразия / Long-term biodiversity conservation</text>
 <text x="700" y="700" text-anchor="middle" class="s">Зоны взаимосвязаны; форма и размеры зависят от конкретного резервата / Zones are connected; shapes and sizes depend on each reserve</text>
 <text x="50" y="770" class="sm" textLength="1344.0" lengthAdjust="spacingAndGlyphs">Atlas of Knowledge • Conceptual teaching visual; no site-specific boundaries or measured values are implied. / Учебная концептуальная схема; точные границы и измеренные значения не подразумеваются.</text></svg>

@@ -7,7 +7,7 @@
 <rect x="490" y="145" width="420" height="515" rx="18" fill="#edf2f5" stroke="#718c70" stroke-width="2"></rect>
 <path d="M510 490 L590 370 L660 300 L740 400 L825 280 L890 490 L890 610 L510 610Z" fill="#d9e2e8" stroke="#718c70" stroke-width="3"></path>
 <rect x="620" y="460" width="80" height="75" fill="#e7d5b6" stroke="#8b765a" stroke-width="3"></rect><path d="M605 460 L660 420 L715 460Z" fill="#a66f54"></path>
-<text x="700" y="185" text-anchor="middle" class="t">Горное поселение / Mountain settlement</text><text x="700" y="225" text-anchor="middle" class="s">Рельеф влияет на доступность</text><text x="700" y="255" text-anchor="middle" class="s">Relief shapes accessibility</text>
+<text x="700" y="185" text-anchor="middle" class="t" textLength="401.5" lengthAdjust="spacingAndGlyphs" data-fit="1">Горное поселение / Mountain settlement</text><text x="700" y="225" text-anchor="middle" class="s">Рельеф влияет на доступность</text><text x="700" y="255" text-anchor="middle" class="s">Relief shapes accessibility</text>
 <rect x="935" y="145" width="420" height="515" rx="18" fill="#f1f3e5" stroke="#718c70" stroke-width="2"></rect>
 <path d="M955 500 L1030 405 L1110 445 L1190 355 L1335 500 L1335 610 L955 610Z" fill="#dce7c9" stroke="#718c70" stroke-width="3"></path>
 <path d="M1060 480 L1110 440 L1160 480Z" fill="#d8c29b" stroke="#8b765a" stroke-width="3"></path><path d="M1070 480 V535 M1150 480 V535" stroke="#8b765a" stroke-width="4"></path>

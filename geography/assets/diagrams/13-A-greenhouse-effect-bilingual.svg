@@ -23,9 +23,9 @@
 <path d="M605 425 L605 250" class="heat"></path>
 <text x="620" y="345" class="s">Длинноволновое тепло вверх / Longwave heat upward</text>
 <path d="M690 250 L820 405" class="back"></path>
-<text x="820" y="310" class="s" textLength="374.0" lengthAdjust="spacingAndGlyphs">Часть переизлучается вниз / Part re-emitted downward</text>
+<text x="820" y="310" class="s" textLength="315.4" lengthAdjust="spacingAndGlyphs" data-fit="1">Часть переизлучается вниз / Part re-emitted downward</text>
 <path d="M770 250 L980 130" class="heat"></path>
-<text x="960" y="112" text-anchor="middle" class="s">Часть уходит в космос / Some escapes to space</text>
+<text x="960" y="112" text-anchor="middle" class="s" textLength="352.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Часть уходит в космос / Some escapes to space</text>
 <path d="M545 250 L420 115" class="back"></path>
 <text x="370" y="102" class="s">Поглощение и переизлучение / Absorption and re-emission</text>
 <rect x="85" y="550" width="1030" height="180" rx="16" fill="#f7fafb" stroke="#7995a0" stroke-width="2"></rect>

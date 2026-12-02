@@ -42,12 +42,12 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#203241}
 <!-- Exosphere -->
 <text x="180" y="218" class="layer">Экзосфера / Exosphere</text>
 <text x="180" y="245" class="range">≈ 600–10 000 km</text>
-<text x="180" y="270" class="body">Переход к космическому пространству; часть атомов и молекул уходит в космос. / Gradual transition to space; some atoms and molecules escape.</text>
+<text x="180" y="270" class="body" font-size="9.6" style="font-size: 9.6px;" textLength="579.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Переход к космическому пространству; часть атомов и молекул уходит в космос. / Gradual transition to space; some atoms and molecules escape.</text>
 
 <!-- Thermosphere -->
 <text x="180" y="326" class="layer">Термосфера / Thermosphere</text>
 <text x="180" y="352" class="range">≈ 85–600 km</text>
-<text x="180" y="378" class="body">Поглощение высокоэнергетического УФ- и рентгеновского излучения; температура растёт. / Absorbs high-energy UV and X-rays; temperature increases.</text>
+<text x="180" y="378" class="body" font-size="9.2" style="font-size: 9.2px;" textLength="579.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Поглощение высокоэнергетического УФ- и рентгеновского излучения; температура растёт. / Absorbs high-energy UV and X-rays; temperature increases.</text>
 <text x="180" y="410" class="body">Полярные сияния / Auroras</text>
 
 <!-- Karman line -->
@@ -65,12 +65,12 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#203241}
 <text x="180" y="601" class="range">От тропопаузы до ≈ 50 km / From tropopause to ≈ 50 km</text>
 <rect x="470" y="615" width="255" height="37" rx="8" fill="#F4C9A7" stroke="#C88C5D"></rect>
 <text x="597" y="639" text-anchor="middle" class="body">Озоновый слой / Ozone layer</text>
-<text x="180" y="646" class="small">Температура обычно растёт с высотой / Temperature generally increases with altitude</text>
+<text x="180" y="646" class="small" font-size="8.7" style="font-size: 8.7px;" textLength="307.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Температура обычно растёт с высотой / Temperature generally increases with altitude</text>
 
 <!-- Troposphere -->
 <text x="180" y="710" class="layer">Тропосфера / Troposphere</text>
 <text x="180" y="737" class="range">От поверхности до ≈ 8–18 km / Surface to ≈ 8–18 km</text>
-<text x="180" y="763" class="body">Почти вся погода и большая часть водяного пара / Nearly all weather and most water vapour</text>
+<text x="180" y="763" class="body" textLength="579.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Почти вся погода и большая часть водяного пара / Nearly all weather and most water vapour</text>
 <path d="M150 790 Q250 775 350 790 T550 790 T770 790" fill="none" stroke="#527C9A" stroke-width="5"></path>
 
 <!-- Boundary labels -->
@@ -94,12 +94,12 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#203241}
 
 <!-- Temperature trend -->
 <rect x="820" y="585" width="530" height="205" rx="16" fill="#FFFFFF" stroke="#C6D2DA" stroke-width="2"></rect>
-<text x="845" y="620" class="layer" font-size="19">Изменение температуры / Temperature trend</text>
+<text x="845" y="620" class="layer" font-size="19" textLength="494.5" lengthAdjust="spacingAndGlyphs" data-fit="1">Изменение температуры / Temperature trend</text>
 <text x="850" y="658" class="body">Тропосфера / Troposphere</text><text x="1305" y="658" text-anchor="end" font-size="20" font-weight="700" fill="#2876A6">↓</text>
 <text x="850" y="688" class="body">Стратосфера / Stratosphere</text><text x="1305" y="688" text-anchor="end" font-size="20" font-weight="700" fill="#B45E3B">↑</text>
 <text x="850" y="718" class="body">Мезосфера / Mesosphere</text><text x="1305" y="718" text-anchor="end" font-size="20" font-weight="700" fill="#2876A6">↓</text>
 <text x="850" y="748" class="body">Термосфера / Thermosphere</text><text x="1305" y="748" text-anchor="end" font-size="20" font-weight="700" fill="#B45E3B">↑</text>
 <text x="850" y="775" class="small">Экзосфера: крайне разреженный газ; простая температурная стрелка здесь не показана. / Exosphere: extremely thin gas; no simple temperature arrow shown.</text>
 
-<text x="700" y="855" text-anchor="middle" class="small">Границы приблизительны; ионосфера — область ионизированного газа внутри термосферы, её плотность меняется между днём и ночью. Линия Кармана — условная граница, а не физическая стенка. / Boundaries are approximate; the ionosphere is an ionised region within the thermosphere, and its density changes between day and night. The Kármán line is a convention, not a physical wall.</text>
+<text x="700" y="855" text-anchor="middle" class="small" font-size="8.5" textLength="1381.1" lengthAdjust="spacingAndGlyphs" data-fit="1" style="font-size: 8.5px;">Границы приблизительны; ионосфера — область ионизированного газа внутри термосферы, её плотность меняется между днём и ночью. Линия Кармана — условная граница, а не физическая стенка. / Boundaries are approximate; the ionosphere is an ionised region within the thermosphere, and its density changes between day and night. The Kármán line is a convention, not a physical wall.</text>
 </svg>

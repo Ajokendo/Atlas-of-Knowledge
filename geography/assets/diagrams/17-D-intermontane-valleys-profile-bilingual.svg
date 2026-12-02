@@ -48,11 +48,11 @@ text{font-family:Arial,sans-serif;fill:#243447}
 <path d="M760 745 L690 592" class="line"></path>
 <text x="930" y="770" class="sm">Пойма и русло / Floodplain and channel</text>
 <path d="M1050 745 L830 640" class="line"></path>
-<text x="1090" y="190" class="lab" textLength="404.0" lengthAdjust="spacingAndGlyphs">Ледниково-снежная зона / Nival-glacial zone</text>
+<text x="1090" y="190" class="lab" textLength="345.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Ледниково-снежная зона / Nival-glacial zone</text>
 <path d="M1250 205 L1200 260" class="line"></path>
 <text x="1060" y="330" class="sm">Склоновые отложения / Slope deposits</text>
 <path d="M1135 345 L1040 455" class="line"></path>
 <text x="740" y="560" class="sm">Аллювиальная равнина / Alluvial plain</text>
 <path d="M820 570 L820 612" class="line"></path>
-<text x="55" y="835" class="sub">Долины Кыргызстана различаются по высоте, ширине, климату и истории развития; схема показывает общие формы, а не универсальный шаблон. / Kyrgyz valleys differ in elevation, width, climate and development; this diagram shows general forms, not a universal template.</text>
+<text x="55" y="835" class="sub" font-size="12.6" style="font-size: 12.6px;" textLength="1431.8" lengthAdjust="spacingAndGlyphs" data-fit="1">Долины Кыргызстана различаются по высоте, ширине, климату и истории развития; схема показывает общие формы, а не универсальный шаблон. / Kyrgyz valleys differ in elevation, width, climate and development; this diagram shows general forms, not a universal template.</text>
 </svg>

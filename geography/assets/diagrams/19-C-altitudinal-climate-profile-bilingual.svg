@@ -9,8 +9,8 @@
 <path d="M70 570 L220 490 L350 405 L470 330 L590 220 L700 290 L825 380 L970 470 L1130 560" fill="none" stroke="#647f5c" stroke-width="8"></path>
 <g>
 <rect x="85" y="110" width="200" height="90" rx="14" fill="#f2e4c9"></rect><text x="185" y="145" text-anchor="middle" class="t">Долина</text><text x="185" y="174" text-anchor="middle" class="s">Valley: dry / warm</text>
-<rect x="310" y="110" width="200" height="90" rx="14" fill="#e1edcf"></rect><text x="410" y="145" text-anchor="middle" class="t">Горные леса и степи</text><text x="410" y="174" text-anchor="middle" class="s">Montane forest / steppe</text>
-<rect x="535" y="110" width="200" height="90" rx="14" fill="#d8e9d4"></rect><text x="635" y="145" text-anchor="middle" class="t">Субальпийский пояс</text><text x="635" y="174" text-anchor="middle" class="s">Subalpine belt</text>
+<rect x="310" y="110" width="200" height="90" rx="14" fill="#e1edcf"></rect><text x="410" y="145" text-anchor="middle" class="t" textLength="183.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Горные леса и степи</text><text x="410" y="174" text-anchor="middle" class="s">Montane forest / steppe</text>
+<rect x="535" y="110" width="200" height="90" rx="14" fill="#d8e9d4"></rect><text x="635" y="145" text-anchor="middle" class="t" textLength="183.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Субальпийский пояс</text><text x="635" y="174" text-anchor="middle" class="s">Subalpine belt</text>
 <rect x="760" y="110" width="200" height="90" rx="14" fill="#d9e8ef"></rect><text x="860" y="145" text-anchor="middle" class="t">Альпийский пояс</text><text x="860" y="174" text-anchor="middle" class="s">Alpine belt</text>
 <rect x="985" y="110" width="170" height="90" rx="14" fill="#e8eef5"></rect><text x="1070" y="145" text-anchor="middle" class="t">Нивальный</text><text x="1070" y="174" text-anchor="middle" class="s">Nival / glacier</text>
 </g>
