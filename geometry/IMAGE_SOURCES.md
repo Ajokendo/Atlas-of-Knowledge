@@ -21,3 +21,5 @@
 | 22 | `geometry/images/photos/burana-tower.jpg` | The Burana Tower | Ondřej Žváček | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Burana.JPG |
 | 23 | `geometry/images/photos/grain-silos.jpg` | Cylindrical grain silos | Leaflet | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ralls_Texas_Grain_Silos_2010.jpg |
 | 25 | `geometry/images/photos/compass-rose.jpg` | A compass rose on the pavement | Artaxerxes | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Compass_rose_Langdon_Street_downtown_Montpelier_VT_August_2016.jpg |
+| 12 | `geometry/images/photos/shyrdak.jpg` | A shyrdak on the floor of a Kyrgyz home | Firespeaker | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Shyrdak_on_floor.jpg |
+| 12 | `geometry/images/photos/tunduk.jpg` | The tündük, the “eye of the yurt” | Ataian | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_T%C3%BCnd%C3%BCk.jpg |
