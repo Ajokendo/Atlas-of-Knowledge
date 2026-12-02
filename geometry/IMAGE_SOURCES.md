@@ -23,3 +23,14 @@
 | 25 | `geometry/images/photos/compass-rose.jpg` | A compass rose on the pavement | Artaxerxes | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Compass_rose_Langdon_Street_downtown_Montpelier_VT_August_2016.jpg |
 | 12 | `geometry/images/photos/shyrdak.jpg` | A shyrdak on the floor of a Kyrgyz home | Firespeaker | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Shyrdak_on_floor.jpg |
 | 12 | `geometry/images/photos/tunduk.jpg` | The tündük, the “eye of the yurt” | Ataian | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_T%C3%BCnd%C3%BCk.jpg |
+
+
+## Ещё фото (02.12.2026)
+
+| Глава | Файл | Что | Автор | Лицензия | Страница |
+|---|---|---|---|---|---|
+| 3 | `geometry/images/photos/theodolite.jpg` | A theodolite | User:geni | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:3foottheodoliteramsden.jpg |
+| 9 | `geometry/images/photos/drawing-instruments.jpg` | Compasses and pencils in a case | Wellcome Collection | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Drawing_instruments_(compasses,_pencils)_inside_a_case%3B_Wellcome_L0022248.jpg |
+| 10 | `geometry/images/photos/mt-hood-reflection.jpg` | A mountain and its reflection | Ethan Conley | CC0 | https://commons.wikimedia.org/wiki/File:Mt_Hood_Symmetry_(180395227).jpeg |
+| 11 | `geometry/images/photos/honeycomb.jpg` | A honeycomb | Richard Bartz, Munich Makro Freak & Beemaster Hubert Seibring | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Apis_mellifera_carnica_worker_honeycomb_3.jpg |
+| 26 | `geometry/images/photos/satellite-dish.jpg` | A parabolic dish antenna | Richard Bartz, Munich aka Makro Freak | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg |
