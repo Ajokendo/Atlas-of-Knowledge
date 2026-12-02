@@ -59,7 +59,7 @@
 
 **Иллюстрация 4.2-A — Внутренние и внешние процессы / Endogenic and Exogenic Processes.**
 
-![Сопоставление тектонического поднятия и вулканизма с выветриванием, эрозией, переносом и отложением материала. / Comparison of tectonic uplift and volcanism with weathering, erosion, transport and deposition.](../assets/04-2-A-endogenic-exogenic-bilingual.svg)
+![Слева извержение Этны (внутренний процесс), справа Гранд-Каньон, вырезанный рекой (внешний процесс). / Left: Etna eruption (endogenic). Right: Grand Canyon carved by a river (exogenic).](../assets/04-2-A-endogenic-exogenic-bilingual.svg)
 
 *Поднятие создаёт перепады высот, а внешние силы перерабатывают рельеф. / Uplift creates relief, while surface processes reshape it.*
 
@@ -94,7 +94,7 @@
 
 **Иллюстрация 4.3-A — Классификация форм рельефа / Landform Classification.**
 
-![Примеры тектонических, вулканических, речных, ледниковых, эоловых, карстовых и ударных форм рельефа. / Examples of tectonic, volcanic, fluvial, glacial, aeolian, karst and impact landforms.](../assets/04-3-A-landform-classification-bilingual.svg)
+![Фото-примеры форм рельефа: разлом (с самолёта), извержение Этны, дельта Лены, ледниковая долина, песчаные дюны. / Photo examples of landforms: a fault seen from a plane, Etna eruption, Lena delta, a glacial valley and sand dunes.](../assets/04-3-A-landform-classification-bilingual.svg)
 
 *Формы классифицируют по происхождению, размеру и положению; категории могут пересекаться. / Landforms are classified by origin, scale and setting; categories can overlap.*
 
@@ -188,7 +188,7 @@
 
 **Иллюстрация 4.6-A — Речные формы рельефа / River Landforms.**
 
-![Учебная схема меандра, старицы, поймы, речной террасы, конуса выноса и дельты с рукавами. / Teaching diagram of a meander, oxbow lake, floodplain, river terrace, alluvial fan and distributary delta.](../assets/04-6-A-river-landforms-bilingual.svg)
+![Боомское ущелье реки Чу, долина реки Нарын и дельта Лены со спутника. / Chu river gorge, Naryn river valley and the Lena delta from space.](../assets/04-6-A-river-landforms-bilingual.svg)
 
 *Схема не в масштабе; развитие дельт зависит от речного стока, волн, приливов и уровня моря. / Not to scale; delta development depends on river discharge, waves, tides and sea level.*
 
@@ -221,7 +221,7 @@
 
 **Иллюстрация 4.7-A — Ледниковые формы рельефа / Glacial Landforms.**
 
-![Схематическое сопоставление кара, троговой долины, арета, рога, морены, оза и друмлина. / Schematic comparison of cirque, U-shaped valley, arête, horn, moraine, esker and drumlin.](../assets/04-7-A-glacial-landforms-bilingual.svg)
+![Ледниковая долина Глен-Ко, долина ледника в Тянь-Шане и озеро Мерцбахера со спутника. / Glen Coe glacial valley, a Tien Shan glacier valley and Lake Merzbacher from the ISS.](../assets/04-7-A-glacial-landforms-bilingual.svg)
 
 *Условная схема; набор форм зависит от типа ледника, рельефа и истории оледенения. / Conceptual diagram; landforms depend on glacier type, terrain and glacial history.*
 
@@ -575,7 +575,7 @@ Landform development depends on several interacting groups of factors:
 
 **Illustration 4.2-A — Endogenic and Exogenic Processes.**
 
-![Comparison of tectonic uplift and volcanism with weathering, erosion, transport and deposition. / Сопоставление тектонического поднятия и вулканизма с выветриванием, эрозией, переносом и отложением материала.](../assets/04-2-A-endogenic-exogenic-bilingual.svg)
+![Слева извержение Этны (внутренний процесс), справа Гранд-Каньон, вырезанный рекой (внешний процесс). / Left: Etna eruption (endogenic). Right: Grand Canyon carved by a river (exogenic).](../assets/04-2-A-endogenic-exogenic-bilingual.svg)
 
 *Uplift creates relief, while surface processes reshape it. / Поднятие создаёт перепады высот, а внешние силы перерабатывают рельеф.*
 
@@ -595,7 +595,7 @@ By origin, landforms may be tectonic, volcanic, fluvial, glacial or glaciofluvia
 
 **Illustration 4.3-A — Landform Classification.**
 
-![Examples of tectonic, volcanic, fluvial, glacial, aeolian, karst and impact landforms. / Примеры тектонических, вулканических, речных, ледниковых, эоловых, карстовых и ударных форм рельефа.](../assets/04-3-A-landform-classification-bilingual.svg)
+![Фото-примеры форм рельефа: разлом (с самолёта), извержение Этны, дельта Лены, ледниковая долина, песчаные дюны. / Photo examples of landforms: a fault seen from a plane, Etna eruption, Lena delta, a glacial valley and sand dunes.](../assets/04-3-A-landform-classification-bilingual.svg)
 
 *Landforms are classified by origin, scale and setting; categories can overlap. / Формы классифицируют по происхождению, размеру и положению; категории могут пересекаться.*
 
@@ -667,7 +667,7 @@ Major fluvial landforms include river valleys and gorges, canyons, meanders, flo
 
 **Illustration 4.6-A — River Landforms.**
 
-![Teaching diagram of a meander, oxbow lake, floodplain, river terrace, alluvial fan and distributary delta. / Учебная схема меандра, старицы, поймы, речной террасы, конуса выноса и дельты с рукавами.](../assets/04-6-A-river-landforms-bilingual.svg)
+![Боомское ущелье реки Чу, долина реки Нарын и дельта Лены со спутника. / Chu river gorge, Naryn river valley and the Lena delta from space.](../assets/04-6-A-river-landforms-bilingual.svg)
 
 *Not to scale; delta development depends on river discharge, waves, tides and sea level. / Схема не в масштабе; развитие дельт зависит от речного стока, волн, приливов и уровня моря.*
 
@@ -693,7 +693,7 @@ Glaciers move under gravity and transform the surface by erosion, transport and 
 
 **Illustration 4.7-A — Glacial Landforms.**
 
-![Schematic comparison of cirque, U-shaped valley, arête, horn, moraine, esker and drumlin. / Схематическое сопоставление кара, троговой долины, арета, рога, морены, оза и друмлина.](../assets/04-7-A-glacial-landforms-bilingual.svg)
+![Ледниковая долина Глен-Ко, долина ледника в Тянь-Шане и озеро Мерцбахера со спутника. / Glen Coe glacial valley, a Tien Shan glacier valley and Lake Merzbacher from the ISS.](../assets/04-7-A-glacial-landforms-bilingual.svg)
 
 *Conceptual diagram; landforms depend on glacier type, terrain and glacial history. / Условная схема; набор форм зависит от типа ледника, рельефа и истории оледенения.*
 
