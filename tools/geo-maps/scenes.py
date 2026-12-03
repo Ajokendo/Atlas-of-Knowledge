@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Пять переработанных схем глав 3–4 (мягкий стиль: градиенты, плавный рельеф)."""
+import math
 OUT='/home/claude/atlas-of-knowledge/geography/assets/'
 F='font-family="Arial,Helvetica,sans-serif"'
 def esc(s): return s.replace('&','&amp;')
@@ -301,3 +302,16 @@ b+=lab(520,170,'Осадки','Precipitation (P)',220)+lab(250,140,'Эвапот
 b+=lab(960,440,'Поверхностный сток','Surface runoff',230)+lab(940,625,'Подземный сток','Groundwater runoff',230)
 b+=lab(500,500,'Запасы','Snow • glacier • soil • lake',250)+lab(250,660,'P = ET + Q + ΔS','',250)
 svg(n,'ВОДНЫЙ БАЛАНС ВОДОСБОРА / CATCHMENT WATER BALANCE',D,b,SKY+GR+RK+WT+AH2,note='Упрощённая модель закрытого бассейна; водозаборы и переброски требуют дополнительных членов. / Simplified closed-catchment model; abstractions need extra terms.'); _mv(n)
+
+# ---------- 14. Парниковый эффект ----------
+n='13-A-greenhouse-effect-bilingual.svg'; D=_old(n)
+b='<rect width="1200" height="760" fill="url(#sky)"/>'+title('Естественный и усиленный парниковый эффект','Natural and enhanced greenhouse effect')
+b+='<rect x="60" y="110" width="1080" height="300" rx="22" fill="#d9ecf5" opacity=".9"/><path d="M60 250 C260 220 400 280 600 250 S940 220 1140 255 L1140 340 C940 310 800 370 600 340 S260 310 60 345Z" fill="#c9d3dd" opacity=".75"/>'
+b+='<path d="M60 560 C300 540 520 580 760 556 S1010 540 1140 560 L1140 640 L60 640Z" fill="url(#rock)"/><path d="M60 560 C300 540 520 580 760 556 S1010 540 1140 560 L1140 590 L60 590Z" fill="url(#grass)"/>'
+b+='<circle cx="150" cy="160" r="46" fill="#f6c84a"/>'+''.join('<path d="M%d %d l%d %d" stroke="#f6c84a" stroke-width="5" stroke-linecap="round"/>'%(150+int(62*math.cos(a)),160+int(62*math.sin(a)),int(18*math.cos(a)),int(18*math.sin(a))) for a in [i*math.pi/6 for i in range(12)])
+b+=arr('M210 200 L420 520','#f2a33a')+arr('M560 540 L560 300','#c0503b')+arr('M600 270 L760 130','#c0503b')+arr('M600 300 C700 340 760 400 800 520','#e08a2f')
+b+=lab(150,255,'Солнце','Sun',140)+lab(330,330,'Коротковолновое','Shortwave',230)+lab(600,150,'Атмосфера','Atmosphere',200)
+b+=lab(930,130,'Часть уходит в космос','Some escapes to space',280)+lab(686,468,'Длинноволновое тепло вверх','Longwave heat upward',230)+lab(960,360,'Часть переизлучается вниз','Part re-emitted downward',300)
+b+=lab(930,235,'Парниковые газы','H₂O, CO₂, CH₄, N₂O …',260)+lab(600,598,'Земная поверхность поглощает энергию','Earth\'s surface absorbs energy',420)
+b+=T(600,676,'Рост концентрации парниковых газов меняет энергетический баланс; тепло не «запирается» полностью.',16,'#1f3b31',True)+T(600,698,'Higher greenhouse-gas concentrations alter the energy balance; heat is not completely “trapped”.',14,'#52625a')
+svg(n,'ЕСТЕСТВЕННЫЙ И УСИЛЕННЫЙ ПАРНИКОВЫЙ ЭФФЕКТ / NATURAL AND ENHANCED GREENHOUSE EFFECT',D,b,SKY+GR+RK+AH2,note='Парниковые газы распределены в атмосфере, а не образуют отдельный слой. / Greenhouse gases are mixed through the atmosphere, not a separate layer.'); _mv(n)
