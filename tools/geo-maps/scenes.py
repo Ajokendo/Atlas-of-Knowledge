@@ -227,3 +227,25 @@ b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Анатомия 
    ln(1010,662,990,606)+lab(1040,662,'Подножие','Mountain foot',200)+
    lab(760,520,'Относительное превышение','Local relief',270)+ln(625,543,604,520))
 svg('04-4-A-mountain-landscape-bilingual.svg','АНАТОМИЯ ГОРНОГО ЛАНДШАФТА / ANATOMY OF A MOUNTAIN LANDSCAPE','Двуязычный профиль горного ландшафта с вершиной, гребнем, перевалом, склоном, долиной, подножием и относительным превышением. / Bilingual mountain profile showing summit, ridge, pass, slope, valley, mountain foot and local relief.',b,SKY+GR+RK,note='Условный профиль: формы и их взаимное положение схематизированы; высоты не заданы. / Conceptual profile: landforms and their relationships are schematic; no elevations are specified.')
+
+# ---------- 10. Глубинная циркуляция ----------
+AH2='<marker id="ah2" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="30" markerHeight="30" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>'
+OC='<linearGradient id="oc" x2="0" y2="1"><stop stop-color="#bfe3ee"/><stop offset=".5" stop-color="#5fa6c4"/><stop offset="1" stop-color="#1f4f78"/></linearGradient>'
+def arr(d,col,w=12): return '<path d="%s" fill="none" stroke="%s" stroke-width="12" stroke-linecap="round" marker-end="url(#ah2)"/>'%(d,col)
+b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Глубинная океаническая циркуляция','Deep-ocean circulation')+
+   '<rect x="60" y="150" width="1080" height="500" rx="22" fill="url(#oc)"/>'+
+   '<path d="M60 150 H1140" stroke="#2f7ca0" stroke-width="4"/>'+
+   '<path d="M930 150 L960 112 L990 150Z M1000 150 L1040 100 L1085 150Z" fill="#f2f9fc" stroke="#cfe6ee" stroke-width="2"/>'+
+   arr('M150 205 C400 175 700 175 930 215','#e0643a',16)+
+   arr('M1060 230 C1100 300 1100 380 1060 450','#e8f4fa',14)+
+   arr('M1040 520 C800 580 450 590 190 540','#cfe8f4',14)+
+   arr('M130 520 C100 440 100 330 140 250','#e8f4fa',14)+
+   lab(240,118,'Низкие широты','Lower latitudes',230)+lab(1010,118,'Высокие широты','High latitudes',230)+
+   lab(520,118,'Поверхность океана','Ocean surface',230)+
+   lab(520,255,'Тёплая поверхностная вода','Warm surface water — transports heat poleward',380)+
+   lab(800,118,'Морской лёд','Sea ice',150)+
+   lab(820,330,'Соль остаётся в воде при образовании льда','Salt remains in seawater as sea ice forms',380)+
+   lab(950,455,'Охлаждение','Cooling',160)+lab(950,540,'Рост плотности','Increasing density',190)+
+   lab(260,380,'Апвеллинг и перемешивание','Upwelling and mixing',270)+
+   lab(620,630,'Холодная плотная глубинная вода','Cold, dense deep water — spreads and mixes',400))
+svg('06-7-A-deep-ocean-circulation-schematic-bilingual.svg','ГЛУБИННАЯ ОКЕАНИЧЕСКАЯ ЦИРКУЛЯЦИЯ / DEEP-OCEAN CIRCULATION','Концептуальная схема: тёплая поверхностная вода идёт к высоким широтам, охлаждается и уплотняется, опускается и возвращается глубинным потоком; апвеллинг замыкает цикл. / Conceptual diagram: warm surface water flows poleward, cools and densifies, sinks and returns as deep flow; upwelling completes the loop.',b,SKY+OC+AH2,note='Упрощение: реальные пути глубинных вод разветвлены. / Simplification: real deep-water pathways branch and mix in different regions.')

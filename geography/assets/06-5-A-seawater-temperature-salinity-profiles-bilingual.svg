@@ -3,7 +3,7 @@
 <desc id="desc">Двуязычная качественная схема типичных вертикальных профилей температуры и солёности в субтропическом, умеренном и полярном океанических районах. Глубина увеличивается вниз. Показаны не численные измерения, а обобщённые формы профилей; реальные значения зависят от бассейна, сезона, водных масс и широты. / Bilingual qualitative diagram of typical vertical temperature and salinity profiles in subtropical, temperate and polar ocean regions. Depth increases downward. Curves are generalized patterns, not numerical observations; actual values vary with basin, season, water masses and latitude.</desc>
 <defs>
 <style>
-.h{font:700 28px Arial,sans-serif;fill:#17324a}.sub{font:600 21px Arial,sans-serif;fill:#17324a}.axis{font:18px Arial,sans-serif;fill:#29485a}.note{font:17px Arial,sans-serif;fill:#29485a}.grid{stroke:#c5d2d9;stroke-width:1.5;stroke-dasharray:5 6}.axisline{stroke:#29485a;stroke-width:2.5}.curve{fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.legend{font:19px Arial,sans-serif;fill:#17324a}
+.h{font:700 28px Arial,sans-serif;fill:#17324a}.sub{font:600 21px Arial,sans-serif;fill:#17324a}.axis{font:18px Arial,sans-serif;fill:#29485a}.note{font:17px Arial,sans-serif;fill:#29485a}.grid{fill:none;stroke:#c5d2d9;stroke-width:1.5;stroke-dasharray:5 6}.axisline{fill:none;stroke:#29485a;stroke-width:2.5}.curve{fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.legend{font:19px Arial,sans-serif;fill:#17324a}
 </style>
 </defs>
 <rect width="1600" height="1120" fill="#f5f8fa"/>
