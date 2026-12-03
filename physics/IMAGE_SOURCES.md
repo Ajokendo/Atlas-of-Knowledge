@@ -403,3 +403,21 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | 24 | `physics/images/photos/kurpsai-dam.jpg` | Kurpsai Hydropower Station | Firespeaker | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kurpsai_Dam_GES.jpg |
 | 43 | `physics/images/photos/milky-way-son-kol.jpg` | The Milky Way above Song-Kul | Benjamin Goetzinger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Milky_way,_Lake_Son_Kol,_Kyrgyzstan.jpg |
 | 11 | `physics/images/photos/inylchek-merzbacher.jpg` | Inylchek Glacier and Lake Merzbacher | Julia Neelmeijer | CC BY-SA 3.0 DE | https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg |
+
+
+## Фото глав 50–52 физики (03.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Главы 50–52: иллюстрации явлений, кыргызстанских кадров с нужными свойствами не найдено.
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 50 | `physics/images/photos/steam-cylinder.jpg` | The cylinder of a steam locomotive | 韋駄天狗 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cylinder_of_Steam_locomotive.JPG |
+| 51 | `physics/images/photos/soap-bubble-film.jpg` | A soap bubble | Pksois23 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Thin_Film_Interference_Soap_Bubble.jpg |
+| 51 | `physics/images/photos/cd-diffraction.jpg` | A compact disc as a diffraction grating | OlPr | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CD_AsDiffractionGrating.jpg |
+
+
+## Фото глав 50–52 физики (03.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Главы 50–52: иллюстрации явлений, кыргызстанских кадров с нужными свойствами не найдено.
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 52 | `physics/images/photos/electron-microscope.jpg` | A scanning electron microscope | Gannu03 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Scanning_Electron_Microscope_01.jpg |
