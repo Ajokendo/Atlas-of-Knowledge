@@ -249,3 +249,55 @@ b=('<rect width="1200" height="760" fill="url(#sky)"/>'+title('Глубинна�
    lab(260,380,'Апвеллинг и перемешивание','Upwelling and mixing',270)+
    lab(620,630,'Холодная плотная глубинная вода','Cold, dense deep water — spreads and mixes',400))
 svg('06-7-A-deep-ocean-circulation-schematic-bilingual.svg','ГЛУБИННАЯ ОКЕАНИЧЕСКАЯ ЦИРКУЛЯЦИЯ / DEEP-OCEAN CIRCULATION','Концептуальная схема: тёплая поверхностная вода идёт к высоким широтам, охлаждается и уплотняется, опускается и возвращается глубинным потоком; апвеллинг замыкает цикл. / Conceptual diagram: warm surface water flows poleward, cools and densifies, sinks and returns as deep flow; upwelling completes the loop.',b,SKY+OC+AH2,note='Упрощение: реальные пути глубинных вод разветвлены. / Simplification: real deep-water pathways branch and mix in different regions.')
+
+# ---------- 11-13. Схемы из diagrams/ (перенос в конце) ----------
+import re as _re, shutil as _sh, os as _os
+def _old(name):
+    t=open('../../geography/assets/diagrams/'+name,encoding='utf-8').read()
+    d=_re.search(r'<desc id="desc">([^<]*)',t).group(1)
+    return d
+def _mv(name): _sh.move('../../geography/assets/'+name,'../../geography/assets/diagrams/'+name)
+
+# Высотные пояса
+n='19-C-altitudinal-climate-profile-bilingual.svg'; D=_old(n)
+bands=[('Долина','Valley: dry / warm','#efdcb4'),('Горные леса и степи','Montane forest / steppe','#cfe0b9'),('Субальпийский пояс','Subalpine belt','#b9d8c0'),('Альпийский пояс','Alpine belt','#c9dbe6'),('Нивальный','Nival / glacier','#e8eef5')]
+mtn='M40 640 C200 600 300 500 420 400 C500 330 560 260 600 220 C640 260 700 330 780 400 C900 500 1000 600 1160 640 L1160 680 L40 680Z'
+b='<rect width="1200" height="720" fill="url(#sky)"/>'+title('Высотная климатическая поясность','Altitudinal climate belts')
+b+='<path d="%s" fill="url(#rock)"/>'%mtn
+b+='<path d="M420 400 C500 330 560 260 600 220 C640 260 700 330 780 400 C700 380 640 330 600 300 C560 330 480 390 420 400Z" fill="url(#grass)" opacity=".7"/>'
+b+='<path d="M600 220 C570 260 540 290 520 310 C560 300 590 296 600 290 C612 296 650 300 690 312 C660 290 630 260 600 220Z" fill="#fff"/>'
+for i,(ru,en,c) in enumerate(bands):
+    x=40+i*232; b+=('<rect x="%d" y="110" width="212" height="64" rx="14" fill="%s" stroke="#9fb3a5"/>'%(x,c)+T(x+106,140,ru,16,'#1f3b31',True)+T(x+106,160,en,13,'#52625a'))
+anch=[(140,620),(330,470),(480,355),(600,262),(600,226)]
+for i,(ax,ay) in enumerate(anch): b+='<path d="M%d 174 L%d %d" stroke="#6b7c72" stroke-width="2" stroke-dasharray="5 5"/><circle cx="%d" cy="%d" r="5" fill="#2f4f40"/>'%(146+i*232,ax,ay,ax,ay)
+b+='<path d="M120 270 C320 300 520 380 760 470 S1000 560 1090 580" fill="none" stroke="#b9503f" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>'
+b+=lab(900,380,'Температура обычно снижается с высотой','Temperature generally decreases with elevation',380)
+svg(n,'ВЫСОТНАЯ КЛИМАТИЧЕСКАЯ ПОЯСНОСТЬ / ALTITUDINAL CLIMATE BELTS',D,b,SKY+GR+RK,note='Схема не задаёт фиксированные высотные границы: они меняются по региону, экспозиции и влажности. / No fixed elevation limits are implied; belts vary by region, aspect and moisture.'); _mv(n)
+
+# GLOF
+n='20-F-glof-risk-pathway-bilingual.svg'; D=_old(n)
+b='<rect width="1200" height="720" fill="url(#sky)"/>'+title('Прорыв ледникового озера: путь риска','Glacial-lake outburst: risk pathway')
+for i,(ru,en) in enumerate([('Опасность','Dam failure and flood wave'),('Путь потока','Valley and channel'),('Экспозиция и уязвимость','Exposure and vulnerability')]):
+    x=40+i*390; b+=lab(x+185,66,ru,['Hazard: ','Flow path: ',''][i]+en,340)
+b+='<path d="M40 640 L40 330 C120 290 200 230 300 200 C360 180 400 190 440 230 C520 300 600 400 700 470 C820 540 960 560 1160 600 L1160 680 L40 680Z" fill="url(#rock)"/>'
+b+='<path d="M180 330 C220 280 300 250 380 250 C430 250 450 270 460 290 L400 330 C330 360 230 360 180 330Z" fill="url(#water)" stroke="#2f7ca0" stroke-width="3"/>'
+b+='<path d="M440 262 L470 250 L520 300 L496 316Z" fill="#8c7f6c"/>'
+b+='<path d="M480 300 C560 360 640 440 760 500 C860 550 960 570 1100 596" fill="none" stroke="#3f8fc0" stroke-width="12" stroke-linecap="round" opacity=".8" stroke-dasharray="2 16"/>'
+b+='<path d="M880 590 C940 540 1040 540 1120 590Z" fill="#d9b97a"/>'
+b+=house(990,598)+house(1060,604)+tree(900,590,.8)
+b+=lab(320,150,'Озеро','Lake',140)+ln(320,196,320,300)+lab(560,220,'Моренная плотина','Moraine dam',230)+ln(540,262,490,294)
+b+=lab(800,420,'Возможная волна','Potential flood wave',250)+ln(800,466,760,500)
+b+=lab(960,500,'Поселения и дороги ниже по течению','Downstream settlements and roads',380)+ln(1010,546,1020,566)
+svg(n,'ПРОРЫВ ЛЕДНИКОВОГО ОЗЕРА: ПУТЬ РИСКА / GLACIAL-LAKE OUTBURST: RISK PATHWAY',D,b,SKY+GR+RK+WT+AH,note='Для оценки конкретного озера нужны обследование плотины, моделирование потока и данные об объектах. / A specific assessment requires dam surveys, flow modelling and asset data.'); _mv(n)
+
+# Водный баланс
+n='20-H-catchment-water-balance-bilingual.svg'; D=_old(n)
+b='<rect width="1200" height="700" fill="url(#sky)"/>'+title('Водный баланс водосбора','Catchment water balance')
+b+='<path d="M60 600 L60 470 C140 400 230 330 300 330 C360 330 400 380 450 380 C520 380 580 290 660 270 C740 250 800 330 880 390 C960 450 1040 470 1140 480 L1140 640 L60 640Z" fill="url(#rock)"/>'
+b+='<path d="M60 470 C140 400 230 330 300 330 C360 330 400 380 450 380 C520 380 580 290 660 270 C740 250 800 330 880 390 C960 450 1040 470 1140 480 L1140 640 L60 640Z" fill="url(#grass)" opacity=".5"/>'
+b+='<path d="M600 290 C630 270 690 270 720 290 C700 300 640 300 600 290Z" fill="#fff"/>'
+b+=arr('M420 200 L430 330','#3b82a0')+arr('M240 360 C220 300 220 250 250 190','#6aa36f')+arr('M820 420 C900 470 1000 500 1120 500','#3f8fc0')+arr('M760 520 C860 560 1000 570 1120 570','#6f94ad')
+b+=lab(520,170,'Осадки','Precipitation (P)',220)+lab(250,140,'Эвапотранспирация','Evapotranspiration (ET)',270)
+b+=lab(960,440,'Поверхностный сток','Surface runoff',230)+lab(940,625,'Подземный сток','Groundwater runoff',230)
+b+=lab(500,500,'Запасы','Snow • glacier • soil • lake',250)+lab(250,660,'P = ET + Q + ΔS','',250)
+svg(n,'ВОДНЫЙ БАЛАНС ВОДОСБОРА / CATCHMENT WATER BALANCE',D,b,SKY+GR+RK+WT+AH2,note='Упрощённая модель закрытого бассейна; водозаборы и переброски требуют дополнительных членов. / Simplified closed-catchment model; abstractions need extra terms.'); _mv(n)
