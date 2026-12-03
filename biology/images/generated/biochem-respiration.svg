@@ -39,14 +39,14 @@
 <!-- Inner membrane band -->
 <rect x="105" y="455" width="990" height="95" rx="38" fill="#f1cda8" stroke="#b8793e" stroke-width="3"></rect>
 <path d="M125 480H1075M125 525H1075" stroke="#a85f35" stroke-width="8" stroke-linecap="round"></path>
-<text x="600" y="442" text-anchor="middle" class="small">Внутренняя мембрана митохондрии / Inner mitochondrial membrane</text>
+<text x="700" y="628" text-anchor="middle" class="small">Внутренняя мембрана</text><text x="700" y="648" text-anchor="middle" class="small">Inner mitochondrial membrane</text>
 
 <!-- ETC complexes -->
 <rect x="220" y="455" width="78" height="95" rx="18" class="protein"></rect>
 <rect x="365" y="455" width="78" height="95" rx="18" class="protein"></rect>
 <rect x="510" y="455" width="78" height="95" rx="18" class="protein"></rect>
-<text x="110" y="420" class="tiny">Дыхательная цепь</text>
-<text x="110" y="440" class="tiny">Electron transport chain</text>
+<text x="100" y="422" class="tiny">Дыхательная цепь</text>
+<text x="100" y="440" class="tiny">Electron transport chain</text>
 <path d="M260 675V565" class="pflow"></path><path d="M405 675V565" class="pflow"></path><path d="M550 675V565" class="pflow"></path>
 <text x="260" y="590" text-anchor="middle" class="small">H⁺</text>
 <text x="405" y="590" text-anchor="middle" class="small">H⁺</text>
@@ -69,15 +69,15 @@
 <rect x="95" y="690" width="390" height="155" rx="20" class="card"></rect>
 <text x="290" y="725" text-anchor="middle" class="head" style="font-size:21px">Окисление пирувата</text>
 <text x="290" y="750" text-anchor="middle" class="head" style="font-size:21px">Pyruvate oxidation</text>
-<text x="290" y="786" text-anchor="middle" class="txt" style="font-size:17px">Пируват → ацетил-КоА + CO₂ + NADH</text>
-<text x="290" y="813" text-anchor="middle" class="small" style="font-size:17px">Pyruvate → acetyl-CoA + CO₂ + NADH</text>
+<text x="290" y="778" text-anchor="middle" class="txt" style="font-size:17px">Пируват → ацетил-КоА + CO₂ + NADH</text>
+<text x="290" y="800" text-anchor="middle" class="small" style="font-size:17px">Pyruvate → acetyl-CoA + CO₂ + NADH</text>
 <rect x="535" y="690" width="390" height="155" rx="20" class="card"></rect>
 <text x="730" y="725" text-anchor="middle" class="head" style="font-size:21px">Цикл лимонной кислоты</text>
 <text x="730" y="750" text-anchor="middle" class="head" style="font-size:21px">Citric acid cycle</text>
-<text x="730" y="786" text-anchor="middle" class="txt" style="font-size:17px">Ацетил-КоА → CO₂</text>
-<text x="730" y="813" text-anchor="middle" class="small" style="font-size:17px">Acetyl-CoA → CO₂</text>
-<text x="730" y="824" text-anchor="middle" class="tiny">Здесь образуются NADH, FADH₂ и GTP/АТФ</text>
-<text x="730" y="841" text-anchor="middle" class="tiny">NADH, FADH₂ and GTP/ATP are produced here</text>
+<text x="730" y="778" text-anchor="middle" class="txt" style="font-size:17px">Ацетил-КоА → CO₂</text>
+<text x="730" y="800" text-anchor="middle" class="small" style="font-size:17px">Acetyl-CoA → CO₂</text>
+<text x="730" y="820" text-anchor="middle" class="tiny">Здесь образуются NADH, FADH₂ и GTP/АТФ</text>
+<text x="730" y="836" text-anchor="middle" class="tiny">NADH, FADH₂ and GTP/ATP are produced here</text>
 
 <!-- ATP and oxygen output -->
 <path d="M910 720H1000" class="arrow"></path>
