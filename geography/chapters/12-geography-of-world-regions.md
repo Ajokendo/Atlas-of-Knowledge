@@ -78,9 +78,9 @@ A region should not be reduced to a single stereotype. Differences within a regi
 
 ## 12.3. Африка / Africa
 
-![Физический рельеф Африки с учебными метками природных областей и горных систем; основные реки указаны в легенде / Physical relief of Africa with teaching markers for natural regions and mountain systems; major rivers are named in the key](../assets/diagrams/12-A-africa-physical-map-bilingual.svg)
+![Контурная карта Африки с учебными метками природных областей и горных систем; основные реки указаны в легенде / Outline map of Africa with teaching markers for natural regions and mountain systems; major rivers are named in the key](../assets/diagrams/12-A-africa-physical-map-bilingual.svg)
 
-*Основа рельефа и батиметрии: Atlas Abierto (2026), CC BY 4.0; исходные данные — ETOPO 2022 (NOAA NCEI, public domain) и Natural Earth (public domain). Изменения: добавлены двуязычные учебные подписи и ориентировочные метки; они не являются точной геопривязкой. / Relief and bathymetry base: Atlas Abierto (2026), CC BY 4.0; underlying data: ETOPO 2022 (NOAA NCEI, public domain) and Natural Earth (public domain). Changes: bilingual teaching labels and approximate markers added; they are not precise georeferencing.*
+*Контуры, реки и озёра: Natural Earth (общественное достояние). Метки добавлены для учебной ориентации; положение приблизительное, это не точная геопривязка. / Outlines, rivers and lakes: Natural Earth (public domain). Labels added for teaching orientation; positions are approximate, not precise georeferencing.*
 
 <text>Африка — второй по площади материк и второй по численности населения континент; она включает чрезвычайно разнообразные природные и общественные системы. В учебных региональных схемах часто выделяют Северную, Западную, Центральную, Восточную и Южную Африку, однако состав субрегионов может различаться. В UN M49 используется иная статистическая схема: Северная Африка и Африка к югу от Сахары; последняя делится на Восточную, Среднюю, Южную и Западную Африку.</text>
 
@@ -177,9 +177,9 @@ Important issues include energy security, climate adaptation, migration manageme
 
 *Эверест и Гималаи, Азия. Фото: Vyacheslav Argenberg, CC BY 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg) / Everest and the Himalayas, Asia. Photo: Vyacheslav Argenberg, CC BY 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg).*
 
-![Макрорегионы Азии и рельеф: Западная, Центральная, Южная, Восточная и Юго-Восточная Азия / Asia's macro-regions and relief: West, Central, South, East and Southeast Asia](../assets/diagrams/12-B-asia-macroregions-map-bilingual.svg)
+![Макрорегионы Азии: Западная, Центральная, Южная, Восточная и Юго-Восточная Азия / Asia's macro-regions: West, Central, South, East and Southeast Asia](../assets/diagrams/12-B-asia-macroregions-map-bilingual.svg)
 
-*Основа: Dou et al. (2018), Figure 1, CC BY 4.0. Границы воспроизводят регионализацию этого исследования, а не официальную карту UN M49; используйте её как один пример макрорегионального деления. / Base: Dou et al. (2018), Figure 1, CC BY 4.0. Boundaries reproduce that study's regionalisation, not an official UN M49 map; use it as one example of macro-regional division.*
+*Контуры: Natural Earth (общественное достояние). Деление на пять макрорегионов — по подрегионам геосхемы ООН и условно; в других источниках границы проводят иначе. / Outlines: Natural Earth (public domain). The five macro-regions follow UN geoscheme subregions and are conventional; other sources draw the boundaries differently.*
 
 Азия — крупнейшая часть света по площади и численности населения. Она простирается от арктических побережий до экваториальных островов и включает огромный диапазон климатов, рельефов, языков, религий, политических систем и уровней экономического развития.
 
@@ -200,7 +200,7 @@ Important issues include energy security, climate adaptation, migration manageme
 Ключевые вопросы — обеспечение продовольствием и водой, загрязнение воздуха, урбанизация, климатические риски, энергетический переход, старение в одних странах и быстрый рост молодого населения в других. Трансграничные речные бассейны требуют координации между государствами, а густонаселённые прибрежные районы особенно уязвимы к повышению уровня моря и экстремальным погодным явлениям.
 
 **Рисунок 12.3 / Figure 12.3 — Макрорегионы Азии и рельефная основа / Asia's macro-regions and relief base.**  
-Текущая схема воспроизводит пять регионов и границы из Dou et al. (2018), а не UN M49. Рельеф служит пространственным фоном; отдельные горные системы, речные бассейны и природные зоны объясняются в тексте и не должны считаться полностью подписанными на карте. / The current diagram reproduces the five regions and boundaries used by Dou et al. (2018), not UN M49. Relief provides spatial context; individual mountain systems, river basins and natural zones are explained in the text and should not be assumed to be fully labelled on the map.
+Схема показывает пять макрорегионов по подрегионам геосхемы ООН в данных Natural Earth; это один из возможных вариантов деления. Рельеф на ней не показан: горные системы и речные бассейны объясняются в тексте. / The diagram shows five macro-regions after UN geoscheme subregions in Natural Earth data; this is one possible division. Relief is not shown: mountain systems and river basins are explained in the text.
 
 
 Asia is the largest continent by area and population. It extends from Arctic coasts to equatorial islands and includes an enormous range of climates, landforms, languages, religions, political systems and levels of economic development.

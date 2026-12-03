@@ -1599,3 +1599,6 @@ Wikimedia Commons, лицензия и автор — с карточки фай
 | `assets/photos/14-gps-receiver.jpg` | [GPS P1150832.JPG](https://commons.wikimedia.org/wiki/File:GPS_P1150832.JPG) | David Monniaux | CC BY-SA 3.0 | — |
 | `assets/photos/14-drone-survey.jpg` | [USGS Team Flies Drones for Oregon BLM Forestry Research (14757976186).jpg](https://commons.wikimedia.org/wiki/File:USGS_Team_Flies_Drones_for_Oregon_BLM_Forestry_Research_%2814757976186%29.jpg) | Bureau of Land Management Oregon and Washington | Public domain | — |
 | `assets/photos/14-total-station.jpg` | [Surveying with total station 03.jpg](https://commons.wikimedia.org/wiki/File:Surveying_with_total_station_03.jpg) | Indrajit Das | CC BY-SA 4.0 | — |
+
+## 12-A, 12-B — замена (03.12.2026)
+Карты 12-A (Африка) и 12-B (макрорегионы Азии) раньше ссылались на внешние файлы Wikimedia Commons (хотлинк в SVG, который браузер не загружает в `<img>`). Заменены нашими картами по данным Natural Earth (общественное достояние); скрипт `tools/geo-maps/m7.py`. Atlas Abierto и Dou et al. (2018) больше не используются.
