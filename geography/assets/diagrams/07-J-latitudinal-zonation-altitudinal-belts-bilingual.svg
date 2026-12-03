@@ -49,12 +49,12 @@
 <text x="1145" y="590" font-family="Arial,sans-serif" font-size="17" fill="#28485a">Высота растёт</text>
 <text x="1145" y="613" font-family="Arial,sans-serif" font-size="17" fill="#28485a">Elevation increases</text>
 <g font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#17384d">
- <text x="120" y="820">Подножие / Foothills</text>
- <text x="310" y="700">Горные леса</text><text x="310" y="721">Montane forests</text>
- <text x="575" y="620">Субальпийские</text><text x="575" y="642">луга / Subalpine meadows</text>
- <text x="790" y="565">Альпийские луга</text><text x="790" y="587">Alpine meadows</text>
- <text x="965" y="655">Нивальная зона</text><text x="965" y="677">Nival zone</text>
+ <text x="120" y="810">Подножие / Foothills</text>
+ <text x="300" y="655" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Горные леса</text><text x="300" y="676" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Montane forests</text>
+ <text x="575" y="618" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Субальпийские луга</text><text x="575" y="640" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Subalpine meadows</text>
+ <text x="790" y="565" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Альпийские луга</text><text x="790" y="587" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Alpine meadows</text>
+ <text x="965" y="655" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Нивальная зона</text><text x="965" y="677" style="paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round">Nival zone</text>
 </g>
-<text x="700" y="830" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526c79">Схема концептуальная, не в масштабе; границы поясов переходные. / Conceptual, not to scale; belt boundaries are transitional.</text>
+<text x="700" y="834" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526c79">Схема концептуальная, не в масштабе; границы поясов переходные. / Conceptual, not to scale; belt boundaries are transitional.</text>
 <text x="700" y="878" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#647b87">Atlas of Knowledge • Учебная схема / Teaching diagram • No fixed altitude thresholds are implied.</text>
 </svg>

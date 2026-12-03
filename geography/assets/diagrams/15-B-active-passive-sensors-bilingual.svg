@@ -7,8 +7,8 @@
 <rect x="55" y="100" width="520" height="470" rx="20" class="panel"></rect><rect x="625" y="100" width="520" height="470" rx="20" class="panel"></rect>
 <text x="315" y="150" text-anchor="middle" class="h">Пассивные сенсоры / Passive</text>
 <circle cx="160" cy="240" r="42" fill="#f6d57e" stroke="#d29a35" stroke-width="3"></circle><path d="M160 185v-20 M160 315v-20 M105 240H85 M235 240h-20" stroke="#d29a35" stroke-width="4"></path>
-<path d="M210 250 L380 390" class="sun"></path><text x="270" y="285" class="s">Отражённый свет / Reflected light</text>
-<path d="M410 380 L420 210" class="rad"></path><text x="430" y="275" class="s">Тепловое излучение / Thermal emission</text>
+<path d="M210 250 L380 390" class="sun"></path><text x="235" y="205" class="s" textLength="285" lengthAdjust="spacingAndGlyphs">Отражённый свет / Reflected light</text>
+<path d="M410 385 L418 300" class="rad"></path><text x="235" y="233" class="s" textLength="285" lengthAdjust="spacingAndGlyphs">Тепловое излучение / Thermal emission</text>
 <rect x="125" y="390" width="320" height="65" rx="12" fill="#dce8d2" stroke="#68835d" stroke-width="2"></rect><text x="285" y="430" text-anchor="middle" class="t">Поверхность / Surface</text>
 <text x="315" y="510" text-anchor="middle" class="s">Оптика • мультиспектральные камеры • тепловые ИК-сенсоры</text><text x="315" y="538" text-anchor="middle" class="s">Optical • multispectral • thermal infrared</text>
 <text x="885" y="150" text-anchor="middle" class="h">Активные сенсоры / Active</text>
