@@ -14,27 +14,27 @@
  </style>
 </defs>
 <rect width="1200" height="1000" rx="24" fill="#fff"></rect>
-<text x="600" y="42" text-anchor="middle" class="title">Клеточное дыхание</text>
-<text x="600" y="74" text-anchor="middle" class="title" style="font-size:25px">Cellular respiration</text>
+<text x="600" y="42" text-anchor="middle" class="title" style="font-size:29px">Клеточное дыхание</text>
+<text x="600" y="74" text-anchor="middle" class="title" style="font-size:29px">Cellular respiration</text>
 
 <!-- Cytosol -->
 <rect x="35" y="100" width="1130" height="190" rx="24" fill="#f3f8fb" stroke="#7d9aaf" stroke-width="3"></rect>
 <text x="70" y="135" class="head">Цитозоль / Cytosol</text>
 <rect x="75" y="155" width="360" height="105" rx="18" class="gly"></rect>
-<text x="255" y="185" text-anchor="middle" class="head">Гликолиз</text>
-<text x="255" y="209" text-anchor="middle" class="head" style="font-size:18px">Glycolysis</text>
-<text x="255" y="235" text-anchor="middle" class="txt">Глюкоза → 2 пирувата</text>
-<text x="255" y="254" text-anchor="middle" class="small">Glucose → 2 pyruvate</text>
+<text x="255" y="185" text-anchor="middle" class="head" style="font-size:19.5px">Гликолиз</text>
+<text x="255" y="209" text-anchor="middle" class="head" style="font-size:19.5px">Glycolysis</text>
+<text x="255" y="235" text-anchor="middle" class="txt" style="font-size:17px">Глюкоза → 2 пирувата</text>
+<text x="255" y="254" text-anchor="middle" class="small" style="font-size:17px">Glucose → 2 pyruvate</text>
 <path d="M435 208H505" class="arrow"></path>
-<text x="550" y="190" class="txt">Пируват поступает в митохондрию</text>
-<text x="550" y="216" class="small">Pyruvate enters the mitochondrion</text>
+<text x="550" y="190" class="txt" style="font-size:17px">Пируват поступает в митохондрию</text>
+<text x="550" y="216" class="small" style="font-size:17px">Pyruvate enters the mitochondrion</text>
 <text x="550" y="250" class="small">Чистый выход гликолиза: 2 АТФ и 2 NADH</text>
 <text x="550" y="270" class="small">Net glycolysis yield: 2 ATP and 2 NADH</text>
 
 <!-- Mitochondrion -->
 <rect x="45" y="325" width="1110" height="600" rx="95" class="matrix"></rect>
-<text x="600" y="365" text-anchor="middle" class="head">Межмембранное пространство</text>
-<text x="600" y="390" text-anchor="middle" class="head" style="font-size:18px">Intermembrane space</text>
+<text x="600" y="365" text-anchor="middle" class="head" style="font-size:21px">Межмембранное пространство</text>
+<text x="600" y="390" text-anchor="middle" class="head" style="font-size:21px">Intermembrane space</text>
 
 <!-- Inner membrane band -->
 <rect x="105" y="455" width="990" height="95" rx="38" fill="#f1cda8" stroke="#b8793e" stroke-width="3"></rect>
@@ -58,24 +58,24 @@
 <rect x="825" y="455" width="86" height="95" rx="22" class="atp"></rect>
 <circle cx="868" cy="445" r="28" class="atp"></circle>
 <path d="M868 410V600" class="pflow"></path>
-<text x="980" y="480" class="head" textLength="106.5" lengthAdjust="spacingAndGlyphs" data-fit="1">АТФ-синтаза</text>
-<text x="980" y="506" class="small">ATP synthase</text>
-<text x="980" y="535" class="small" textLength="106.5" lengthAdjust="spacingAndGlyphs" data-fit="1">H⁺ возвращаются</text>
-<text x="980" y="554" class="tiny">Protons flow back</text>
+<text x="980" y="480" class="head" style="font-size:17px">АТФ-синтаза</text>
+<text x="980" y="506" class="small" style="font-size:17px">ATP synthase</text>
+<text x="980" y="535" class="small" style="font-size:13px">H⁺ возвращаются</text>
+<text x="980" y="554" class="tiny" style="font-size:13px">Protons flow back</text>
 
 <!-- Matrix processes -->
-<text x="75" y="630" class="small">Матрикс митохондрии</text>
-<text x="75" y="650" class="tiny">Mitochondrial matrix</text>
+<text x="75" y="630" class="small" style="font-size:15px">Матрикс митохондрии</text>
+<text x="75" y="650" class="tiny" style="font-size:15px">Mitochondrial matrix</text>
 <rect x="95" y="690" width="390" height="155" rx="20" class="card"></rect>
-<text x="290" y="725" text-anchor="middle" class="head">Окисление пирувата</text>
-<text x="290" y="750" text-anchor="middle" class="head" style="font-size:18px">Pyruvate oxidation</text>
-<text x="290" y="786" text-anchor="middle" class="txt">Пируват → ацетил-КоА + CO₂ + NADH</text>
-<text x="290" y="813" text-anchor="middle" class="small">Pyruvate → acetyl-CoA + CO₂ + NADH</text>
+<text x="290" y="725" text-anchor="middle" class="head" style="font-size:21px">Окисление пирувата</text>
+<text x="290" y="750" text-anchor="middle" class="head" style="font-size:21px">Pyruvate oxidation</text>
+<text x="290" y="786" text-anchor="middle" class="txt" style="font-size:17px">Пируват → ацетил-КоА + CO₂ + NADH</text>
+<text x="290" y="813" text-anchor="middle" class="small" style="font-size:17px">Pyruvate → acetyl-CoA + CO₂ + NADH</text>
 <rect x="535" y="690" width="390" height="155" rx="20" class="card"></rect>
-<text x="730" y="725" text-anchor="middle" class="head">Цикл лимонной кислоты</text>
-<text x="730" y="750" text-anchor="middle" class="head" style="font-size:18px">Citric acid cycle</text>
-<text x="730" y="786" text-anchor="middle" class="txt">Ацетил-КоА → CO₂</text>
-<text x="730" y="813" text-anchor="middle" class="small">Acetyl-CoA → CO₂</text>
+<text x="730" y="725" text-anchor="middle" class="head" style="font-size:21px">Цикл лимонной кислоты</text>
+<text x="730" y="750" text-anchor="middle" class="head" style="font-size:21px">Citric acid cycle</text>
+<text x="730" y="786" text-anchor="middle" class="txt" style="font-size:17px">Ацетил-КоА → CO₂</text>
+<text x="730" y="813" text-anchor="middle" class="small" style="font-size:17px">Acetyl-CoA → CO₂</text>
 <text x="730" y="824" text-anchor="middle" class="tiny">Здесь образуются NADH, FADH₂ и GTP/АТФ</text>
 <text x="730" y="841" text-anchor="middle" class="tiny">NADH, FADH₂ and GTP/ATP are produced here</text>
 

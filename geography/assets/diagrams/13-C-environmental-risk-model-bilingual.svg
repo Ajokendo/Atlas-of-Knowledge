@@ -6,26 +6,26 @@
 <text x="600" y="52" text-anchor="middle" class="h">Риск бедствий: четыре компонента / Disaster risk: four components</text>
 <g>
 <rect x="25" y="135" width="265" height="225" rx="18" class="box"/>
-<text x="157" y="190" text-anchor="middle" class="t">Опасность</text><text x="157" y="222" text-anchor="middle" class="s">Hazard</text>
+<text x="157" y="190" text-anchor="middle" class="t" style="font-size:21px">Опасность</text><text x="157" y="222" text-anchor="middle" class="s" style="font-size:21px">Hazard</text>
 <text x="157" y="275" text-anchor="middle" class="s">Паводок, засуха,</text><text x="157" y="301" text-anchor="middle" class="s">оползень, загрязнение</text>
 <text x="157" y="330" text-anchor="middle" class="s">Flood, drought, landslide</text>
 <text x="157" y="350" text-anchor="middle" class="s">or pollution</text>
 </g>
 <g>
 <rect x="325" y="135" width="265" height="225" rx="18" class="box"/>
-<text x="457" y="190" text-anchor="middle" class="t">Экспозиция</text><text x="457" y="222" text-anchor="middle" class="s">Exposure</text>
+<text x="457" y="190" text-anchor="middle" class="t" style="font-size:21px">Экспозиция</text><text x="457" y="222" text-anchor="middle" class="s" style="font-size:21px">Exposure</text>
 <text x="457" y="275" text-anchor="middle" class="s">Люди, здания,</text><text x="457" y="301" text-anchor="middle" class="s">инфраструктура</text>
 <text x="457" y="330" text-anchor="middle" class="s">People, buildings</text><text x="457" y="350" text-anchor="middle" class="s">and infrastructure</text>
 </g>
 <g>
 <rect x="625" y="135" width="265" height="225" rx="18" class="box"/>
-<text x="757" y="190" text-anchor="middle" class="t">Уязвимость</text><text x="757" y="222" text-anchor="middle" class="s">Vulnerability</text>
+<text x="757" y="190" text-anchor="middle" class="t" style="font-size:21px">Уязвимость</text><text x="757" y="222" text-anchor="middle" class="s" style="font-size:21px">Vulnerability</text>
 <text x="757" y="275" text-anchor="middle" class="s">Чувствительность</text><text x="757" y="301" text-anchor="middle" class="s">и условия ущерба</text>
 <text x="757" y="330" text-anchor="middle" class="s">Susceptibility</text><text x="757" y="350" text-anchor="middle" class="s">and conditions of harm</text>
 </g>
 <g>
 <rect x="925" y="135" width="250" height="225" rx="18" class="box"/>
-<text x="1050" y="190" text-anchor="middle" class="t">Потенциал</text><text x="1050" y="222" text-anchor="middle" class="s">Capacity</text>
+<text x="1050" y="190" text-anchor="middle" class="t" style="font-size:21px">Потенциал</text><text x="1050" y="222" text-anchor="middle" class="s" style="font-size:21px">Capacity</text>
 <text x="1050" y="275" text-anchor="middle" class="s">Предупреждение,</text><text x="1050" y="301" text-anchor="middle" class="s">подготовка, ресурсы</text>
 <text x="1050" y="330" text-anchor="middle" class="s">Warning, preparedness</text><text x="1050" y="350" text-anchor="middle" class="s">and resources</text>
 </g>

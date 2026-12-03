@@ -3,8 +3,8 @@
 <desc id="desc">Сравнительная учебная схема бактерий, архей и эукариот. У бактерий и архей нет оформленного ядра; у эукариот есть ядро и мембранные органеллы. Бактериальная клеточная стенка часто содержит пептидогликан, у архей пептидогликана нет и оболочки разнообразны. Вирусы показаны отдельно, вне доменов клеточной жизни. A teaching comparison of Bacteria, Archaea and Eukarya. Bacteria and Archaea lack a membrane-bound nucleus; eukaryotes have a nucleus and membrane-bound organelles. Bacterial cell walls often contain peptidoglycan; Archaea lack peptidoglycan and have diverse cell coverings. Viruses are shown separately, outside the domains of cellular life.</desc>
 <rect width="1200" height="900" rx="26" fill="#fbfcf8"></rect>
 <g font-family="Arial,sans-serif" fill="#24364b">
-<text x="600" y="58" text-anchor="middle" font-size="32" font-weight="700">ТРИ ДОМЕНА КЛЕТОЧНОЙ ЖИЗНИ</text>
-<text x="600" y="94" text-anchor="middle" font-size="25" font-weight="700">THREE DOMAINS OF CELLULAR LIFE</text>
+<text x="600" y="58" text-anchor="middle" font-weight="700" style="font-size:30.5px">ТРИ ДОМЕНА КЛЕТОЧНОЙ ЖИЗНИ</text>
+<text x="600" y="94" text-anchor="middle" font-weight="700" style="font-size:30.5px">THREE DOMAINS OF CELLULAR LIFE</text>
 <text x="600" y="133" text-anchor="middle" font-size="18">Схема сравнивает общие признаки; внутри каждого домена есть разнообразие</text>
 <text x="600" y="158" text-anchor="middle" font-size="17">Generalised comparison; each domain contains substantial diversity</text>
 </g>
@@ -13,9 +13,9 @@
 <rect x="422" y="190" width="355" height="500" rx="22" fill="#f3efe2" stroke="#aa9258" stroke-width="3"></rect>
 <rect x="809" y="190" width="355" height="500" rx="22" fill="#eeeafa" stroke="#8779aa" stroke-width="3"></rect>
 <g font-size="29" font-weight="700" text-anchor="middle">
-<text x="212" y="235" fill="#315c36">BACTERIA</text><text x="212" y="269" font-size="21" fill="#315c36">БАКТЕРИИ</text>
-<text x="599" y="235" fill="#735c2c">ARCHAEA</text><text x="599" y="269" font-size="21" fill="#735c2c">АРХЕИ</text>
-<text x="986" y="235" fill="#574a7c">EUKARYA</text><text x="986" y="269" font-size="21" fill="#574a7c">ЭУКАРИОТЫ</text>
+<text x="212" y="235" fill="#315c36" style="font-size:27.5px">BACTERIA</text><text x="212" y="269" fill="#315c36" style="font-size:27.5px">БАКТЕРИИ</text>
+<text x="599" y="235" fill="#735c2c" style="font-size:29px">ARCHAEA</text><text x="599" y="269" fill="#735c2c" style="font-size:29px">АРХЕИ</text>
+<text x="986" y="235" fill="#574a7c" style="font-size:22px">EUKARYA</text><text x="986" y="269" fill="#574a7c" style="font-size:22px">ЭУКАРИОТЫ</text>
 </g>
 <!-- bacterial cell -->
 <g transform="translate(95 310)">
@@ -44,9 +44,9 @@
 </g>
 <g font-family="Arial,sans-serif" font-size="18" fill="#29394b">
 <g text-anchor="middle">
-<text x="212" y="500" font-size="22" font-weight="700">Прокариотическая клетка</text><text x="212" y="526">Prokaryotic cell</text>
-<text x="599" y="500" font-size="22" font-weight="700">Прокариотическая клетка</text><text x="599" y="526">Prokaryotic cell</text>
-<text x="986" y="500" font-size="22" font-weight="700">Эукариотическая клетка</text><text x="986" y="526">Eukaryotic cell</text>
+<text x="212" y="500" font-weight="700" style="font-size:22px">Прокариотическая клетка</text><text x="212" y="526" style="font-size:22px">Prokaryotic cell</text>
+<text x="599" y="500" font-weight="700" style="font-size:22px">Прокариотическая клетка</text><text x="599" y="526" style="font-size:22px">Prokaryotic cell</text>
+<text x="986" y="500" font-weight="700" style="font-size:22px">Эукариотическая клетка</text><text x="986" y="526" style="font-size:22px">Eukaryotic cell</text>
 </g>
 <g font-size="18">
 <text x="60" y="570">• Нет оформленного ядра</text><text x="60" y="596">• No membrane-bound nucleus</text><text x="60" y="630">• Стенка часто содержит</text><text x="60" y="654">  пептидогликан / Wall often</text><text x="60" y="678">  contains peptidoglycan</text>
@@ -56,8 +56,8 @@
 </g>
 <rect x="35" y="720" width="1130" height="135" rx="20" fill="#f7eeee" stroke="#b87979" stroke-width="3"></rect>
 <g font-family="Arial,sans-serif" text-anchor="middle">
-<text x="600" y="760" font-size="25" font-weight="700" fill="#763e48">ВИРУСЫ НЕ ОТНОСЯТСЯ К ДОМЕНАМ КЛЕТОЧНОЙ ЖИЗНИ</text>
-<text x="600" y="792" font-size="22" font-weight="700" fill="#763e48">VIRUSES ARE NOT A DOMAIN OF CELLULAR LIFE</text>
+<text x="600" y="760" font-weight="700" fill="#763e48" style="font-size:25px">ВИРУСЫ НЕ ОТНОСЯТСЯ К ДОМЕНАМ КЛЕТОЧНОЙ ЖИЗНИ</text>
+<text x="600" y="792" font-weight="700" fill="#763e48" style="font-size:25px">VIRUSES ARE NOT A DOMAIN OF CELLULAR LIFE</text>
 <text x="600" y="825" font-size="18" fill="#573e45">Вирусы — неклеточные биологические агенты / Viruses are acellular biological agents</text>
 </g>
 </g>

@@ -4,8 +4,8 @@
 <desc id="desc">A project-specific six-stage learning model: ask a question, collect evidence, validate data, analyse spatial relationships, map results, and interpret and communicate findings. The cycle can be repeated. / Авторская шестиступенчатая учебная модель: поставить вопрос, собрать данные, проверить их, проанализировать пространственные связи, представить результаты на карте, интерпретировать и сообщить выводы. Цикл можно повторять.</desc>
 <rect width="900" height="1500" fill="#f7fafc"></rect>
 <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
-<text x="450" y="70" font-size="42" font-weight="700">Geographical research cycle</text>
-<text x="450" y="118" font-size="38" font-weight="700">Цикл географического исследования</text>
+<text x="450" y="70" font-weight="700" style="font-size:38px">Geographical research cycle</text>
+<text x="450" y="118" font-weight="700" style="font-size:38px">Цикл географического исследования</text>
 <text x="450" y="165" font-size="28" fill="#425466">An iterative learning model / Итеративная учебная модель</text>
 <g stroke="#3979a8" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M450 315V345 M430 330L450 355L470 330"></path>

@@ -41,12 +41,12 @@
 <path d="M475 332L450 595" stroke="#7d8d78" stroke-width="2" stroke-dasharray="6 6" fill="none"></path>
 <rect x="620" y="145" width="250" height="76" rx="12" class="panel"></rect><text x="629.2" y="176" class="label" textLength="232.8" lengthAdjust="spacingAndGlyphs" data-fit="1">Арчовые редколесья</text><text x="642" y="202" class="tiny">Juniper woodland</text>
 <path d="M745 221L565 560" stroke="#7d8d78" stroke-width="2" stroke-dasharray="6 6" fill="none"></path>
-<rect x="910" y="170" width="250" height="76" rx="12" class="panel"></rect><text x="932" y="201" class="label">Еловые леса</text><text x="932" y="227" class="tiny">Spruce woodland</text>
+<rect x="910" y="170" width="250" height="76" rx="12" class="panel"></rect><text x="932" y="201" class="label" style="font-size:17.5px">Еловые леса</text><text x="932" y="227" class="tiny" style="font-size:17.5px">Spruce woodland</text>
 <path d="M1030 246L1220 545" stroke="#7d8d78" stroke-width="2" stroke-dasharray="6 6" fill="none"></path>
 <rect x="1190" y="145" width="350" height="76" rx="12" class="panel"></rect><text x="1199.7" y="176" class="label" textLength="332.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Субальпийские и альпийские луга</text><text x="1212" y="202" class="tiny" font-size="8.8" style="font-size: 8.8px;" textLength="120.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Subalpine and alpine meadows</text>
 <path d="M1350 221L970 615" stroke="#7d8d78" stroke-width="2" stroke-dasharray="6 6" fill="none"></path>
 </g>
 <rect x="55" y="785" width="1490" height="80" rx="14" fill="#f7f8f4" stroke="#d6dfd6" stroke-width="2" opacity=".96"></rect>
-<text x="82" y="818" class="sub">Переходы условны: экспозиция склона, влажность, почвы и местный рельеф создают мозаику, а не одинаковые пояса на каждой горе.</text>
-<text x="82" y="846" class="tiny">Transitions are indicative: slope aspect, moisture, soils and local relief create a mosaic, not identical belts on every mountain.</text>
+<text x="82" y="818" class="sub" style="font-size:16px">Переходы условны: экспозиция склона, влажность, почвы и местный рельеф создают мозаику, а не одинаковые пояса на каждой горе.</text>
+<text x="82" y="846" class="tiny" style="font-size:16px">Transitions are indicative: slope aspect, moisture, soils and local relief create a mosaic, not identical belts on every mountain.</text>
 </svg>

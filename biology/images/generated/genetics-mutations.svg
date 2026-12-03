@@ -8,14 +8,14 @@
 <text x="60" y="62" class="head">ГЕНЕТИЧЕСКИЕ МУТАЦИИ / GENETIC MUTATIONS</text>
 <text x="60" y="96" class="sub" textLength="1128.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Изменения последовательности ДНК могут по-разному влиять на белок / DNA sequence changes can affect a protein in different ways</text>
 <rect x="60" y="130" width="1080" height="130" rx="16" class="panel"></rect>
-<text x="88" y="168" class="label">Исходная последовательность / Original sequence</text>
-<text x="88" y="212" class="mono">5′  AUG  |  GCU  |  UUU  |  GGA  3′</text>
+<text x="88" y="168" class="label" style="font-size:19px">Исходная последовательность / Original sequence</text>
+<text x="88" y="212" class="mono" style="font-size:19px">5′  AUG  |  GCU  |  UUU  |  GGA  3′</text>
 <text x="88" y="241" class="aa">Met / Мет — Ala / Ала — Phe / Фен — Gly / Гли</text>
 <g>
 <rect x="60" y="290" width="1080" height="150" rx="16" class="panel"></rect>
 <rect x="60" y="290" width="12" height="150" rx="6" fill="#718d72"></rect>
-<text x="88" y="328" class="label">1 · Замена / Substitution</text>
-<text x="88" y="373" class="mono">5′  AUG  |  GC<tspan fill="#a36a20">C</tspan>  |  UUU  |  GGA  3′</text>
+<text x="88" y="328" class="label" style="font-size:24px">1 · Замена / Substitution</text>
+<text x="88" y="373" class="mono" style="font-size:24px">5′  AUG  |  GC<tspan fill="#a36a20">C</tspan>  |  UUU  |  GGA  3′</text>
 <rect x="445" y="344" width="42" height="39" rx="6" class="changed"></rect>
 <text x="71.1" y="411" class="small" textLength="610.9" lengthAdjust="spacingAndGlyphs" data-fit="1">Один нуклеотид заменён; здесь кодон GCU → GCC, но обе версии кодируют аланин.</text>
 <text x="690" y="411" class="small" textLength="439.8" lengthAdjust="spacingAndGlyphs" data-fit="1">One base changes; GCU → GCC, but both codons encode alanine.</text>
@@ -24,8 +24,8 @@
 <g>
 <rect x="60" y="465" width="1080" height="150" rx="16" class="panel"></rect>
 <rect x="60" y="465" width="12" height="150" rx="6" fill="#b47a2b"></rect>
-<text x="88" y="503" class="label">2 · Вставка / Insertion</text>
-<text x="88" y="548" class="mono">5′  AUG  |  <tspan fill="#a36a20">C</tspan>GC  |  UUU  |  GGA  3′</text>
+<text x="88" y="503" class="label" style="font-size:24px">2 · Вставка / Insertion</text>
+<text x="88" y="548" class="mono" style="font-size:24px">5′  AUG  |  <tspan fill="#a36a20">C</tspan>GC  |  UUU  |  GGA  3′</text>
 <rect x="260" y="519" width="34" height="39" rx="6" class="changed"></rect>
 <text x="88" y="586" class="small">Добавлен один нуклеотид; рамка считывания после места вставки смещается.</text>
 <text x="690" y="586" class="small">One base is added; the reading frame shifts downstream.</text>
@@ -34,8 +34,8 @@
 <g>
 <rect x="60" y="640" width="1080" height="150" rx="16" class="panel"></rect>
 <rect x="60" y="640" width="12" height="150" rx="6" fill="#9b6b8c"></rect>
-<text x="88" y="678" class="label">3 · Делеция / Deletion</text>
-<text x="88" y="723" class="mono">5′  AUG  |  CUU  |  UGG  |  A…  3′</text>
+<text x="88" y="678" class="label" style="font-size:24px">3 · Делеция / Deletion</text>
+<text x="88" y="723" class="mono" style="font-size:24px">5′  AUG  |  CUU  |  UGG  |  A…  3′</text>
 <rect x="260" y="694" width="34" height="39" rx="6" class="shift"></rect>
 <text x="88" y="761" class="small">Удалён один нуклеотид; последующие кодоны группируются иначе.</text>
 <text x="690" y="761" class="small">One base is removed; downstream codons are regrouped.</text>

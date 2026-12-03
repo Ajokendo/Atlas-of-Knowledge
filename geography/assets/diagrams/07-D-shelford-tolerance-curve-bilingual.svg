@@ -15,11 +15,11 @@
 <path d="M1310 640L1320 650L1310 660 M180 185L190 175L200 185" fill="none" stroke="#17324d" stroke-width="5"></path>
 <path d="M380 650 C445 648 495 625 540 555 C595 470 630 300 750 260 C870 300 905 470 960 555 C1005 625 1055 648 1120 650" fill="none" stroke="#246b83" stroke-width="11" stroke-linecap="round"></path>
 <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
-<text x="285" y="235" font-size="25" font-weight="700">Intolerance</text><text x="285" y="270" font-size="23" textLength="173.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Непереносимость</text>
-<text x="485" y="235" font-size="25" font-weight="700" textLength="193.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Pessimum / stress</text><text x="485" y="270" font-size="22">Пессимум / стресс</text>
-<text x="750" y="220" font-size="28" font-weight="700">Optimum range</text><text x="750" y="258" font-size="25">Область оптимума</text>
-<text x="1015" y="235" font-size="25" font-weight="700" textLength="193.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Pessimum / stress</text><text x="1015" y="270" font-size="22">Пессимум / стресс</text>
-<text x="1215" y="235" font-size="25" font-weight="700">Intolerance</text><text x="1215" y="270" font-size="23" textLength="173.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Непереносимость</text>
+<text x="285" y="235" font-weight="700" style="font-size:20.5px">Intolerance</text><text x="285" y="270" style="font-size:20.5px">Непереносимость</text>
+<text x="485" y="235" font-weight="700" style="font-size:22px">Pessimum / stress</text><text x="485" y="270" style="font-size:22px">Пессимум / стресс</text>
+<text x="750" y="220" font-weight="700" style="font-size:25px">Optimum range</text><text x="750" y="258" style="font-size:25px">Область оптимума</text>
+<text x="1015" y="235" font-weight="700" style="font-size:22px">Pessimum / stress</text><text x="1015" y="270" style="font-size:22px">Пессимум / стресс</text>
+<text x="1215" y="235" font-weight="700" style="font-size:20.5px">Intolerance</text><text x="1215" y="270" style="font-size:20.5px">Непереносимость</text>
 </g>
 <g stroke="#17324d" stroke-width="3" fill="none">
 <path d="M380 675V700 M1120 675V700"></path><path d="M590 675V700 M910 675V700"></path>

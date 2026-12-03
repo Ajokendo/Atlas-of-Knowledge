@@ -2,8 +2,8 @@
 <title id="title">Цифровая модель рельефа, уклон и экспозиция / Digital elevation model, slope and aspect</title>
 <desc id="desc">Три учебные панели показывают условную модель высот, карту крутизны склонов и карту направлений склонов. Цвета условны; точность зависит от исходного DEM / Three educational panels show a conceptual elevation model, slope map and aspect map. Colours are illustrative; accuracy depends on the source DEM.</desc>
 <rect width="1200" height="720" fill="#f7f8fa"></rect>
-<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172b4d">Цифровая модель рельефа и производные карты</text>
-<text x="600" y="79" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#425466">Digital elevation model and derived terrain maps</text>
+<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#172b4d" style="font-size:27px">Цифровая модель рельефа и производные карты</text>
+<text x="600" y="79" text-anchor="middle" font-family="Arial,sans-serif" fill="#425466" style="font-size:27px">Digital elevation model and derived terrain maps</text>
 <g font-family="Arial,sans-serif">
 <rect x="35" y="112" width="360" height="480" rx="16" fill="#fff" stroke="#c7d0da" stroke-width="2"></rect>
 <rect x="420" y="112" width="360" height="480" rx="16" fill="#fff" stroke="#c7d0da" stroke-width="2"></rect>

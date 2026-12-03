@@ -20,24 +20,24 @@
 <path d="M0 215 H1600" stroke="#176b91" stroke-width="4"></path>
 <text x="120" y="145" class="label">Материк / Continent</text>
 <path d="M180 155 L180 178" class="call"></path>
-<text x="360" y="290" class="label" text-anchor="middle">Шельф / Shelf</text>
+<text x="360" y="290" class="label" text-anchor="middle" style="font-size:18px">Шельф / Shelf</text>
 <text x="360" y="320" class="sub" text-anchor="middle">затопленная окраина материка</text>
-<text x="360" y="345" class="sub" text-anchor="middle">submerged continental margin</text>
+<text x="360" y="345" class="sub" text-anchor="middle" style="font-size:18px">submerged continental margin</text>
 <path d="M390 270 L440 218" class="call"></path><circle cx="440" cy="218" r="5" class="dot"></circle>
-<text x="590" y="390" class="label" text-anchor="middle">Материковый склон</text>
-<text x="590" y="418" class="sub" text-anchor="middle">Continental slope</text>
+<text x="590" y="390" class="label" text-anchor="middle" style="font-size:23px">Материковый склон</text>
+<text x="590" y="418" class="sub" text-anchor="middle" style="font-size:23px">Continental slope</text>
 <path d="M610 425 L630 465" class="call"></path><circle cx="630" cy="465" r="5" class="dot"></circle>
-<text x="760" y="640" class="label" text-anchor="middle">Материковое подножие</text>
-<text x="760" y="668" class="sub" text-anchor="middle">Continental rise</text>
+<text x="760" y="640" class="label" text-anchor="middle" style="font-size:23px">Материковое подножие</text>
+<text x="760" y="668" class="sub" text-anchor="middle" style="font-size:23px">Continental rise</text>
 <path d="M760 615 L790 550" class="call"></path><circle cx="790" cy="550" r="5" class="dot"></circle>
-<text x="930" y="715" class="label" text-anchor="middle">Абиссальная равнина</text>
-<text x="930" y="743" class="sub" text-anchor="middle">Abyssal plain</text>
+<text x="930" y="715" class="label" text-anchor="middle" style="font-size:23px">Абиссальная равнина</text>
+<text x="930" y="743" class="sub" text-anchor="middle" style="font-size:23px">Abyssal plain</text>
 <path d="M930 685 L930 550" class="call"></path><circle cx="930" cy="550" r="5" class="dot"></circle>
-<text x="1120" y="300" class="label" text-anchor="middle">Срединно-океанический хребет</text>
-<text x="1120" y="328" class="sub" text-anchor="middle">Mid-ocean ridge</text>
+<text x="1120" y="300" class="label" text-anchor="middle" style="font-size:23px">Срединно-океанический хребет</text>
+<text x="1120" y="328" class="sub" text-anchor="middle" style="font-size:23px">Mid-ocean ridge</text>
 <path d="M1120 340 L1125 395" class="call"></path><circle cx="1125" cy="395" r="5" class="dot"></circle>
-<text x="1450" y="830" class="label" text-anchor="middle">Глубоководный желоб</text>
-<text x="1450" y="858" class="sub" text-anchor="middle">Deep-sea trench</text>
+<text x="1450" y="830" class="label" text-anchor="middle" style="font-size:23px">Глубоководный желоб</text>
+<text x="1450" y="858" class="sub" text-anchor="middle" style="font-size:23px">Deep-sea trench</text>
 <path d="M1450 800 L1440 765" class="call"></path><circle cx="1440" cy="765" r="5" class="dot"></circle>
 <text x="800" y="105" class="sub" text-anchor="middle">Уровень моря / Sea level</text>
 <path d="M800 115 V210" stroke="#176b91" stroke-width="2" stroke-dasharray="7 6"></path>

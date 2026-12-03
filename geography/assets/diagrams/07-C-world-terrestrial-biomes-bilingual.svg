@@ -2,8 +2,8 @@
 <title id="title">Наземные биомы мира — RESOLVE Ecoregions 2017 / World terrestrial biomes — RESOLVE Ecoregions 2017</title>
 <desc id="desc">Simplified teaching map of 845 classified terrestrial ecoregions grouped into 14 biomes; the single N/A biome record is excluded. Русская и английская легенды приведены справа. Границы являются классификационными, а не политическими.</desc>
 <rect width="100%" height="100%" fill="#f5f8fa"/>
-<text x="60" y="38" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#183044">Наземные биомы мира — RESOLVE Ecoregions 2017</text>
-<text x="60" y="68" font-family="Arial,sans-serif" font-size="19" fill="#355166">World terrestrial biomes — RESOLVE Ecoregions 2017</text>
+<text x="60" y="38" font-family="Arial,sans-serif" font-weight="bold" fill="#183044" style="font-size:23px">Наземные биомы мира — RESOLVE Ecoregions 2017</text>
+<text x="60" y="68" font-family="Arial,sans-serif" fill="#355166" style="font-size:23px">World terrestrial biomes — RESOLVE Ecoregions 2017</text>
 <rect x="55" y="55" width="1260" height="760" fill="#e8f1f4" stroke="#647b87" stroke-width="1.5"/>
 <path d="M265.0,55 V815" stroke="#c8d5da" stroke-width="1" stroke-dasharray="4 6"/>
 <path d="M475.0,55 V815" stroke="#c8d5da" stroke-width="1" stroke-dasharray="4 6"/>
@@ -65764,53 +65764,53 @@
 <text x="1270" y="840" font-family="Arial,sans-serif" font-size="15" text-anchor="end" fill="#526773">180°E</text>
 <text x="1325" y="58" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#183044">Легенда / Legend</text>
 <rect x="1325" y="105" width="24" height="24" rx="3" fill="#167a45" stroke="#45545a"/>
-<text x="1361" y="116" font-family="Arial,sans-serif" font-size="12" fill="#183044">Влажные тропические и субтропические широколиственные леса</text>
-<text x="1361" y="134" font-family="Arial,sans-serif" font-size="11" fill="#405966">Tropical &amp; Subtropical Moist Broadleaf Forests</text>
+<text x="1361" y="116" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Влажные тропические и субтропические широколиственные леса</text>
+<text x="1361" y="134" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Tropical &amp; Subtropical Moist Broadleaf Forests</text>
 <rect x="1325" y="153" width="24" height="24" rx="3" fill="#a6a63c" stroke="#45545a"/>
-<text x="1361" y="164" font-family="Arial,sans-serif" font-size="12" fill="#183044">Сухие тропические и субтропические широколиственные леса</text>
-<text x="1361" y="182" font-family="Arial,sans-serif" font-size="11" fill="#405966">Tropical &amp; Subtropical Dry Broadleaf Forests</text>
+<text x="1361" y="164" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Сухие тропические и субтропические широколиственные леса</text>
+<text x="1361" y="182" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Tropical &amp; Subtropical Dry Broadleaf Forests</text>
 <rect x="1325" y="201" width="24" height="24" rx="3" fill="#69a85c" stroke="#45545a"/>
-<text x="1361" y="212" font-family="Arial,sans-serif" font-size="12" fill="#183044">Тропические и субтропические хвойные леса</text>
-<text x="1361" y="230" font-family="Arial,sans-serif" font-size="11" fill="#405966">Tropical &amp; Subtropical Coniferous Forests</text>
+<text x="1361" y="212" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Тропические и субтропические хвойные леса</text>
+<text x="1361" y="230" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Tropical &amp; Subtropical Coniferous Forests</text>
 <rect x="1325" y="249" width="24" height="24" rx="3" fill="#26734d" stroke="#45545a"/>
-<text x="1361" y="260" font-family="Arial,sans-serif" font-size="12" fill="#183044">Умеренные широколиственные и смешанные леса</text>
-<text x="1361" y="278" font-family="Arial,sans-serif" font-size="11" fill="#405966">Temperate Broadleaf &amp; Mixed Forests</text>
+<text x="1361" y="260" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Умеренные широколиственные и смешанные леса</text>
+<text x="1361" y="278" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Temperate Broadleaf &amp; Mixed Forests</text>
 <rect x="1325" y="297" width="24" height="24" rx="3" fill="#7b9b72" stroke="#45545a"/>
-<text x="1361" y="308" font-family="Arial,sans-serif" font-size="12" fill="#183044">Умеренные хвойные леса</text>
-<text x="1361" y="326" font-family="Arial,sans-serif" font-size="11" fill="#405966">Temperate Conifer Forests</text>
+<text x="1361" y="308" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Умеренные хвойные леса</text>
+<text x="1361" y="326" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Temperate Conifer Forests</text>
 <rect x="1325" y="345" width="24" height="24" rx="3" fill="#4f7f9d" stroke="#45545a"/>
-<text x="1361" y="356" font-family="Arial,sans-serif" font-size="12" fill="#183044">Бореальные леса / тайга</text>
-<text x="1361" y="374" font-family="Arial,sans-serif" font-size="11" fill="#405966">Boreal Forests/Taiga</text>
+<text x="1361" y="356" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Бореальные леса / тайга</text>
+<text x="1361" y="374" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Boreal Forests/Taiga</text>
 <rect x="1325" y="393" width="24" height="24" rx="3" fill="#d58a32" stroke="#45545a"/>
-<text x="1361" y="404" font-family="Arial,sans-serif" font-size="12" fill="#183044">Тропические и субтропические луга, саванны и кустарники</text>
-<text x="1361" y="422" font-family="Arial,sans-serif" font-size="11" fill="#405966">Tropical &amp; Subtropical Grasslands, Savannas &amp; Shrublands</text>
+<text x="1361" y="404" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Тропические и субтропические луга, саванны и кустарники</text>
+<text x="1361" y="422" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Tropical &amp; Subtropical Grasslands, Savannas &amp; Shrublands</text>
 <rect x="1325" y="441" width="24" height="24" rx="3" fill="#d6bd58" stroke="#45545a"/>
-<text x="1361" y="452" font-family="Arial,sans-serif" font-size="12" fill="#183044">Умеренные луга, саванны и кустарники</text>
-<text x="1361" y="470" font-family="Arial,sans-serif" font-size="11" fill="#405966">Temperate Grasslands, Savannas &amp; Shrublands</text>
+<text x="1361" y="452" font-family="Arial,sans-serif" fill="#183044" style="font-size:11px">Умеренные луга, саванны и кустарники</text>
+<text x="1361" y="470" font-family="Arial,sans-serif" fill="#405966" style="font-size:11px">Temperate Grasslands, Savannas &amp; Shrublands</text>
 <rect x="1325" y="489" width="24" height="24" rx="3" fill="#7bb7c8" stroke="#45545a"/>
-<text x="1361" y="500" font-family="Arial,sans-serif" font-size="12" fill="#183044">Затопляемые луга и саванны</text>
-<text x="1361" y="518" font-family="Arial,sans-serif" font-size="11" fill="#405966">Flooded Grasslands &amp; Savannas</text>
+<text x="1361" y="500" font-family="Arial,sans-serif" fill="#183044" style="font-size:11px">Затопляемые луга и саванны</text>
+<text x="1361" y="518" font-family="Arial,sans-serif" fill="#405966" style="font-size:11px">Flooded Grasslands &amp; Savannas</text>
 <rect x="1325" y="537" width="24" height="24" rx="3" fill="#b59b70" stroke="#45545a"/>
-<text x="1361" y="548" font-family="Arial,sans-serif" font-size="12" fill="#183044">Горные луга и кустарники</text>
-<text x="1361" y="566" font-family="Arial,sans-serif" font-size="11" fill="#405966">Montane Grasslands &amp; Shrublands</text>
+<text x="1361" y="548" font-family="Arial,sans-serif" fill="#183044" style="font-size:11px">Горные луга и кустарники</text>
+<text x="1361" y="566" font-family="Arial,sans-serif" fill="#405966" style="font-size:11px">Montane Grasslands &amp; Shrublands</text>
 <rect x="1325" y="585" width="24" height="24" rx="3" fill="#9bb7ad" stroke="#45545a"/>
-<text x="1361" y="596" font-family="Arial,sans-serif" font-size="12" fill="#183044">Тундра</text>
-<text x="1361" y="614" font-family="Arial,sans-serif" font-size="11" fill="#405966">Tundra</text>
+<text x="1361" y="596" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Тундра</text>
+<text x="1361" y="614" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Tundra</text>
 <rect x="1325" y="633" width="24" height="24" rx="3" fill="#b66a58" stroke="#45545a"/>
-<text x="1361" y="644" font-family="Arial,sans-serif" font-size="12" fill="#183044">Средиземноморские леса, редколесья и кустарники</text>
-<text x="1361" y="662" font-family="Arial,sans-serif" font-size="11" fill="#405966">Mediterranean Forests, Woodlands &amp; Scrub</text>
+<text x="1361" y="644" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Средиземноморские леса, редколесья и кустарники</text>
+<text x="1361" y="662" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Mediterranean Forests, Woodlands &amp; Scrub</text>
 <rect x="1325" y="681" width="24" height="24" rx="3" fill="#c58a57" stroke="#45545a"/>
-<text x="1361" y="692" font-family="Arial,sans-serif" font-size="12" fill="#183044">Пустыни и ксерофитные кустарники</text>
-<text x="1361" y="710" font-family="Arial,sans-serif" font-size="11" fill="#405966">Deserts &amp; Xeric Shrublands</text>
+<text x="1361" y="692" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Пустыни и ксерофитные кустарники</text>
+<text x="1361" y="710" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Deserts &amp; Xeric Shrublands</text>
 <rect x="1325" y="729" width="24" height="24" rx="3" fill="#55a9a0" stroke="#45545a"/>
-<text x="1361" y="740" font-family="Arial,sans-serif" font-size="12" fill="#183044">Мангровые леса</text>
-<text x="1361" y="758" font-family="Arial,sans-serif" font-size="11" fill="#405966">Mangroves</text>
-<text x="1325" y="803" font-family="Arial,sans-serif" font-size="12" fill="#183044">Классификация; не современный покров земель.</text>
-<text x="1325" y="825" font-family="Arial,sans-serif" font-size="11" fill="#405966">Reference classification; not current land cover.</text>
+<text x="1361" y="740" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Мангровые леса</text>
+<text x="1361" y="758" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Mangroves</text>
+<text x="1325" y="803" font-family="Arial,sans-serif" fill="#183044" style="font-size:12px">Классификация; не современный покров земель.</text>
+<text x="1325" y="825" font-family="Arial,sans-serif" fill="#405966" style="font-size:12px">Reference classification; not current land cover.</text>
 <text x="60" y="900" font-family="Arial,sans-serif" font-size="14" fill="#263e4b">Источник данных / Data: RESOLVE Ecoregions 2017; Dinerstein et al. (2017), BioScience 67(6): 534–545. DOI: 10.1093/biosci/bix014.</text>
 <text x="60" y="925" font-family="Arial,sans-serif" font-size="14" fill="#263e4b">Данные / Data licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ . Карта создана Atlas of Knowledge; геометрия упрощена для учебного масштаба.</text>
-<text x="60" y="950" font-family="Arial,sans-serif" font-size="14" fill="#263e4b">This derivative map is attributed to RESOLVE / Dinerstein et al. and is distributed under CC BY 4.0.</text>
-<text x="60" y="975" font-family="Arial,sans-serif" font-size="13" fill="#526773">Проекция / Projection: equirectangular, WGS 84 (EPSG:4326), north-up; not to scale.</text>
+<text x="60" y="950" font-family="Arial,sans-serif" fill="#263e4b" style="font-size:14px">This derivative map is attributed to RESOLVE / Dinerstein et al. and is distributed under CC BY 4.0.</text>
+<text x="60" y="975" font-family="Arial,sans-serif" fill="#526773" style="font-size:14px">Проекция / Projection: equirectangular, WGS 84 (EPSG:4326), north-up; not to scale.</text>
 <text x="60" y="1000" font-family="Arial,sans-serif" font-size="13" fill="#526773">Четырнадцать биомов / Fourteen biomes.</text>
 
 </svg>

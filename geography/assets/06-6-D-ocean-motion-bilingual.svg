@@ -2,8 +2,8 @@
 <title id="title">Волны, приливы и океанические течения / Waves, tides and ocean currents</title>
 <desc id="desc">Три учебные панели: ветровая волна с орбитальным движением частиц воды; приливное поднятие уровня моря под действием Луны и Солнца; поверхностное ветровое и глубинное плотностное течение. Схема качественная, не в масштабе.</desc>
 <rect width="1200" height="820" fill="#f7fbff"/>
-<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#15324b">Волны, приливы и океанические течения</text>
-<text x="600" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#31556e">Waves, tides and ocean currents</text>
+<text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#15324b" style="font-size:29px">Волны, приливы и океанические течения</text>
+<text x="600" y="78" text-anchor="middle" font-family="Arial,sans-serif" fill="#31556e" style="font-size:29px">Waves, tides and ocean currents</text>
 <!-- panels -->
 <g fill="#ffffff" stroke="#9bb8ca" stroke-width="2">
 <rect x="35" y="105" width="1130" height="205" rx="18"/>
@@ -33,12 +33,12 @@
 <text x="425" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#31556e">Луна / Moon</text>
 <text x="270" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#31556e">Земля / Earth</text>
 <circle cx="780" cy="438" r="52" fill="#e9a23b"/><g stroke="#e9a23b" stroke-width="4"><path d="M780 365 v-18 M780 529 v-18 M707 438 h-18 M871 438 h-18 M728 386 l-13 -13 M845 503 l-13 -13 M832 386 l13 -13 M715 503 l13 -13"/></g>
-<text x="780" y="443" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#54370b">Солнце</text>
-<text x="780" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#54370b">Sun</text>
+<text x="780" y="443" text-anchor="middle" font-family="Arial,sans-serif" fill="#54370b" style="font-size:17px">Солнце</text>
+<text x="780" y="478" text-anchor="middle" font-family="Arial,sans-serif" fill="#54370b" style="font-size:17px">Sun</text>
 <text x="1010" y="416" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#15324b">Сизигийные</text>
 <text x="1010" y="440" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#15324b">приливы</text>
-<text x="1010" y="466" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#31556e">Spring tides</text>
-<text x="1010" y="492" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#31556e">Новолуние / полнолуние</text>
+<text x="1010" y="466" text-anchor="middle" font-family="Arial,sans-serif" fill="#31556e" style="font-size:15px">Spring tides</text>
+<text x="1010" y="492" text-anchor="middle" font-family="Arial,sans-serif" fill="#31556e" style="font-size:15px">Новолуние / полнолуние</text>
 <!-- panel 3 -->
 <text x="65" y="583" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#15324b">3. Поверхностные и глубинные течения / Surface and deep currents</text>
 <path d="M85 650 H1110" stroke="#1677a8" stroke-width="4"/>

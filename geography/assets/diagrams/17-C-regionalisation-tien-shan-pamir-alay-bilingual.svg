@@ -7,33 +7,33 @@
 <rect x="38" y="112" width="535" height="355" rx="18" fill="#e8f0f5" stroke="#5d8096" stroke-width="2"></rect>
 <rect x="627" y="112" width="535" height="355" rx="18" fill="#f2ece2" stroke="#9b805b" stroke-width="2"></rect>
 <g font-family="Arial,sans-serif" fill="#24384c">
-<text x="305" y="150" text-anchor="middle" font-size="22" font-weight="700">Физико-географическое</text>
-<text x="305" y="177" text-anchor="middle" font-size="20" font-weight="700">Physical-geographical</text>
-<text x="895" y="150" text-anchor="middle" font-size="22" font-weight="700">Тектоническое</text>
-<text x="895" y="177" text-anchor="middle" font-size="20" font-weight="700">Tectonic</text>
+<text x="305" y="150" text-anchor="middle" font-weight="700" style="font-size:22px">Физико-географическое</text>
+<text x="305" y="177" text-anchor="middle" font-weight="700" style="font-size:22px">Physical-geographical</text>
+<text x="895" y="150" text-anchor="middle" font-weight="700" style="font-size:22px">Тектоническое</text>
+<text x="895" y="177" text-anchor="middle" font-weight="700" style="font-size:22px">Tectonic</text>
 </g>
 <g font-family="Arial,sans-serif" text-anchor="middle">
 <rect x="75" y="207" width="215" height="76" rx="12" fill="#d2e2eb" stroke="#5d8096" stroke-width="1.5"></rect>
-<text x="182" y="237" font-size="18" font-weight="700" fill="#1c3447">Северный Тянь-Шань</text><text x="182" y="261" font-size="16" fill="#1c3447">Northern Tien Shan</text>
+<text x="182" y="237" font-weight="700" fill="#1c3447" style="font-size:18px">Северный Тянь-Шань</text><text x="182" y="261" fill="#1c3447" style="font-size:18px">Northern Tien Shan</text>
 <rect x="320" y="207" width="215" height="76" rx="12" fill="#d2e2eb" stroke="#5d8096" stroke-width="1.5"></rect>
-<text x="427" y="237" font-size="18" font-weight="700" fill="#1c3447" textLength="197.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Срединный Тянь-Шань</text><text x="427" y="261" font-size="16" fill="#1c3447">Central Tien Shan</text>
+<text x="427" y="237" font-weight="700" fill="#1c3447" style="font-size:17px">Срединный Тянь-Шань</text><text x="427" y="261" fill="#1c3447" style="font-size:17px">Central Tien Shan</text>
 <rect x="75" y="303" width="215" height="76" rx="12" fill="#d2e2eb" stroke="#5d8096" stroke-width="1.5"></rect>
-<text x="182" y="333" font-size="18" font-weight="700" fill="#1c3447">Южный Тянь-Шань</text><text x="182" y="357" font-size="16" fill="#1c3447">Southern Tien Shan</text>
+<text x="182" y="333" font-weight="700" fill="#1c3447" style="font-size:18px">Южный Тянь-Шань</text><text x="182" y="357" fill="#1c3447" style="font-size:18px">Southern Tien Shan</text>
 <rect x="320" y="303" width="215" height="76" rx="12" fill="#d2e2eb" stroke="#5d8096" stroke-width="1.5"></rect>
-<text x="427" y="333" font-size="18" font-weight="700" fill="#1c3447">Памиро-Алай</text><text x="427" y="357" font-size="16" fill="#1c3447">Pamir–Alay</text>
+<text x="427" y="333" font-weight="700" fill="#1c3447" style="font-size:18px">Памиро-Алай</text><text x="427" y="357" fill="#1c3447" style="font-size:18px">Pamir–Alay</text>
 <rect x="664" y="207" width="215" height="76" rx="12" fill="#e8dac5" stroke="#9b805b" stroke-width="1.5"></rect>
-<text x="771" y="237" font-size="18" font-weight="700" fill="#453621">Северный Тянь-Шань</text><text x="771" y="261" font-size="16" fill="#453621">Northern Tien Shan</text>
+<text x="771" y="237" font-weight="700" fill="#453621" style="font-size:18px">Северный Тянь-Шань</text><text x="771" y="261" fill="#453621" style="font-size:18px">Northern Tien Shan</text>
 <rect x="909" y="207" width="215" height="76" rx="12" fill="#e8dac5" stroke="#9b805b" stroke-width="1.5"></rect>
-<text x="1016" y="237" font-size="18" font-weight="700" fill="#453621" textLength="197.0" lengthAdjust="spacingAndGlyphs" data-fit="1">Срединный Тянь-Шань</text><text x="1016" y="261" font-size="16" fill="#453621">Middle Tien Shan</text>
+<text x="1016" y="237" font-weight="700" fill="#453621" style="font-size:17px">Срединный Тянь-Шань</text><text x="1016" y="261" fill="#453621" style="font-size:17px">Middle Tien Shan</text>
 <rect x="664" y="303" width="215" height="76" rx="12" fill="#e8dac5" stroke="#9b805b" stroke-width="1.5"></rect>
-<text x="771" y="333" font-size="18" font-weight="700" fill="#453621">Южный Тянь-Шань</text><text x="771" y="357" font-size="16" fill="#453621">Southern Tien Shan</text>
+<text x="771" y="333" font-weight="700" fill="#453621" style="font-size:18px">Южный Тянь-Шань</text><text x="771" y="357" fill="#453621" style="font-size:18px">Southern Tien Shan</text>
 <rect x="909" y="303" width="215" height="76" rx="12" fill="#e8dac5" stroke="#9b805b" stroke-width="1.5"></rect>
-<text x="1016" y="333" font-size="18" font-weight="700" fill="#453621">Северный Памир</text><text x="1016" y="357" font-size="16" fill="#453621">Northern Pamir</text>
+<text x="1016" y="333" font-weight="700" fill="#453621" style="font-size:18px">Северный Памир</text><text x="1016" y="357" fill="#453621" style="font-size:18px">Northern Pamir</text>
 </g>
-<text x="600" y="411" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#3f5268">Северная окраина Таримской платформы также выделяется в некоторых тектонических схемах</text>
-<text x="600" y="433" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#3f5268">The northern margin of the Tarim Platform is also distinguished in some tectonic schemes</text>
+<text x="600" y="411" text-anchor="middle" font-family="Arial,sans-serif" fill="#3f5268" style="font-size:16px">Северная окраина Таримской платформы также выделяется в некоторых тектонических схемах</text>
+<text x="600" y="433" text-anchor="middle" font-family="Arial,sans-serif" fill="#3f5268" style="font-size:16px">The northern margin of the Tarim Platform is also distinguished in some tectonic schemes</text>
 <path d="M180 486 H1020" stroke="#61758a" stroke-width="2.5" stroke-linecap="round"></path>
 <path d="M1020 486 l-13 -7 v14Z" fill="#61758a"></path>
-<text x="600" y="516" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#24384c">Границы и названия зависят от научной схемы</text>
-<text x="600" y="540" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#52647a">Boundaries and names depend on the classification used</text>
+<text x="600" y="516" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#24384c" style="font-size:17px">Границы и названия зависят от научной схемы</text>
+<text x="600" y="540" text-anchor="middle" font-family="Arial,sans-serif" fill="#52647a" style="font-size:17px">Boundaries and names depend on the classification used</text>
 </svg>

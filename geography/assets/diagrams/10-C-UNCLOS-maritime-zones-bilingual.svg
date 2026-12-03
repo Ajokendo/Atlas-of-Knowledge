@@ -14,7 +14,7 @@
 <path d="M350 350 V700 M455 350 V700 M550 350 V700 M1200 350 V700" class="axis" stroke-dasharray="8 7"></path>
 <text x="55" y="355" class="b">Внутренние воды / Internal waters</text>
 <text x="350" y="320" class="n">Исходная линия / Baseline</text>
-<text x="360" y="455" class="n">Территориальное море</text><text x="360" y="485" class="n" font-size="10.0" style="font-size: 10px;" textLength="86.6" lengthAdjust="spacingAndGlyphs" data-fit="1">Territorial sea ≤12 nm</text>
+<text x="360" y="455" class="n" style="font-size:18px">Территориальное море</text><text x="360" y="485" class="n" style="font-size: 10px;" font-size="10.0" textLength="86.6" lengthAdjust="spacingAndGlyphs" data-fit="1">Territorial sea ≤12 nm</text>
 <text x="470" y="535" class="n">Прилежащая зона</text><text x="470" y="565" class="n">Contiguous zone ≤24 nm</text>
 <text x="750" y="465" class="b">ИЭЗ / EEZ</text><text x="750" y="500" class="s" font-size="18.1" style="font-size: 18.1px;" textLength="439.8" lengthAdjust="spacingAndGlyphs" data-fit="1">До 200 nm от исходной линии / Up to 200 nm from baseline</text>
 <text x="1210" y="360" class="b" font-size="15.3" style="font-size: 15.3px;" textLength="183.1" lengthAdjust="spacingAndGlyphs" data-fit="1">Открытое море / High seas</text>

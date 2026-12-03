@@ -18,13 +18,13 @@
 <circle cx="650" cy="635" r="14" class="node"></circle>
 <g class="tip"><circle cx="880" cy="285" r="10"></circle><circle cx="880" cy="440" r="10"></circle><circle cx="880" cy="575" r="10"></circle><circle cx="880" cy="700" r="10"></circle></g>
 <g class="label"><text x="910" y="293">Таксон A / Taxon A</text><text x="910" y="448">Таксон B / Taxon B</text><text x="910" y="583">Таксон C / Taxon C</text><text x="910" y="708">Таксон D / Taxon D</text></g>
-<text x="95" y="455" class="small">Предковая линия</text><text x="95" y="480" class="tiny">Ancestral lineage</text>
+<text x="95" y="455" class="small" style="font-size:16px">Предковая линия</text><text x="95" y="480" class="tiny" style="font-size:16px">Ancestral lineage</text>
 <path d="M220 470L258 480" stroke="#557c58" stroke-width="2" fill="none"></path>
 <rect x="80" y="205" width="270" height="76" rx="12" fill="#f4eadc" stroke="#d6b78c" stroke-width="2"></rect>
-<text x="100" y="237" class="small">Клада A+B</text><text x="100" y="261" class="tiny">Clade A+B</text>
+<text x="100" y="237" class="small" style="font-size:16px">Клада A+B</text><text x="100" y="261" class="tiny" style="font-size:16px">Clade A+B</text>
 <path d="M350 245L430 245L430 340L480 485" stroke="#b47a46" stroke-width="2" fill="none" stroke-dasharray="6 5"></path>
 <rect x="55" y="770" width="1090" height="90" rx="14" fill="#e9eee6" stroke="#cbd7c9" stroke-width="2"></rect>
-<text x="82" y="805" class="small">Узлы обозначают общих предков; концы ветвей — таксоны. A и B — сестринские группы; C и D — другая сестринская пара.</text>
-<text x="82" y="833" class="tiny">Nodes represent common ancestors; branch tips are taxa. A and B are sister groups, as are C and D.</text>
+<text x="82" y="805" class="small" style="font-size:16px">Узлы обозначают общих предков; концы ветвей — таксоны. A и B — сестринские группы; C и D — другая сестринская пара.</text>
+<text x="82" y="833" class="tiny" style="font-size:16px">Nodes represent common ancestors; branch tips are taxa. A and B are sister groups, as are C and D.</text>
 <text x="82" y="880" class="tiny">Длины ветвей условны: они не показывают время, «сложность» или эволюционный ранг. / Branch lengths are schematic, not time, complexity or evolutionary rank.</text>
 </svg>

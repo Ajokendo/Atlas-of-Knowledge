@@ -8,8 +8,8 @@
 <g id="virion"><circle class="virus" r="23"></circle><g stroke="#80628c" stroke-width="3" stroke-linecap="round"><path d="M0-23v-9M16-16l7-7M23 0h9M16 16l7 7M0 23v9M-16 16l-7 7M-23 0h-9M-16-16l-7-7"></path></g><path d="M-10 1q10-16 20 0q-10 15-20 0" fill="none" stroke="#80628c" stroke-width="3"></path></g>
 </defs>
 <rect class="bg" width="1200" height="900"></rect>
-<text class="ink" x="600" y="48" text-anchor="middle" font-size="32" font-weight="bold">ЦИКЛ РЕПЛИКАЦИИ ВИРУСА</text>
-<text class="muted" x="600" y="80" text-anchor="middle" font-size="21">A GENERALISED VIRAL REPLICATION CYCLE</text>
+<text class="ink" x="600" y="48" text-anchor="middle" font-weight="bold" style="font-size:21.5px">ЦИКЛ РЕПЛИКАЦИИ ВИРУСА</text>
+<text class="muted" x="600" y="80" text-anchor="middle" style="font-size:21.5px">A GENERALISED VIRAL REPLICATION CYCLE</text>
 <text class="muted body" x="600" y="112" text-anchor="middle">Обобщённая модель: детали зависят от семейства вируса / General model: details depend on the virus family</text>
 <!-- top row cards -->
 <rect class="panel" x="35" y="155" width="350" height="245" rx="18"></rect>

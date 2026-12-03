@@ -9,44 +9,44 @@
 <g id="resistant"><rect class="res" x="-23" y="-12" width="46" height="24" rx="12"></rect><path d="M-8-2q8-8 16 0" fill="none" stroke="#4d7893" stroke-width="2"></path><path d="M0-14v-8m-5 4 5-4 5 4" fill="none" stroke="#4d7893" stroke-width="2"></path></g>
 </defs>
 <rect class="bg" width="1200" height="900"></rect>
-<text class="ink" x="600" y="50" text-anchor="middle" font-size="32" font-weight="bold">КАК ОТБИРАЮТСЯ УСТОЙЧИВЫЕ МИКРОБЫ</text>
-<text class="muted" x="600" y="84" text-anchor="middle" font-size="21">HOW ANTIMICROBIAL RESISTANCE IS SELECTED</text>
+<text class="ink" x="600" y="50" text-anchor="middle" font-weight="bold" style="font-size:30px">КАК ОТБИРАЮТСЯ УСТОЙЧИВЫЕ МИКРОБЫ</text>
+<text class="muted" x="600" y="84" text-anchor="middle" style="font-size:30px">HOW ANTIMICROBIAL RESISTANCE IS SELECTED</text>
 <text class="muted body" x="600" y="119" text-anchor="middle">Не целенаправленное «привыкание», а отбор наследуемых вариантов / Selection of heritable variants, not purposeful adaptation</text>
 <!-- card 1 -->
 <rect class="card" x="35" y="165" width="350" height="430" rx="20"></rect>
 <circle cx="75" cy="207" r="23" fill="#5a805f"></circle><text x="75" y="215" fill="#fff" font-size="23" text-anchor="middle" font-weight="bold">1</text>
-<text class="ink stage" x="112" y="215">До воздействия</text><text class="muted small" x="112" y="239">Before exposure</text>
+<text class="ink stage" x="112" y="215" style="font-size:23px">До воздействия</text><text class="muted small" x="112" y="239" style="font-size:23px">Before exposure</text>
 <rect x="65" y="270" width="290" height="190" rx="18" fill="#f7faf6" stroke="#d7e2d5" stroke-width="2"></rect>
 <use href="#bacterium" x="110" y="310"></use><use href="#bacterium" x="175" y="305"></use><use href="#bacterium" x="240" y="315"></use><use href="#bacterium" x="305" y="310"></use>
 <use href="#bacterium" x="120" y="370"></use><use href="#bacterium" x="190" y="365"></use><use href="#resistant" x="270" y="370"></use>
 <use href="#bacterium" x="105" y="425"></use><use href="#bacterium" x="180" y="420"></use><use href="#bacterium" x="235" y="425"></use><use href="#bacterium" x="315" y="420"></use>
-<text class="ink body" x="210" y="500" text-anchor="middle">Разнообразие вариантов</text>
-<text class="muted small" x="210" y="525" text-anchor="middle">Variation exists in the population</text>
+<text class="ink body" x="210" y="500" text-anchor="middle" style="font-size:15px">Разнообразие вариантов</text>
+<text class="muted small" x="210" y="525" text-anchor="middle" style="font-size:15px">Variation exists in the population</text>
 <text class="muted small" x="210" y="555" text-anchor="middle">Редкие устойчивые варианты</text>
 <text class="muted small" x="210" y="576" text-anchor="middle">Rare resistant variants</text>
 <!-- card 2 -->
 <rect class="card" x="425" y="165" width="350" height="430" rx="20"></rect>
 <circle cx="465" cy="207" r="23" fill="#5a805f"></circle><text x="465" y="215" fill="#fff" font-size="23" text-anchor="middle" font-weight="bold">2</text>
-<text class="ink stage" x="502" y="215" textLength="263.7" lengthAdjust="spacingAndGlyphs" data-fit="1">Воздействие препарата</text><text class="muted small" x="502" y="239">Antimicrobial exposure</text>
+<text class="ink stage" x="502" y="215" style="font-size:23px" textLength="263.7" lengthAdjust="spacingAndGlyphs" data-fit="1">Воздействие препарата</text><text class="muted small" x="502" y="239" style="font-size:23px">Antimicrobial exposure</text>
 <rect x="455" y="270" width="290" height="190" rx="18" fill="#f7faf6" stroke="#d7e2d5" stroke-width="2"></rect>
 <use href="#bacterium" x="500" y="310" opacity=".22"></use><use href="#bacterium" x="565" y="305" opacity=".22"></use><use href="#bacterium" x="630" y="315" opacity=".22"></use><use href="#bacterium" x="695" y="310" opacity=".22"></use>
 <use href="#bacterium" x="510" y="370" opacity=".22"></use><use href="#bacterium" x="580" y="365" opacity=".22"></use><use href="#resistant" x="660" y="370"></use>
 <use href="#bacterium" x="495" y="425" opacity=".22"></use><use href="#bacterium" x="570" y="420" opacity=".22"></use><use href="#bacterium" x="625" y="425" opacity=".22"></use><use href="#bacterium" x="705" y="420" opacity=".22"></use>
 <g fill="#f2e1bf" stroke="#9a7842" stroke-width="2"><circle cx="520" cy="285" r="8"></circle><circle cx="610" cy="345" r="8"></circle><circle cx="700" cy="285" r="8"></circle><circle cx="540" cy="405" r="8"></circle><circle cx="690" cy="445" r="8"></circle></g>
-<text class="ink body" x="600" y="500" text-anchor="middle">Чувствительные клетки подавляются</text>
-<text class="muted small" x="600" y="525" text-anchor="middle">Susceptible cells are suppressed</text>
+<text class="ink body" x="600" y="500" text-anchor="middle" style="font-size:18px">Чувствительные клетки подавляются</text>
+<text class="muted small" x="600" y="525" text-anchor="middle" style="font-size:18px">Susceptible cells are suppressed</text>
 <text class="muted small" x="600" y="555" text-anchor="middle">Устойчивые варианты выживают чаще</text>
 <text class="muted small" x="600" y="576" text-anchor="middle">Resistant variants are more likely to survive</text>
 <!-- card 3 -->
 <rect class="card" x="815" y="165" width="350" height="430" rx="20"></rect>
 <circle cx="855" cy="207" r="23" fill="#5a805f"></circle><text x="855" y="215" fill="#fff" font-size="23" text-anchor="middle" font-weight="bold">3</text>
-<text class="ink stage" x="892" y="215">После размножения</text><text class="muted small" x="892" y="239">After reproduction</text>
+<text class="ink stage" x="892" y="215" style="font-size:23px">После размножения</text><text class="muted small" x="892" y="239" style="font-size:23px">After reproduction</text>
 <rect x="845" y="270" width="290" height="190" rx="18" fill="#f7faf6" stroke="#d7e2d5" stroke-width="2"></rect>
 <use href="#resistant" x="900" y="310"></use><use href="#resistant" x="970" y="310"></use><use href="#resistant" x="1040" y="310"></use>
 <use href="#resistant" x="890" y="370"></use><use href="#resistant" x="960" y="370"></use><use href="#resistant" x="1030" y="370"></use>
 <use href="#resistant" x="900" y="425"></use><use href="#resistant" x="970" y="425"></use><use href="#resistant" x="1040" y="425"></use>
-<text class="ink body" x="990" y="500" text-anchor="middle">Доля устойчивых растёт</text>
-<text class="muted small" x="990" y="525" text-anchor="middle">The resistant fraction increases</text>
+<text class="ink body" x="990" y="500" text-anchor="middle" style="font-size:15px">Доля устойчивых растёт</text>
+<text class="muted small" x="990" y="525" text-anchor="middle" style="font-size:15px">The resistant fraction increases</text>
 <text class="muted small" x="990" y="555" text-anchor="middle">Потомки наследуют признаки</text>
 <text class="muted small" x="990" y="576" text-anchor="middle">Descendants inherit the traits</text>
 <!-- arrows -->

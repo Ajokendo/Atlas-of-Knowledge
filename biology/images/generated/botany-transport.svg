@@ -26,10 +26,10 @@
 <path d="M470 340C425 405 450 500 520 620" class="purple"/>
 <path d="M640 620C675 520 670 360 620 235" class="purple"/>
 <!-- callouts -->
-<g class="lab"><text x="70" y="180" class="head">Лист — источник / Leaf — source</text><text x="70" y="210">Фотосинтез создаёт сахара</text><text x="70" y="235" class="sm">Photosynthesis produces sugars</text>
-<text x="845" y="175" class="head">Цветок и растущие органы</text><text x="845" y="200" class="sm">Flower and growing organs</text><text x="845" y="224" class="sm">Потребители / Sinks</text><text x="845" y="248" class="sm">Используют сахара для роста</text><text x="845" y="272" class="sm">Use sugars for growth</text>
-<text x="80" y="575" class="head">Корни — потребитель и запас</text><text x="80" y="605">Roots — sink and storage</text><text x="80" y="632" class="sm">Получают сахара; могут запасать их</text><text x="80" y="655" class="sm">Receive and may store sugars</text>
-<text x="820" y="565" class="head">Ксилема / Xylem</text><text x="820" y="595">Вода + минеральные вещества</text><text x="820" y="620" class="sm">Water + mineral nutrients</text><text x="820" y="645" class="sm">Преимущественно вверх / Mainly upward</text></g>
+<g class="lab"><text x="70" y="180" class="head">Лист — источник / Leaf — source</text><text x="70" y="210" style="font-size:17px">Фотосинтез создаёт сахара</text><text x="70" y="235" class="sm" style="font-size:17px">Photosynthesis produces sugars</text>
+<text x="845" y="175" class="head" style="font-size:23px">Цветок и растущие органы</text><text x="845" y="200" class="sm" style="font-size:23px">Flower and growing organs</text><text x="845" y="224" class="sm">Потребители / Sinks</text><text x="845" y="248" class="sm">Используют сахара для роста</text><text x="845" y="272" class="sm">Use sugars for growth</text>
+<text x="80" y="575" class="head" style="font-size:23px">Корни — потребитель и запас</text><text x="80" y="605" style="font-size:23px">Roots — sink and storage</text><text x="80" y="632" class="sm">Получают сахара; могут запасать их</text><text x="80" y="655" class="sm">Receive and may store sugars</text>
+<text x="820" y="565" class="head">Ксилема / Xylem</text><text x="820" y="595" style="font-size:19px">Вода + минеральные вещества</text><text x="820" y="620" class="sm" style="font-size:19px">Water + mineral nutrients</text><text x="820" y="645" class="sm">Преимущественно вверх / Mainly upward</text></g>
 <path d="M360 270L455 295" stroke="#344b3b" stroke-width="2" fill="none"/><path d="M825 530L690 500" stroke="#344b3b" stroke-width="2" fill="none"/>
 <rect x="30" y="700" width="555" height="150" rx="16" fill="#e6f2fa" stroke="#78afd1" stroke-width="2"/>
 <path d="M70 755H180" class="blue"/><text x="210" y="750" class="head" fill="#176b9e">Ксилема / Xylem</text><text x="70" y="795" class="sm">Вода движется от корней к побегам</text><text x="70" y="822" class="sm">Water moves from roots to shoots</text>

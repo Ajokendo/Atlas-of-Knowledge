@@ -9,10 +9,10 @@
 <text x="138" y="109" font-size="17" font-weight="700" fill="#365c3b">Углеводы</text><text x="138" y="130" font-size="16" font-weight="700" fill="#365c3b">Carbohydrates</text>
 <g stroke="#557c58" stroke-width="4" fill="#d8e5d2"><path d="M78 205L99 168L141 168L162 205L141 242L99 242Z"/><path d="M147 205L168 168L210 168L231 205L210 242L168 242Z" transform="translate(-28 90)"/></g>
 <path d="M162 205L175 205" stroke="#557c58" stroke-width="4"/>
-<text x="138" y="286" font-size="14" fill="#27372a">Моносахариды</text><text x="138" y="304" font-size="13" fill="#27372a">Monosaccharides</text>
+<text x="138" y="286" fill="#27372a" style="font-size:13px">Моносахариды</text><text x="138" y="304" fill="#27372a" style="font-size:13px">Monosaccharides</text>
 <text x="138" y="331" font-size="12" fill="#526052">могут соединяться</text><text x="138" y="347" font-size="12" fill="#526052">can link to form</text>
-<text x="138" y="374" font-size="14" font-weight="700" fill="#365c3b">полисахариды</text><text x="138" y="392" font-size="13" font-weight="700" fill="#365c3b">polysaccharides</text>
-<text x="138" y="432" font-size="13" fill="#526052">Энергия и структура</text><text x="138" y="449" font-size="12" fill="#526052">Energy and structure</text>
+<text x="138" y="374" font-weight="700" fill="#365c3b" style="font-size:13px">полисахариды</text><text x="138" y="392" font-weight="700" fill="#365c3b" style="font-size:13px">polysaccharides</text>
+<text x="138" y="432" fill="#526052" style="font-size:13px">Энергия и структура</text><text x="138" y="449" fill="#526052" style="font-size:13px">Energy and structure</text>
 <text x="138" y="485" font-size="12" fill="#526052">глюкоза · крахмал · целлюлоза</text><text x="138" y="503" font-size="12" fill="#526052">glucose · starch · cellulose</text>
 <rect x="270" y="80" width="220" height="500" rx="14" fill="#f3efe7" stroke="#c9b99b" stroke-width="2"/>
 <text x="380" y="109" font-size="17" font-weight="700" fill="#765d36">Липиды</text><text x="380" y="130" font-size="16" font-weight="700" fill="#765d36">Lipids</text>

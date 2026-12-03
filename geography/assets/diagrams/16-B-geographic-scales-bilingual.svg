@@ -6,6 +6,6 @@
 <rect x="100" y="120" width="1000" height="440" rx="28" fill="#e8eef4" class="b"></rect><text x="600" y="160" text-anchor="middle" class="t">Глобальный / Global</text>
 <rect x="220" y="205" width="760" height="315" rx="24" fill="#dceadf" class="b"></rect><text x="600" y="245" text-anchor="middle" class="t">Национальный / National</text>
 <rect x="350" y="290" width="500" height="210" rx="20" fill="#f2e6c9" class="b"></rect><text x="600" y="330" text-anchor="middle" class="t">Региональный / Regional</text>
-<rect x="465" y="375" width="270" height="110" rx="16" fill="#e7d8d5" class="b"></rect><text x="600" y="420" text-anchor="middle" class="t">Местный</text><text x="600" y="450" text-anchor="middle" class="s">Local</text>
+<rect x="465" y="375" width="270" height="110" rx="16" fill="#e7d8d5" class="b"></rect><text x="600" y="420" text-anchor="middle" class="t" style="font-size:22px">Местный</text><text x="600" y="450" text-anchor="middle" class="s" style="font-size:22px">Local</text>
 <rect x="115" y="585" width="970" height="48" rx="10" fill="#f7fafb" stroke="#879ca5" stroke-width="2"></rect><text x="600" y="616" text-anchor="middle" class="s" textLength="949.2" lengthAdjust="spacingAndGlyphs" data-fit="1">Уровень анализа — не то же самое, что масштаб карты. Map scale is a ratio; analytical scale is the spatial level of the question.</text>
 </svg>

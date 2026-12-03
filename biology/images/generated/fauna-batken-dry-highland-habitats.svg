@@ -10,8 +10,8 @@
 <text x="600" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#293d37">Баткенская область · фауна и местообитания / Batken Region · wildlife and habitats</text>
 <g transform="translate(24 76)">
  <rect width="368" height="500" rx="18" fill="url(#a)" stroke="#c9d0c3" stroke-width="2"></rect>
- <text x="184" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#34483c">Сурки · весенний учёт 2026</text>
- <text x="184" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#526454">Marmots · spring census 2026</text>
+ <text x="184" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#34483c" style="font-size:19px">Сурки · весенний учёт 2026</text>
+ <text x="184" y="62" text-anchor="middle" font-family="Arial,sans-serif" fill="#526454" style="font-size:19px">Marmots · spring census 2026</text>
  <path d="M0 310 L60 250 112 270 178 190 250 272 310 220 368 290 V500 H0Z" fill="#b6a276"></path>
  <path d="M0 360 Q90 315 170 360 T368 350 V500 H0Z" fill="#8e9a68"></path>
  <path d="M0 410 Q80 380 160 420 T368 400 V500 H0Z" fill="#b9a16f"></path>
@@ -29,8 +29,8 @@
  <path d="M0 425 Q75 390 150 425 T368 410 V500 H0Z" fill="#7d8b5c"></path>
  <path d="M35 355 l34 -25 27 28 -28 13Z M245 365 l38 -32 32 25 -28 18Z M145 295 l24 -18 20 18 -18 14Z" fill="#d9c49a" opacity=".9"></path>
  <g fill="#526b4b"><path d="M55 390 l-15 -48 15 10 13 -20 2 58Z"></path><path d="M310 392 l-14 -43 16 10 12 -22 1 55Z"></path></g>
- <text x="184" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Формы рельефа и растительность</text>
- <text x="184" y="479" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#fff">Landforms and vegetation</text>
+ <text x="184" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#fff" style="font-size:18px">Формы рельефа и растительность</text>
+ <text x="184" y="479" text-anchor="middle" font-family="Arial,sans-serif" fill="#fff" style="font-size:18px">Landforms and vegetation</text>
 </g>
 <g transform="translate(808 76)">
  <rect width="368" height="500" rx="18" fill="url(#c)" stroke="#c9d0c3" stroke-width="2"></rect>
@@ -40,8 +40,8 @@
  <path d="M0 395 Q70 350 140 390 T280 380 T368 390 V500 H0Z" fill="#77866b"></path>
  <path d="M20 500 Q60 410 95 500 M65 500 Q112 395 145 500 M255 500 Q290 415 330 500" fill="none" stroke="#415e4c" stroke-width="15"></path>
  <g fill="#f1e7d0" opacity=".8"><path d="M42 335 l18 -25 18 25Z"></path><path d="M300 342 l16 -22 16 22Z"></path></g>
- <text x="184" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Сурматаш · Саркент</text>
- <text x="184" y="479" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#fff">Surmatash · Sarkent</text>
+ <text x="184" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#fff" style="font-size:18px">Сурматаш · Саркент</text>
+ <text x="184" y="479" text-anchor="middle" font-family="Arial,sans-serif" fill="#fff" style="font-size:18px">Surmatash · Sarkent</text>
 </g>
 <text x="600" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#45584f">4 146 = 759 в обследованных районах + 3 387 в Сурматаше</text>
 <text x="600" y="642" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#59665a">Результат весеннего учёта 2026 года, не постоянная оценка популяции / 2026 spring survey result, not a permanent population estimate</text>

@@ -35,17 +35,17 @@
 <path d="M455 360 V300 M455 300 L415 255 M455 300 L495 255 M455 360 L415 405 M455 360 L495 405" class="thin"></path>
 <path d="M455 255 L455 215" class="thin"></path>
 <circle cx="455" cy="205" r="25" class="gold"></circle>
-<text x="455" y="213" text-anchor="middle" class="small">Met</text>
+<text x="455" y="213" text-anchor="middle" class="small" style="font-size:17px">Met</text>
 <rect x="392" y="390" width="126" height="46" rx="10" class="purple"></rect>
 <text x="455" y="420" text-anchor="middle" class="codon">UAC</text>
-<text x="455" y="175" text-anchor="middle" class="tiny">тРНК / tRNA</text>
+<text x="455" y="175" text-anchor="middle" class="tiny" style="font-size:17px">тРНК / tRNA</text>
 
 <path d="M725 360 V300 M725 300 L685 255 M725 300 L765 255 M725 360 L685 405 M725 360 L765 405" class="thin"></path>
 <circle cx="725" cy="205" r="25" class="gold"></circle>
-<text x="725" y="213" text-anchor="middle" class="small">Gly</text>
+<text x="725" y="213" text-anchor="middle" class="small" style="font-size:17px">Gly</text>
 <rect x="662" y="390" width="126" height="46" rx="10" class="purple"></rect>
 <text x="725" y="420" text-anchor="middle" class="codon">CCG</text>
-<text x="725" y="175" text-anchor="middle" class="tiny">тРНК / tRNA</text>
+<text x="725" y="175" text-anchor="middle" class="tiny" style="font-size:17px">тРНК / tRNA</text>
 
 <!-- peptide -->
 <path d="M455 180 C500 135 550 145 575 125 S640 115 665 135 S700 150 725 180" stroke="#a27b37" stroke-width="7" fill="none"></path>
@@ -54,8 +54,8 @@
 
 <!-- callouts -->
 <rect x="55" y="790" width="510" height="75" rx="14" class="green"></rect>
-<text x="75" y="820" class="small">Антикодон тРНК комплементарен кодону мРНК.</text>
-<text x="75" y="847" class="tiny">The tRNA anticodon pairs with the mRNA codon.</text>
+<text x="75" y="820" class="small" style="font-size:20px">Антикодон тРНК комплементарен кодону мРНК.</text>
+<text x="75" y="847" class="tiny" style="font-size:20px">The tRNA anticodon pairs with the mRNA codon.</text>
 <rect x="590" y="790" width="555" height="75" rx="14" class="blue"></rect>
 <text x="600.7" y="820" class="small" textLength="536.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Рибосома образует пептидные связи между аминокислотами.</text>
 <text x="610" y="847" class="tiny">The ribosome catalyses peptide-bond formation.</text>
