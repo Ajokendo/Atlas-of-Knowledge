@@ -14,10 +14,10 @@
 <!-- top row cards -->
 <rect class="panel" x="35" y="155" width="350" height="245" rx="18"></rect>
 <circle cx="70" cy="190" r="21" fill="#557b5c"></circle><text x="70" y="198" fill="white" font-size="22" text-anchor="middle" font-weight="bold">1</text>
-<text class="ink stage" x="105" y="198" textLength="270.6" lengthAdjust="spacingAndGlyphs" data-fit="1">Прикрепление / Attachment</text>
+<text class="ink stage" x="105" y="198" font-size="19" style="font-size:19px">Прикрепление / Attachment</text>
 <path class="green" d="M75 280 Q210 215 345 280 Q210 355 75 280Z"></path>
 <path class="line" d="M180 250v-18m0 0l-9-9m9 9 9-9"></path>
-<use href="#virion" x="180" y="220"></use>
+<use href="#virion" x="180" y="236"></use>
 <path class="gold" d="M180 257l-8-10m8 10 8-10"></path>
 <text class="muted small" x="44.7" y="365" textLength="332.3" lengthAdjust="spacingAndGlyphs" data-fit="1">Вирус связывается с подходящей молекулой-мишенью</text>
 <text class="muted small" x="60" y="385" textLength="315.4" lengthAdjust="spacingAndGlyphs" data-fit="1">The virus binds to a compatible cell-surface target</text>
@@ -56,7 +56,7 @@
 <circle cx="660" cy="490" r="21" fill="#557b5c"></circle><text x="660" y="498" fill="white" font-size="22" text-anchor="middle" font-weight="bold">5</text>
 <text class="ink stage" x="695" y="498">Выход / Release</text>
 <path class="green" d="M665 580 Q800 515 935 580 Q800 655 665 580Z"></path>
-<use href="#virion" x="800" y="548"></use><use href="#virion" x="920" y="568"></use>
+<use href="#virion" x="800" y="548"></use><use href="#virion" x="945" y="575"></use>
 <path class="arrow" d="M865 575h38m-10-10 10 10-10 10"></path>
 <path class="line" d="M690 552q-18 25 0 50m220-50q18 25 0 50"></path>
 <text class="muted small" x="650" y="665" textLength="315.4" lengthAdjust="spacingAndGlyphs" data-fit="1">Выход через лизис, почкование или иной путь</text>
