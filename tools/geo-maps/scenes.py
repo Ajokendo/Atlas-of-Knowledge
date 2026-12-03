@@ -315,3 +315,28 @@ b+=lab(930,130,'Часть уходит в космос','Some escapes to space'
 b+=lab(930,235,'Парниковые газы','H₂O, CO₂, CH₄, N₂O …',260)+lab(600,598,'Земная поверхность поглощает энергию','Earth\'s surface absorbs energy',420)
 b+=T(600,676,'Рост концентрации парниковых газов меняет энергетический баланс; тепло не «запирается» полностью.',16,'#1f3b31',True)+T(600,698,'Higher greenhouse-gas concentrations alter the energy balance; heat is not completely “trapped”.',14,'#52625a')
 svg(n,'ЕСТЕСТВЕННЫЙ И УСИЛЕННЫЙ ПАРНИКОВЫЙ ЭФФЕКТ / NATURAL AND ENHANCED GREENHOUSE EFFECT',D,b,SKY+GR+RK+AH2,note='Парниковые газы распределены в атмосфере, а не образуют отдельный слой. / Greenhouse gases are mixed through the atmosphere, not a separate layer.'); _mv(n)
+
+# ---------- 15. Сезонная циркуляция ----------
+n='19-F-seasonal-circulation-central-asia-bilingual.svg'
+D=_re.search(r'<desc id="d">([^<]*)',open('../../geography/assets/diagrams/'+n,encoding='utf-8').read()).group(1)
+def panel(x,ru,en,sub_ru,sub_en,fl_ru,fl_en,bot_ru,bot_en,cold):
+    o=('<g transform="translate(%d 90)"><rect width="560" height="560" rx="20" fill="#fffdf6" stroke="#b9c7bc"/>'%x+
+       '<clipPath id="pc%d"><rect x="14" y="120" width="532" height="330" rx="14"/></clipPath><g clip-path="url(#pc%d)">'%(x,x)+
+       '<rect x="14" y="120" width="532" height="330" fill="%s"/>'%('#cfe3ee' if cold else '#f4e4c4')+
+       '<path d="M14 450 L14 380 C100 370 170 300 240 250 C270 228 290 214 310 200 C340 220 380 280 450 350 C490 388 520 396 546 400 L546 450Z" fill="url(#rock)"/>'+
+       ('<path d="M280 222 L310 200 L340 222 C320 232 300 232 280 222Z" fill="#fff"/>' if cold else '')+
+       '</g>')
+    if cold:
+        o+=arr('M40 200 C130 170 200 230 290 190 C360 160 420 180 500 150','#3b82a0')+arr('M40 270 C120 250 190 300 250 270','#6fa6c4')
+        o+='<path d="M250 340 C262 300 276 280 290 262" fill="none" stroke="#b9503f" stroke-width="5" stroke-dasharray="1 9" stroke-linecap="round"/>'
+    else:
+        o+='<circle cx="470" cy="165" r="34" fill="#f6c84a"/>'
+        o+=arr('M500 260 C420 290 360 250 300 290','#d9822b')+'<path d="M200 330 C190 290 200 260 230 240 C250 225 240 205 220 200" fill="none" stroke="#c0503b" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round"/>'
+    o+=T(280,48,ru,24,'#1f3b31',True)+T(280,72,en,15,'#52625a')+T(280,102,sub_ru,13,'#23332c')+T(280,118,sub_en,12,'#52625a')
+    o+=T(280,478,fl_ru,15,'#1f3b31',True)+T(280,496,fl_en,13,'#52625a')+T(280,524,bot_ru,14,'#1f3b31',True)+T(280,543,bot_en,12,'#52625a')
+    return o+'</g>'
+b='<rect width="1200" height="760" fill="url(#sky)"/>'+title('Сезонная атмосферная циркуляция','Seasonal atmospheric circulation')
+b=b.replace('width="1200"','width="1200"')
+b+=panel(20,'Холодный сезон','Cold season','Ноябрь–март: западный перенос и циклоны','Nov–Mar: westerlies and cyclones','Влага с Атлантики и Средиземноморья','Moisture from Atlantic and Mediterranean','Орографический подъём на западных склонах','Orographic uplift on windward slopes',True)
+b+=panel(620,'Тёплый сезон','Warm season','Апрель–октябрь: континентальный прогрев','Apr–Oct: continental heating','Антициклональные условия и северные вторжения','Anticyclonic conditions and northerly intrusions','Локальная конвекция зависит от рельефа и влаги','Local convection depends on terrain and moisture',False)
+svg(n,'СЕЗОННАЯ АТМОСФЕРНАЯ ЦИРКУЛЯЦИЯ / SEASONAL ATMOSPHERIC CIRCULATION',D,b,SKY+RK+AH2,note='Упрощённая региональная модель: потоки меняются по месяцам, высоте и району; не прогноз. / Simplified regional model: flows vary by month, elevation and locality; not a forecast.'); _mv(n)
