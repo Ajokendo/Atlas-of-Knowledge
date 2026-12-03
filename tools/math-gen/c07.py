@@ -89,7 +89,7 @@ function drawCp(){const a=+$("ca").value,b=+$("cb").value,sc=480/Math.max(a,b);l
  $("cD").textContent=hi-lo;$("cK").textContent=k?U("в "+k+" раз(а)",k+" times"):U("нацело не делится","not a whole number");
  $("cpFb").textContent=a===b?U("Числа равны: разница 0, больше в 1 раз.","The numbers are equal: difference 0, 1 time as many."):U(hi+" − "+lo+" = "+(hi-lo)+(k?"; "+hi+" : "+lo+" = "+k:"; "+hi+" на "+lo+" нацело не делится."),hi+" − "+lo+" = "+(hi-lo)+(k?"; "+hi+" : "+lo+" = "+k:"; "+hi+" is not divisible by "+lo+"."))}
 ["ca","cb"].forEach(id=>$(id).addEventListener("input",drawCp));
-function drawSh(){const t=T[lang],p=+$("sp").value,k=+$("sk").value,bills=[50,100,200,500],bill=bills[+$("sb").value],cost=p*k,ch=bill-cost;const sc=520/Math.max(bill,cost);let g="";
+function drawSh(){const t=T[lang],p=+$("sp").value,k=+$("sk").value,bills=[50,100,200,500],bill=bills[+$("sb").value],cost=p*k,ch=bill-cost;const sc=430/Math.max(bill,cost);let g="";
  g+=R(40,45,cost*sc,40,COL.a,"none",0,4)+TX(40+cost*sc+8,72,U("стоимость ","cost ")+cost,COL.ink,15,"start")+R(40,120,bill*sc,40,COL.b,"none",0,4)+TX(40+bill*sc+8,147,U("деньги ","money ")+bill,COL.ink,15,"start");
  if(ch>0)g+=R(40+cost*sc,120,ch*sc,40,"none",COL.d,3,4)+TX(40+cost*sc+ch*sc/2,146,U("сдача ","change ")+ch,COL.ink,14,"middle");
  g+=TX(300,215,bill+" − "+p+" · "+k+" = "+ch,COL.ink,22);

@@ -81,7 +81,7 @@ const T={ru:{
 const GAS=[[410,434,486,656],[447,502,588,668],[589,590]];
 function drawLv(){const t=tt(),n=+$("an").value,m=+$("am").value,ok=n>m;
  const Y=e=>30+ (-e/13.6)*180*0+ (1-Math.pow(1,0))*0; const yy=k=>210-(1-1/(k*k))*180;
- let g='';for(let k=1;k<=7;k++){const y=yy(k);g+='<line x1="120" y1="'+y+'" x2="360" y2="'+y+'" stroke="#18181a" stroke-width="2"/>'+(k<=4?svgText(110,y+4,"n="+k,"#66666b","end",11)+svgText(370,y+4,fmt(-13.6/(k*k),2)+" "+U("эВ","eV"),"#66666b","start",11):"")}
+ let g='';for(let k=1;k<=7;k++){const y=yy(k);g+='<line x1="120" y1="'+y+'" x2="360" y2="'+y+'" stroke="#18181a" stroke-width="2"/>'+(k<=4?svgText(110,y+(k==4?-1:k==3?8:4),"n="+k,"#66666b","end",11)+svgText(370,y+(k==4?-1:k==3?8:4),fmt(-13.6/(k*k),2)+" "+U("эВ","eV"),"#66666b","start",11):"")}
  let dE=0,l=0,ser="—";
  if(ok){dE=13.6*(1/(m*m)-1/(n*n));l=1240/dE;g+=arrow(240,yy(n),240,yy(m)+4,hue(l)==="#7a1f1f"?"#7a1f1f":hue(l),4);ser=m===1?t.lyman:m===2?t.balmer:m===3?t.paschen:t.other;
   g+='<path d="M250 '+((yy(n)+yy(m))/2)+' q 15 -12 30 0 t 30 0 t 30 0" fill="none" stroke="'+hue(l)+'" stroke-width="3"/>'}

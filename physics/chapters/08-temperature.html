@@ -107,7 +107,7 @@ $("st").addEventListener("input",drawSca);
 function drawExp(){const t=tt(),i=+$("em").value,a=ALPHA[i],L=+$("el").value,dt=+$("ed").value,dl=a*L*dt,ext=Math.min(150,a*dt*360*200);
  let g=svgText(30,34,t.start,"#66666b","start",11)+'<rect x="40" y="46" width="360" height="22" fill="#8a8a8f" stroke="#18181a"/>';
  g+=svgText(30,112,t.end,"#66666b","start",11)+'<rect x="40" y="124" width="360" height="22" fill="#b6533f" stroke="#18181a"/><rect x="400" y="124" width="'+ext+'" height="22" fill="#e3a395" stroke="#18181a"/>';
- g+='<line x1="400" y1="60" x2="400" y2="190" stroke="#18181a" stroke-dasharray="3 3"/>'+arrow(400,176,400+Math.max(ext,4),176,"#2f6f5d",3)+svgText(400,200,t.ext+": "+fmt(dl*1000,1)+t.mm,"#2f6f5d","start",12);
+ g+='<line x1="400" y1="60" x2="400" y2="190" stroke="#18181a" stroke-dasharray="3 3"/>'+arrow(400,176,400+Math.max(ext,4),176,"#2f6f5d",3)+svgText(40,204,t.ext+": "+fmt(dl*1000,1)+t.mm,"#2f6f5d","start",12);
  $("expSvg").innerHTML=g;
  $("elOut").textContent=L+t.m;$("edOut").textContent=dt+t.K;
  $("eL").textContent=fmt(dl*1000,1)+t.mm;$("eM").textContent=fmt(a*dt*1000,2)+t.mm;$("eR").textContent=fmt(a*dt*100,3)+" %";
