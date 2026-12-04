@@ -26,8 +26,8 @@ for b in BLOCKS:
         body += '<a class="ch" href="chapters/%s"><span class="num">%s</span><h3>%s</h3><p>%s</p><span class="st">%s</span></a>\n' % (
             slug, bi('ГЛАВА ' + n, 'CHAPTER ' + n), bi(ru, en), bi(dr, de), bi('ОТКРЫТЬ ГЛАВУ ↗', 'OPEN CHAPTER ↗'))
     body += '</div>\n</section>\n'
-body += '<section class="note">%s</section>\n' % ('<p>%s</p>' % bi('План математики выполнен: 9 блоков, 59 глав. Содержание составлено по общепринятой школьной программе; предметный стандарт 12-летней школы Кыргызстана найти не удалось, поэтому перед использованием план нужно сверить с учителями — см. <a style="color:inherit" href="https://github.com/Ajokendo/Atlas-of-Knowledge/blob/main/math/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a>. Сюжеты, цены и числа в задачах придуманы для атласа.',
-       'The mathematics plan is complete: 9 blocks, 59 chapters. The content follows the commonly accepted school syllabus; the subject standard of the 12-year school of Kyrgyzstan could not be found, so the plan should be checked with teachers before use — see <a style="color:inherit" href="https://github.com/Ajokendo/Atlas-of-Knowledge/blob/main/math/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a>. Stories, prices and numbers in the exercises are invented for the atlas.'))
+body += '<section class="note">%s</section>\n' % ('<p>%s</p>' % bi('План математики выполнен: 9 блоков, 61 глава. Содержание составлено по общепринятой школьной программе; предметный стандарт 12-летней школы Кыргызстана найти не удалось, поэтому перед использованием план нужно сверить с учителями — см. <a style="color:inherit" href="https://github.com/Ajokendo/Atlas-of-Knowledge/blob/main/math/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a>. Сюжеты, цены и числа в задачах придуманы для атласа.',
+       'The mathematics plan is complete: 9 blocks, 61 chapters. The content follows the commonly accepted school syllabus; the subject standard of the 12-year school of Kyrgyzstan could not be found, so the plan should be checked with teachers before use — see <a style="color:inherit" href="https://github.com/Ajokendo/Atlas-of-Knowledge/blob/main/math/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a>. Stories, prices and numbers in the exercises are invented for the atlas.'))
 body += '</main>\n'
 tail = ph[ph.index('<footer>'):]
 tail = re.sub(r'<span><span data-l="ru">АТЛАС ФИЗИКИ · БЛОК I</span><span data-l="en">ATLAS OF PHYSICS · BLOCK I</span></span>', '<span>%s</span>' % bi('АТЛАС МАТЕМАТИКИ', 'ATLAS OF MATHEMATICS'), tail)
@@ -38,14 +38,14 @@ wr('math/index.html', head + body + tail)
 # ---------- index.html (портал) ----------
 p = rd('index.html')
 card = ('<a class="subject" href="./math/index.html" style="--accent:#6b5ba8"><span class="num">SUBJECT 05 · MATHEMATICS</span><h2 data-i18n="math">Атлас математики</h2>'
-        '<p data-i18n="mathDesc">От чисел и счёта до начал анализа и вероятности: 59 глав с загадками, моделями и задачами на примерах из жизни Кыргызстана.</p><span class="open" data-i18n="open">ОТКРЫТЬ АТЛАС ↗</span></a>\n')
+        '<p data-i18n="mathDesc">От чисел и счёта до начал анализа и вероятности: 61 глава с загадками, моделями и задачами на примерах из жизни Кыргызстана.</p><span class="open" data-i18n="open">ОТКРЫТЬ АТЛАС ↗</span></a>\n')
 if 'SUBJECT 05 · MATHEMATICS' not in p:
     p = p.replace('</section>\n<section class="coming">', card + '</section>\n<section class="coming">', 1)
     assert 'SUBJECT 05' in p
-    p = p.replace('geography:"Атлас географии",', 'geography:"Атлас географии",math:"Атлас математики",mathDesc:"От чисел и счёта до начал анализа и вероятности: 59 глав с загадками, моделями и задачами на примерах из жизни Кыргызстана.",', 1)
-    p = p.replace('geography:"Atlas of Geography",', 'geography:"Atlas of Geography",math:"Atlas of Mathematics",mathDesc:"From numbers and counting to calculus and probability: 59 chapters with puzzles, models and problems from everyday life in Kyrgyzstan.",', 1)
+    p = p.replace('geography:"Атлас географии",', 'geography:"Атлас географии",math:"Атлас математики",mathDesc:"От чисел и счёта до начал анализа и вероятности: 61 глава с загадками, моделями и задачами на примерах из жизни Кыргызстана.",', 1)
+    p = p.replace('geography:"Atlas of Geography",', 'geography:"Atlas of Geography",math:"Atlas of Mathematics",mathDesc:"From numbers and counting to calculus and probability: 61 chapters with puzzles, models and problems from everyday life in Kyrgyzstan.",', 1)
     assert p.count('mathDesc') == 3, p.count('mathDesc')
-for a_, b_ in [('стереометрии и вероятности: 74 главы', 'вероятности: 59 глав'), ('до начал анализа, стереометрии и вероятности', 'до начал анализа и вероятности'), ('calculus, solid geometry and probability: 74 chapters', 'calculus and probability: 59 chapters')]: p = p.replace(a_, b_)
+for a_, b_ in [('стереометрии и вероятности: 74 главы', 'вероятности: 61 глава'), ('до начал анализа, стереометрии и вероятности', 'до начал анализа и вероятности'), ('calculus, solid geometry and probability: 74 chapters', 'calculus and probability: 61 chapters')]: p = p.replace(a_, b_)
 p = p.replace('Математика · Астрономия · География и другие дисциплины', 'Астрономия · История и другие дисциплины').replace('Mathematics · Astronomy · Geography and more', 'Astronomy · History and more')
 p = p.replace('Математика · Астрономия · История и другие дисциплины', 'Астрономия · История и другие дисциплины')
 wr('index.html', p)
