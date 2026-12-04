@@ -421,3 +421,13 @@ Wikimedia Commons, свободные лицензии; сжаты до ≤1400 
 | Глава | Файл | Что | Автор | Лицензия | Источник |
 |---|---|---|---|---|---|
 | 52 | `physics/images/photos/electron-microscope.jpg` | A scanning electron microscope | Gannu03 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Scanning_Electron_Microscope_01.jpg |
+
+
+## Фото глав 53–54 физики (04.12.2026)
+Wikimedia Commons, свободные лицензии; сжаты до ≤1400 px. Главы 53–54: иллюстрации явлений, кыргызстанских кадров с нужными свойствами не найдено.
+
+| Глава | Файл | Что | Автор | Лицензия | Источник |
+|---|---|---|---|---|---|
+| 53 | `physics/images/photos/car-lightning-faraday.jpg` | A discharge hitting a car | Sunzi safari | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Lightning_to_a_car.jpg |
+| 54 | `physics/images/photos/gargamelle-event.jpg` | Particle tracks in the Gargamelle bubble chamber | CERN | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Leptonic_event_in_Gargamelle_bubble_chamber.jpg |
+| 54 | `physics/images/photos/lhc-atlas-tunnel.jpg` | A tunnel of the Large Hadron Collider | SimonWaldherr | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:CERN_LHC_ATLAS_Tunnel.jpg |
