@@ -122,6 +122,6 @@ c = dict(n='52', slug='52-quantum-mechanics.html', block='IX', level_ru='УГЛ�
   ('Постоянные h, ħ, масса электрона (CODATA) —', 'Constants h, ħ, electron mass (CODATA) —', LINK('https://physics.nist.gov/cuu/Constants/', 'NIST: Fundamental Physical Constants'))],
  note=stdnote('Модель «частица в ящике» — идеализация: бесконечно высокие стенки, одно измерение. Объяснение устойчивости атома упрощено; точные уровни водорода получаются из уравнения Шрёдингера, которое в школьной программе обычно не изучают.', 'The “particle in a box” model is an idealisation: infinitely high walls, one dimension. The explanation of the stability of the atom is simplified; the exact levels of hydrogen come from the Schrödinger equation, which is usually not studied at school.'),
  prev=('51-wave-optics.html', 'Глава 51 · Волновая оптика', 'Chapter 51 · Wave optics'),
- next=('', 'Блок IX пройден — главы 50–52', 'Block IX complete — chapters 50–52'),
+ next=('53-electrostatics-in-detail.html', 'Глава 53 · Электростатика в деталях', 'Chapter 53 · Electrostatics in detail'),
  js=js)
 build(c)
